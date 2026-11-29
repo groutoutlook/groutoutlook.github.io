@@ -1,4 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>A Website To End All Websites | Henry From Online</title><category>internet</category><category>opin</category><category>retro</category><category>wprog</category><pubDate>2026-11-28 06:30:08 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`CodeFloe` | Git hosting</title><category>code/forge</category><category>git</category><category>prog</category><pubDate>2026-11-29 08:32:21 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://codefloe.com/"><code>CodeFloe</code> | Git hosting</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50682659"><code>PocketBase</code> has moved off GitHub</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://bugstage.dev/"><code>BugStage</code> - Git web server and discussions board for single-maintainers</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>A Website To End All Websites | Henry From Online</title><category>internet</category><category>opin</category><category>retro</category><category>wprog</category><pubDate>2026-11-28 06:30:08 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://henry.codes/writing/a-website-to-destroy-all-websites/">A Website To End All Websites | Henry From Online</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -346,18 +358,6 @@
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #poetry <a href="https://timothyades.com/francisco-de-quevedo-1580-1645-a-una-nariz/">A una Nariz – Timothy Adès</a></li>
 </ul>
 </li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Low-code programming for event-driven applications : Node-RED</title><category>lowcode</category><category>mqtt</category><category>netw</category><category>wifi</category><pubDate>2026-11-26 04:14:23 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://nodered.org/">Low-code programming for event-driven applications : Node-RED</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://community.home-assistant.io/t/controlling-tuya-devices-locally-using-node-red/584224">Controlling Tuya devices locally using Node-Red - Community Guides - Home Assistant Community</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
