@@ -1,4 +1,55 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`CodeFloe` | Git hosting</title><category>code/forge</category><category>git</category><category>prog</category><pubDate>2026-11-29 08:32:21 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`mlua` High level Lua 5.4/5.3/5.2/5.1 (including LuaJIT) and Roblox Luau bindings to Rust with async/await support</title><category>api</category><category>embedded</category><category>rust</category><category>scripting/lua</category><pubDate>2026-11-29 05:35:41 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/mlua-rs/mlua"><code>mlua</code> High level Lua 5.4/5.3/5.2/5.1 (including LuaJIT) and Roblox Luau bindings to Rust with async/await support</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> embedded Lua in Rust. used in <code>yazi</code>.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #libman <a href="https://github.com/pesde-pkg/pesde"><code>pesde</code> package manager for the Luau programming language</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>#tui : <a href="https://github.com/curlpipe/ox"><code>ox</code> simple but flexible text editor</a>
+<ul>
+<li>somewhat micro/nano #editor clone.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/zhaojh329/lua-eco"><code>lua-eco</code> Coroutine-first Lua 5.4 runtime for Linux: epoll-driven scheduler with synchronous-style, non-blocking APIs, plus built-in networking, TLS, HTTP/WebSocket, MQTT, DNS, and OpenWrt integrations.</a>
+<ul>
+<li>hyper focus on #networking</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 17:35:41 2026] <a href="https://github.com/ianm199/omnilua"><code>omnilua</code> Every Lua, everywhere — pure-Rust Lua 5.1-5.5, suite-passing, LuaRocks-compatible, wasm-ready.</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>ECG Electrocardiography</title><category>acro</category><category>medical</category><pubDate>2026-11-29 05:31:15 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Electrocardiography">ECG Electrocardiography</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #wechat happen to mistake the LED rolls with ECG.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50659844">Conductive Dyes Could Turn Hair into EEG Electrodes</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 17:31:15 2026] <a href="https://wikipedia.org/wiki/Electroencephalography">EEG: Electroencephalography</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Embedded C++ - Make `std::chrono` clock work with Newlib Nano on the Cortex-M platform | Sebastians Dev-Blog</title><category>blog</category><category>chrono</category><category>cpp</category><category>embed</category><category>timer</category><pubDate>2026-11-29 09:12:06 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://devzeb.github.io/posts/std_chrono_clock_newlib_nano_cortex_m/">Embedded C++ - Make <code>std::chrono</code> clock work with Newlib Nano on the Cortex-M platform | Sebastians Dev-Blog</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`CodeFloe` | Git hosting</title><category>code/forge</category><category>git</category><category>prog</category><pubDate>2026-11-29 08:32:21 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://codefloe.com/"><code>CodeFloe</code> | Git hosting</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -7,6 +58,7 @@
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50682659"><code>PocketBase</code> has moved off GitHub</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://bugstage.dev/"><code>BugStage</code> - Git web server and discussions board for single-maintainers</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://gitsocial.org/#/"><code>GitSocial</code> git with just S3 bucket.</a></li>
 </ul>
 </li>
 </ul>
@@ -290,72 +342,6 @@
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 26 17:34:00 2026] <a href="https://www.qemu.org/docs/master/about/emulation.html#semihosting">Emulation and semihosting <code>QEMU</code> documentation</a>
 <ul>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/groutoutlook/cortex-m-qemu">cortex-m-qemu</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Triplet state</title><category>physic</category><category>quantum</category><category>technologia</category><pubDate>2026-11-26 05:32:39 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Triplet_state">Triplet state</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Paronym - near-homophone(soundalike)/near-cognates(meanalike) word/term</title><category>homophone</category><category>linguistic</category><category>symnonym</category><category>til</category><pubDate>2026-11-26 04:40:33 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Paronym">Paronym - near-homophone(soundalike)/near-cognates(meanalike) word/term</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> It's when I really want to write something to <code>- Related:</code> but it's only soundalike, and unrelated/tangetially correlation.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>I don&apos;t want streaming music, I want to stream my music</title><category>backend</category><category>music</category><category>software</category><pubDate>2026-11-26 04:38:03 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=35461596">I don't want streaming music, I want to stream my music</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Emby, Jellyfin, Subsonic and some alternative to Spotify.</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://github.com/jellyfin/jellyfin-server-windows/">Windows tray app and installer for Jellyfin Server on Windows.</a></li>
-<li><a href="https://jellyfin.org/docs/general/post-install/networking/">Networking | Jellyfin</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #default port HTTP 8096 , HTTPS 8920. access using browser to those localhost to run test.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in <code>scoop</code>. it comes with <code>createdump</code> binary as well, I dont really know.
-<ul>
-<li>Pro: seems like Jellyfin is so famous now.</li>
-<li>Con: lacking in UI compared to Plex or so.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>#desktop/client <a href="https://github.com/DonutWare/Fladder"><code>Fladder</code> cross-platform Jellyfin Frontend built on top of Flutter</a>
-<ul>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in <code>scoop</code> and much <strong>modern than everything else</strong></li>
-</ul>
-</li>
-<li>#tui <a href="https://github.com/dhonus/jellyfin-tui"><code>jellyfin-tui</code> Modern music streaming client for the terminal</a></li>
-<li><a href="https://github.com/GioF71/minidlna-docker"><code>minidlna-docker</code> Easily run MiniDLNA with Docker</a></li>
-<li>#cpp #firmware <a href="https://github.com/Linkenelis/ESP32-DLNA-Client">ESP32 DLNA Client</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> instead of trying to fit in the jellyfin system, just do UPnP/DLNA interface.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 26 16:38:03 2026] #paronym <a href="https://news.ycombinator.com/item?id=50340088">Show HN: Subvocal – Talk to your computer without making noise</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #poetry <a href="https://timothyades.com/francisco-de-quevedo-1580-1645-a-una-nariz/">A una Nariz – Timothy Adès</a></li>
 </ul>
 </li>
 </ul>
