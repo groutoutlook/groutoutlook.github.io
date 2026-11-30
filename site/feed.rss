@@ -1,4 +1,61 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`mlua` High level Lua 5.4/5.3/5.2/5.1 (including LuaJIT) and Roblox Luau bindings to Rust with async/await support</title><category>api</category><category>embedded</category><category>rust</category><category>scripting/lua</category><pubDate>2026-11-29 05:35:41 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>postfix - Why do I need an A and AAAA record in addition to MX record for my mail server?</title><category>acro</category><category>email</category><category>selfhost</category><category>smtp</category><pubDate>2026-11-30 08:01:46 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://serverfault.com/questions/1015629/why-do-i-need-an-a-and-aaaa-record-in-addition-to-mx-record-for-my-mail-server">postfix - Why do I need an A and AAAA record in addition to MX record for my mail server?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> lots of news acronym and #terminology related to web tech.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.cloudflare.com/learning/dns/dns-records/dns-mx-record/">What is a DNS MX record? | Cloudflare</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://github.com/vdukhovni/postfix"><code>Postfix</code> MTA by Wietse Venema</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/mjl-/mox"><code>mox</code> mail server for low-maintenance self-hosted email</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Nov 30 08:01:46 2026] <a href="https://www.postfix.org/">The Postfix Home Page</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #blog <a href="https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox">Why I can't sell you a €1 email inbox</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Native regions: a borrow-checked sublanguage inside Clojure</title><category>clojure</category><category>lang</category><pubDate>2026-11-29 07:27:32 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://lobste.rs/s/vx6ovd/native_regions_borrow_checked">Native regions: a borrow-checked sublanguage inside Clojure</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>dissertation is like theses/thesis.</title><category>noun</category><category>vocab</category><pubDate>2026-11-29 07:26:05 PM</pubDate><content:encoded><![CDATA[<ul>
+<li>dissertation is like theses/thesis.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Donald Knuth is the creator of TeX.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://youtu.be/Y65FRxE7uMc">Badness 0 (Apostrophe‛s version)</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 19:26:05 2026] <a href="https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports">Knuth: Moratorium on Bug Reports</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>FitGirl Repacks - The ONLY official site for FitGirl Repacks</title><category>games</category><category>misc</category><category>web</category><pubDate>2026-11-29 05:39:05 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://fitgirl-repacks.site/">FitGirl Repacks - The ONLY official site for FitGirl Repacks</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #web quite like wordle. <a href="https://gerrymandle.com/#how-to-play">Daily gerrymandering puzzle - Gerrymandle</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #chinese #alternative <a href="https://www.jidiyouxi.com/">玩游戏来机地_3A大作_单机游戏_PC单机游戏下载_免费电脑单机游戏_存档</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://igg-games.com/">IGGGAMES » Free Download PC Games - Direct Links - Torrent</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 17:39:05 2026] #meta #web/ui #game <a href="https://daily.gkoberger.com/">Daily Games</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`mlua` High level Lua 5.4/5.3/5.2/5.1 (including LuaJIT) and Roblox Luau bindings to Rust with async/await support</title><category>api</category><category>embedded</category><category>rust</category><category>scripting/lua</category><pubDate>2026-11-29 05:35:41 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://github.com/mlua-rs/mlua"><code>mlua</code> High level Lua 5.4/5.3/5.2/5.1 (including LuaJIT) and Roblox Luau bindings to Rust with async/await support</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> embedded Lua in Rust. used in <code>yazi</code>.</li>
@@ -274,76 +331,6 @@
 </ul>
 </li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 26 17:57:34 2026] <a href="https://radxa.com/products/cubie/a5e/">Radxa Cubie A5E is on promotion for 12.12 at 2GB: 299</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Modular arithmetic - Residue systems</title><category>numeric</category><category>shape</category><pubDate>2026-11-26 05:50:29 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Modular_arithmetic#Residue_systems">Modular arithmetic - Residue systems</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Metre-stick</title><category>slang</category><category>stem</category><category>vocab</category><pubDate>2026-11-26 05:47:32 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Metre-stick">Metre-stick</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #math #compsci <a href="https://wiki.bbchallenge.org/wiki/Graham%27s_number">Graham's number - BusyBeaverWiki</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://wiki.bbchallenge.org/wiki/Probvious">Probvious: high degree of confidence about a mathematical statement that is not known to be true</a>
-<ul>
-<li><a href="https://www.sligocki.com//2023/10/16/bb-3-3-is-hard.html">BB(3, 3) is Hard (Bigfoot) | sligocki</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Pilcrow - hex(0xB6)</title><category>ascii</category><category>file</category><category>hex</category><pubDate>2026-11-26 05:38:09 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Pilcrow">Pilcrow - hex(0xB6) </a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://superuser.com/questions/1100931/what-is-this-mystery-paragraph-mark-in-microsoft-word-that-cannot-be-copied">windows 7 - What is this mystery paragraph mark in Microsoft Word that cannot be copied?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> hate this so much since once things crashed, this appeared quite a lot.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Elf Loader</title><category>embed</category><category>firmware/mcu</category><category>libc</category><category>ota</category><pubDate>2026-11-26 05:34:00 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://ourembeddeds.github.io/blog/2020/08/16/elf-loader/">Elf Loader</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> some explaination about MMU on modern CPU and how to execute ELF in MCU.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://ourembeddeds.github.io/blog/2020/11/02/armv7m-semihosting/">Remote control via semihosting</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://ourembeddeds.github.io/blog/2020/09/21/arm7m-startup-ldscript/">Armv7m Startup (2) - Linker script</a>
-<ul>
-<li>more explaination about linker scripts</li>
-</ul>
-</li>
-<li><a href="https://mklimenko.github.io/english/2018/11/02/disable-semihosting/">Disable semihosting with ARM Compiler 5/6 | GNSS C++ solutions</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 26 17:34:00 2026] <a href="https://www.qemu.org/docs/master/about/emulation.html#semihosting">Emulation and semihosting <code>QEMU</code> documentation</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/groutoutlook/cortex-m-qemu">cortex-m-qemu</a></li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
