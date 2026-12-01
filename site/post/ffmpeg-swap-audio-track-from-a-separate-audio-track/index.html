@@ -68,10 +68,22 @@
 </span></code></pre>
 <ul>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <code>#</code> == <code>SHARP cycle audio</code> to check on real sound.</li>
-<li>ffmpeg delay audio of the first audio track, not touch second audio track at all.</li>
+<li><code>ffmpeg</code> delay audio of the first audio track, not touch second audio track at all.</li>
 </ul>
 <pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -i .\SHEESH-BabyMonster.mkv -filter_complex &quot;[0:a:0]adelay=200|200[a0]&quot; -map 0:v -map &quot;[a0]&quot; -map 0:a:1 -c:v copy -c:a:1 copy -c:a:0 aac .\SHEESH-BabyMonster-.mkv -y
 </span></code></pre>
+<ul>
+<li><code>FFmpeg</code> mute the headstart if the audio start late than the track.
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -i .\thatsANoNo-Itzy.webm -itsoffset 00:01 -ss 00:01 -i .\thatsANoNo-Itzy.ogg -map 0:v:0 -map 1:a:0 -map 0:a:0 -c:v copy -c:a copy -disposition:a:0 default -disposition:a:1 0 .\thatsANoNo-Itzy-.mkv -y
+# or you can blend with the empty part even..
+$S=6; $D=0.5; ffmpeg -i .\thatsANoNo-Itzy.webm -i .\thatsANoNo-Itzy.ogg `
+-filter_complex &quot;[0:a]atrim=0:$($S+$D),asetpts=PTS-STARTPTS[head];[1:a]asetpts=PTS-STARTPTS[body];[head][body]acrossfade=d=${D}:c1=qsin:c2=qsin[aout]&quot; `
+-map 0:v:0 -map &quot;[aout]&quot; -map 0:a:0 -c:v copy -c:a:0 libopus -b:a:0 160k -c:a:1 copy `
+-disposition:a:0 default -disposition:a:1 0 `
+.\thatsANoNo-Itzy.mkv -y
+</span></code></pre>
+</li>
+</ul>
 </li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
 <ul>

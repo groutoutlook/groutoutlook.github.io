@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <title>TIL: &#x60;ffprobe&#x60; find keyframes so I can ffmpeg things without fully reencode..</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/blog/syntect.css">
+        <link rel="stylesheet" href="/blog/style.css">
+    </head>
+    <body>
+        <script type="text/javascript" src="/blog/index.js"></script>
+        <nav class="top-links" aria-label="Site navigation">
+            <a class="top-link" href="/blog/">All TILs</a>
+            <a class="top-link" href="/blog/calendar/">Calendar</a>
+            <label class="theme-toggle">
+                <input type="checkbox" role="switch" onchange="setTheme(this.checked ? 'dark' : 'light')">
+                <span>Dark mode</span>
+            </label>
+        </nav>
+
+        <header class="til-header">
+            <h1 class="til-title" title="&#x60;ffprobe&#x60; find keyframes so I can ffmpeg things without fully reencode.."><code>ffprobe</code> find keyframes so I can ffmpeg things without fully reencode..</h1>
+        </header>
+
+        <div class="til-subheader">
+            <span class="til-date">2026-11-30 04:51:34 PM</span>
+            <ul class="topic-list">
+                <li class="topic-list-tag"><a class="til-tag parent-tag" href="/blog/category/snippet"><span>#snippet</span></a></li>
+                <li class="topic-list-tag">
+                    <a class="til-tag master-tag" href="/blog/category/cli">
+                        <span>cli</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/ffmpeg">
+                        <span>ffmpeg</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag master-tag" href="/blog/category/probe">
+                        <span>probe</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div class="til-content">
+            <ul>
+<li><code>ffprobe</code> find keyframes so I can ffmpeg things without fully reencode..
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>av1</code> have keyframes that is bigger than your resolutions.. hence you abruptly cut to 5-6 seconds on them.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffprobe -select_streams v:0 -skip_frame nokey -show_entries frame=pts_time -of csv=p=0 .\DreamsComeTrue-Aespa.webm |
+  ForEach-Object {
+    $t = [double]$_
+    &#39;{0:hh\:mm\:ss\.fff}&#39; -f [TimeSpan]::FromSeconds($t)
+  }
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> if you really brute force that out to find end of first chunk.. start of end chunk to your range.
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -y -ss 00:04 -to 00:05.333 -i .\DreamsComeTrue-Aespa.webm -c:v libsvtav1 -c:a libopus _a.mkv;
+ffmpeg -y -ss 00:05.333 -to 03:44 -i .\DreamsComeTrue-Aespa.webm -c copy _b.mkv;
+ffmpeg -y -ss 03:44 -to 03:45 -i .\DreamsComeTrue-Aespa.webm -c:v libsvtav1 -c:a libopus _c.mkv;
+&quot;file &#39;_a.mkv&#39;`nfile &#39;_b.mkv&#39;`nfile &#39;_c.mkv&#39;&quot; | Set-Content -Encoding ascii _l.txt;
+ffmpeg -y -f concat -safe 0 -i _l.txt -c copy .\DreamsComeTrue-Aespa-.mkv
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> to finally rework my shit
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">$S=1.85; $D=0.3;
+$FL=[double](ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 &#39;D:\ProgramDataD\3-Audio\proj\downloads\1. Dreams Come True.flac&#39;);
+$FL=3*60+18.8 # because the end have some void.
+$T=$S+$FL-$D;
+ffmpeg -i .\DreamsComeTrue-Aespa-.mkv -i &#39;D:\ProgramDataD\3-Audio\proj\downloads\1. Dreams Come True.flac&#39; -filter_complex &quot;[0:a]atrim=0:$($S+$D),asetpts=PTS-STARTPTS[head];[1:a]atrim=0:$FL,asetpts=PTS-STARTPTS[flac];[0:a]atrim=start=$T,asetpts=PTS-STARTPTS[tail];[head][flac]acrossfade=d=${D}:c1=qsin:c2=qsin[m1];[m1][tail]acrossfade=d=${D}:c1=qsin:c2=qsin[aout]&quot; -map 0:v:0 -map &quot;[aout]&quot; -map 0:a:0 -c:v copy -c:a:0 libopus -b:a:0 160k -c:a:1 copy -disposition:a:0 default -disposition:a:1 0 .\DreamsComeTrue-Aespa.mkv -y
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+
+        <hr>
+    </body>
+</html>

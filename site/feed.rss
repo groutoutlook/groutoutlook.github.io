@@ -1,4 +1,137 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>postfix - Why do I need an A and AAAA record in addition to MX record for my mail server?</title><category>acro</category><category>email</category><category>selfhost</category><category>smtp</category><pubDate>2026-11-30 08:01:46 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>HyperLynx | Siemens</title><category>analysis</category><category>pcba</category><category>power</category><category>signal/integrity</category><pubDate>2026-12-01 11:30:22 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.siemens.com/en-us/products/pcb/hyperlynx/">HyperLynx | Siemens</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>kicad</code> now support exporting to hyperlynx for further analysis.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Swiss franc - CHF</title><category>currency</category><category>europe</category><category>society</category><pubDate>2026-12-01 11:22:21 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Swiss_franc">Swiss franc - CHF</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`hydroxide` third-party, open-source ProtonMail CardDAV, IMAP and SMTP bridge</title><category>backend</category><category>email</category><pubDate>2026-12-01 11:16:21 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://codeberg.org/emersion/hydroxide"><code>hydroxide</code> third-party, open-source ProtonMail CardDAV, IMAP and SMTP bridge</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://proton.me/mail/bridge">Encrypt your desktop email app with Proton Mail Bridge in <code>scoop</code></a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://proton.me/support/bridge-cli-guide">Bridge CLI (command line interface) guide | Proton</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`ffprobe` find keyframes so I can ffmpeg things without fully reencode..</title><category>cli</category><category>ffmpeg</category><category>probe</category><category>snippet</category><pubDate>2026-11-30 04:51:34 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><code>ffprobe</code> find keyframes so I can ffmpeg things without fully reencode..
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>av1</code> have keyframes that is bigger than your resolutions.. hence you abruptly cut to 5-6 seconds on them.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffprobe -select_streams v:0 -skip_frame nokey -show_entries frame=pts_time -of csv=p=0 .\DreamsComeTrue-Aespa.webm |
+  ForEach-Object {
+    $t = [double]$_
+    &#39;{0:hh\:mm\:ss\.fff}&#39; -f [TimeSpan]::FromSeconds($t)
+  }
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> if you really brute force that out to find end of first chunk.. start of end chunk to your range.
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -y -ss 00:04 -to 00:05.333 -i .\DreamsComeTrue-Aespa.webm -c:v libsvtav1 -c:a libopus _a.mkv;
+ffmpeg -y -ss 00:05.333 -to 03:44 -i .\DreamsComeTrue-Aespa.webm -c copy _b.mkv;
+ffmpeg -y -ss 03:44 -to 03:45 -i .\DreamsComeTrue-Aespa.webm -c:v libsvtav1 -c:a libopus _c.mkv;
+&quot;file &#39;_a.mkv&#39;`nfile &#39;_b.mkv&#39;`nfile &#39;_c.mkv&#39;&quot; | Set-Content -Encoding ascii _l.txt;
+ffmpeg -y -f concat -safe 0 -i _l.txt -c copy .\DreamsComeTrue-Aespa-.mkv
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> to finally rework my shit
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">$S=1.85; $D=0.3;
+$FL=[double](ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 &#39;D:\ProgramDataD\3-Audio\proj\downloads\1. Dreams Come True.flac&#39;);
+$FL=3*60+18.8 # because the end have some void.
+$T=$S+$FL-$D;
+ffmpeg -i .\DreamsComeTrue-Aespa-.mkv -i &#39;D:\ProgramDataD\3-Audio\proj\downloads\1. Dreams Come True.flac&#39; -filter_complex &quot;[0:a]atrim=0:$($S+$D),asetpts=PTS-STARTPTS[head];[1:a]atrim=0:$FL,asetpts=PTS-STARTPTS[flac];[0:a]atrim=start=$T,asetpts=PTS-STARTPTS[tail];[head][flac]acrossfade=d=${D}:c1=qsin:c2=qsin[m1];[m1][tail]acrossfade=d=${D}:c1=qsin:c2=qsin[aout]&quot; -map 0:v:0 -map &quot;[aout]&quot; -map 0:a:0 -c:v copy -c:a:0 libopus -b:a:0 160k -c:a:1 copy -disposition:a:0 default -disposition:a:1 0 .\DreamsComeTrue-Aespa.mkv -y
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`ffmpeg` make second track of video become main one audio track again.</title><category>cli</category><category>ffmpeg</category><category>snippet</category><pubDate>2026-11-30 03:50:29 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><code>ffmpeg</code> make second track of video become main one audio track again.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -i .\thatsANoNo-Itzy.mkv -map 0:v:0 -map 0:a:1 -c copy .\thatsANoNo-Itzy-single.mkv -y
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Wi-fi R-Mesh — Ameba IoT Docs 文档</title><category>proto</category><category>wifi</category><pubDate>2026-11-30 09:51:28 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://ameba-aiot.github.io/ameba-iot-docs/freertos/cn/latest/rst_rtos/2_wifi_tunnel/1_wifi_tunnel_toprst_cn.html">Wi-fi R-Mesh — Ameba IoT Docs 文档</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>If you want failover to work well, use it often</title><category>methodology</category><category>prog</category><pubDate>2026-11-30 09:24:41 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=50689816">If you want failover to work well, use it often</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`awawausb` WebUSB for fopses</title><category>browser</category><category>usb</category><category>web/api</category><category>wprog</category><pubDate>2026-11-30 08:48:06 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/ArcaneNibble/awawausb"><code>awawausb</code> WebUSB for fopses</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #ota #ch32 <a href="https://github.com/ArcaneNibble/wch-uf2">wch-uf2: CH32V UF2 bootloader</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`nanoMODBUS` compact MODBUS RTU/TCP C library for embedded/microcontrollers</title><category>libc</category><category>library</category><category>modbus</category><category>proto</category><category>rs485</category><pubDate>2026-11-30 08:17:13 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/debevv/nanoMODBUS"><code>nanoMODBUS</code> compact MODBUS RTU/TCP C library for embedded/microcontrollers</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/Jacajack/liblightmodbus"><code>liblightmodbus</code> lightweight, header-only, hardware-agnostic Modbus RTU/TCP library</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/sanny32/OpenModScan">Open ModScan is a Free Modbus Master (Client) Utility</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Nov 30 08:17:13 2026] <a href="https://github.com/sanny32/OpenModSim">Open ModSim is a Free Modbus Slave (Server) Utility</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>postfix - Why do I need an A and AAAA record in addition to MX record for my mail server?</title><category>acro</category><category>email</category><category>selfhost</category><category>smtp</category><pubDate>2026-11-30 08:01:46 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://serverfault.com/questions/1015629/why-do-i-need-an-a-and-aaaa-record-in-addition-to-mx-record-for-my-mail-server">postfix - Why do I need an A and AAAA record in addition to MX record for my mail server?</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> lots of news acronym and #terminology related to web tech.</li>
@@ -36,7 +169,11 @@
 <li>dissertation is like theses/thesis.
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Donald Knuth is the creator of TeX.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://youtu.be/Y65FRxE7uMc">Badness 0 (Apostrophe‛s version)</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Emeritus">Emeritus</a></li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 19:26:05 2026] <a href="https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports">Knuth: Moratorium on Bug Reports</a></li>
 </ul>
 </li>
@@ -153,184 +290,6 @@
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50653477">Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Company Culture = Slack Emoji ÷ √Headcount</title><category>communication</category><category>corporation</category><category>slack</category><category>society</category><category>software</category><pubDate>2026-11-27 02:55:35 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=50659640">Company Culture = Slack Emoji ÷ √Headcount</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`Tavily` CLI: search, extract, crawl, map, and research from the command line</title><category>ai</category><category>cli</category><category>search</category><pubDate>2026-11-27 02:09:34 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/tavily-ai/cli"><code>Tavily</code> CLI: search, extract, crawl, map, and research from the command line</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.tavily.com/documentation/tavily-cli#tavily-cli">Tavily CLI</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://docs.tavily.com/documentation/mcp?landing=docs.tavily.com%2Fdocumentation%2Ftavily-cli">Tavily MCP</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>CWT: Continuous wavelet transform</title><category>elec</category><category>math</category><category>signal</category><pubDate>2026-11-27 01:05:19 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Continuous_wavelet_transform">CWT: Continuous wavelet transform</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`meilisearch` search engine API for local/selfhosted server</title><category>backend</category><category>library</category><category>regex</category><category>rust</category><category>search/engine</category><category>service</category><category>web/api</category><pubDate>2026-11-27 12:52:39 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/meilisearch/meilisearch"><code>meilisearch</code> search engine API for local/selfhosted server</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> alternative to <code>elasticsearch</code>. Much more modern I guess.</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://a.l3x.in/blog/use-the-unshittified-alternatives/">Stop complaining about enshittification. Use the alternatives • Alexander Fortin</a></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>#guide : <a href="https://www.meilisearch.com/docs/learn/self_hosted/getting_started_with_self_hosted_meilisearch">Getting started with self-hosted Meilisearch — Meilisearch documentation</a>
-<ul>
-<li>relatively simple.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #alternative : <a href="https://github.com/algolia/algoliasearch-client-javascript">algoliasearch-client-javascript API client to interact with Algolia</a>
-<ul>
-<li>It's not embeddable without paying them the license...</li>
-<li>#meta #comparison: <a href="https://www.meilisearch.com/docs/learn/resources/comparison_to_alternatives">Comparison to alternatives — Meilisearch documentation</a></li>
-<li>#alternative: <a href="https://github.com/Tencent/MMKV">Tencent/MMKV: An efficient, small mobile key-value storage framework developed by WeChat. Works on Android, iOS, macOS, Windows, POSIX, and OHOS.</a>
-<ul>
-<li><a href="https://github.com/mrousavy/react-native-mmkv">mrousavy/react-native-mmkv: ⚡️ The fastest key/value storage for React Native. ~30x faster than AsyncStorage!</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/apache/solr"><code>solr</code> search software</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> or <a href="https://github.com/manticoresoftware/manticoresearch"><code>manticoresearch</code> database for search, alternative Elasticsearch, for E in the ELK stack</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=45950720">Building a Simple Search Engine That Works</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Nov 27 12:52:39 2026] <a href="https://a.l3x.in/blog/use-the-unshittified-alternatives/">Stop complaining about enshittification. Use the alternatives</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://www.tavily.com/">Tavily - Web search API for agents</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49963171">Web Search API</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>A deep dive into my `Forgejo` setup • Alexander Fortin</title><category>backend</category><category>code/forge</category><category>forgejo</category><pubDate>2026-11-27 12:50:48 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://a.l3x.in/blog/welcome-to-my-forge/">A deep dive into my <code>Forgejo</code> setup • Alexander Fortin</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://forge.l3x.in/alex/pi-shared">personal Pi coding agent's skills and prompts - Forgejo: Alexander Fortin's forge</a></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50660180">AI made self-hosting fun again</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Create private networks with WARP-to-WARP · Cloudflare Zero Trust docs</title><category>cloudflare</category><category>netw</category><category>network</category><category>remote</category><pubDate>2026-11-27 10:15:48 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/private-net/warp-to-warp/">Create private networks with WARP-to-WARP · Cloudflare Zero Trust docs</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> p2p network with <code>warp-cli</code></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> CF Access offer Zero trust Remote access solution, same as Tailscale.</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #android: <a href="https://tailscale.com/kb/1079/install-android#mdm-deployments">Install Tailscale on Android · Tailscale Docs</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>#comparison : <a href="https://tailscale.com/compare/zerotier">ZeroTier vs. Tailscale | Which VPN Alternative is Better for You?</a>
-<ul>
-<li><a href="https://www.reddit.com/r/CloudFlare/comments/uiotfa">Cloudflare Zero Trust, Zerotier, Tailscale - differences?</a></li>
-<li><a href="https://tailscale.com/compare/cloudflare-access">Cloudflare Access vs. Tailscale | Compare Access and Gateway to Tailscale</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Oct 24 13:53:35 2026] <a href="https://github.com/tailscale/tailscale/issues/183">FR: Connect to multiple tailnets simultaneously · Issue #183 · tailscale/tailscale</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Nov 27 10:15:48 2026] <a href="https://github.com/prnake/lolinet"><code>lolinet</code> machines on 1 encrypted network, on relays you own</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Summary - Maintainability</title><category>cicd</category><category>prog</category><category>wprog</category><pubDate>2026-11-27 08:49:26 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://sonarcloud.io/summary/new_code?id=inventree_InvenTree">Summary - Maintainability</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>EyeGestures: gaze tracking software</title><category>desktop</category><category>peripheral</category><category>soft</category><pubDate>2026-11-26 06:19:55 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/NativeSensors/EyeGestures">EyeGestures: gaze tracking software</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/ck-zhang/EyeTrax"><code>EyeTrax</code> – webcam-based eye tracking made simple</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>transfer from UFS to MCU (stm32) - Technical Subjects / Open Solution - Quectel Forums</title><category>buildsystem</category><category>memory</category><pubDate>2026-11-26 05:57:34 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://forums.quectel.com/t/how-to-transfer-from-ufs-to-mcu-stm32/27774">transfer from UFS to MCU (stm32) - Technical Subjects / Open Solution - Quectel Forums</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> OTA on stm32 via ec200.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://item.taobao.com/item.htm?id=926447083866">瑞莎 Radxa UFS模块 UFS 3.1 无需焊接 多品牌兼容 瑞莎多SBC适用</a>
-<ul>
-<li><a href="https://semiconductor.samsung.com/estorage/ufs/ufs-3-1/">UFS 3.1 | Universal Flash Storage | Samsung Semiconductor Global</a>
-<ul>
-<li>faster #sucessor of eMMC kind of memory.</li>
-</ul>
-</li>
-<li><a href="https://radxa.com/products/rock5/5bp">Radxa ROCK 5B+ CPU RK3588 RTL8852BE wifi6/BLE 5.2 dual mode</a>
-<ul>
-<li><a href="https://radxa.com/products/rock5/5t/">ROCK 5T, ~ 5B+ but 12V VIN at DC Jack 5525 and 2x 2.5 Gigabit Ethernet Ports, 1 PoE <strong>builtin</strong></a></li>
-<li><a href="https://docs.radxa.com/en/rock5/rock5t/getting-started/introduction?versions=ROCK+5T+V1.2">ROCK 5T Product Introduction | Radxa Docs</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://item.taobao.com/item.htm?id=1011554119533">瑞莎 Radxa Cubie A7S 迷你主板 全志A733 八核CPU 3TOPS WiFi6</a>
-<ul>
-<li><a href="https://item.taobao.com/item.htm?id=874627252163">全志原装全新A733MX-HN3 A733MX-N3X AXP318W,AXP515,AC101开发票</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/radxa-build/radxa-a733">radxa-a733: Generic A733 Image for Radxa products</a></li>
-</ul>
-</li>
-<li><a href="https://mp.weixin.qq.com/s/d-XAW8pw1j8l_jD1ZLakew">Rockchip has released the RK3572, and this year there will also be the RK3688 and the 250TOPS+ RK1899 coming soon!</a>
-<ul>
-<li>naming scheme of rockchip isnt making sense at all.</li>
-</ul>
-</li>
-<li>#re <a href="https://mp.weixin.qq.com/s/IoAkzcMo0sQ4ksObBMUUoA">Product Teardown: Under the DJI ROMO 2 Transparent Shell, 36,000Pa Super Suction Power</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 26 17:57:34 2026] <a href="https://radxa.com/products/cubie/a5e/">Radxa Cubie A5E is on promotion for 12.12 at 2GB: 299</a></li>
 </ul>
 </li>
 </ul>
