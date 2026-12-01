@@ -1,4 +1,56 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>use winget to query version in scripts/strings expansion</title><category>pacman/winget</category><category>powershell</category><category>shim</category><category>snippet</category><pubDate>2026-12-01 11:58:18 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`SPECTRA` Transform coding for the LLM KV cache — training-free spectral latent + reverse water-filling bit allocation, pushing past the 2-bit cliff (arXiv:2608.07915)</title><category>backend</category><category>software</category><category>technologia</category><pubDate>2026-12-01 04:31:27 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/nokia-applied-research/SPECTRA"><code>SPECTRA</code> Transform coding for the LLM KV cache — training-free spectral latent + reverse water-filling bit allocation, pushing past the 2-bit cliff (arXiv:2608.07915)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50710269">Cloudflare Clairic System One Extraction Models Are Now Open-Weight</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://huggingface.co/Cloudflare/clairic"><code>clairic</code> · Hugging Face</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`tailscale funnel` command</title><category>cli</category><category>network</category><category>tailscale</category><category>tunnel</category><pubDate>2026-12-01 03:52:51 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://tailscale.com/docs/reference/tailscale-cli/funnel"><code>tailscale funnel</code> command</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/features/tailscale-serve">Tailscale Serve · Tailscale Docs</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> you will be asked to auth your tailnet again in main exit node... and be asked to optional to toggle funnel on.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>hibernate - What are hiberfil.sys and pagefile.sys files, and can I safely delete them?</title><category>ram</category><category>windows</category><pubDate>2026-12-01 03:43:56 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://superuser.com/questions/360381/what-are-hiberfil-sys-and-pagefile-sys-files-and-can-i-safely-delete-them">hibernate - What are hiberfil.sys and pagefile.sys files, and can I safely delete them?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> mine are 15 and 52 GB right now. And no, dont delete them.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>wiztree</code> since my usage are going thru the roof now...</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Manufactured Sand - Artificial Sand – What Is It and How to Make It?</title><category>construction</category><category>mate</category><pubDate>2026-12-01 12:28:25 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://cementindustrial.com/artificial-sand-guide/">Manufactured Sand - Artificial Sand – What Is It and How to Make It?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> 123k VND/cbm . which is really low. next to me some of the guys discussed about things like that.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>use winget to query version in scripts/strings expansion</title><category>pacman/winget</category><category>powershell</category><category>shim</category><category>snippet</category><pubDate>2026-12-01 11:58:18 AM</pubDate><content:encoded><![CDATA[<ul>
 <li>use winget to query version in scripts/strings expansion
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> you have to sometimes <code>winget update</code> to update database. then you have to refresh <code>Get-WinGetPackage</code></li>
@@ -242,57 +294,6 @@ ffmpeg -i .\DreamsComeTrue-Aespa-.mkv -i &#39;D:\ProgramDataD\3-Audio\proj\downl
 </ul>
 </li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 17:35:41 2026] <a href="https://github.com/ianm199/omnilua"><code>omnilua</code> Every Lua, everywhere — pure-Rust Lua 5.1-5.5, suite-passing, LuaRocks-compatible, wasm-ready.</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>ECG Electrocardiography</title><category>acro</category><category>medical</category><pubDate>2026-11-29 05:31:15 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Electrocardiography">ECG Electrocardiography</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #wechat happen to mistake the LED rolls with ECG.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50659844">Conductive Dyes Could Turn Hair into EEG Electrodes</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 17:31:15 2026] <a href="https://wikipedia.org/wiki/Electroencephalography">EEG: Electroencephalography</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Embedded C++ - Make `std::chrono` clock work with Newlib Nano on the Cortex-M platform | Sebastians Dev-Blog</title><category>blog</category><category>chrono</category><category>cpp</category><category>embed</category><category>timer</category><pubDate>2026-11-29 09:12:06 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://devzeb.github.io/posts/std_chrono_clock_newlib_nano_cortex_m/">Embedded C++ - Make <code>std::chrono</code> clock work with Newlib Nano on the Cortex-M platform | Sebastians Dev-Blog</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`CodeFloe` | Git hosting</title><category>code/forge</category><category>git</category><category>prog</category><pubDate>2026-11-29 08:32:21 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://codefloe.com/"><code>CodeFloe</code> | Git hosting</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50682659"><code>PocketBase</code> has moved off GitHub</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://bugstage.dev/"><code>BugStage</code> - Git web server and discussions board for single-maintainers</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://gitsocial.org/#/"><code>GitSocial</code> git with just S3 bucket.</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>A Website To End All Websites | Henry From Online</title><category>internet</category><category>opin</category><category>retro</category><category>wprog</category><pubDate>2026-11-28 06:30:08 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://henry.codes/writing/a-website-to-destroy-all-websites/">A Website To End All Websites | Henry From Online</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/kbkcbe/website_end_all_websites">discussion in Lobsters</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50674218">Unkernel: Real Linux kernel, compiled to WebAssembly</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Nov 28 18:30:08 2026] <a href="https://github.com/gbl08ma/waarm64">gbl08ma/waarm64: A whole 64-bit ARM computer in a browser tab.</a></li>
 </ul>
 </li>
 </ul>
