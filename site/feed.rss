@@ -1,4 +1,31 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>HyperLynx | Siemens</title><category>analysis</category><category>pcba</category><category>power</category><category>signal/integrity</category><pubDate>2026-12-01 11:30:22 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>use winget to query version in scripts/strings expansion</title><category>pacman/winget</category><category>powershell</category><category>shim</category><category>snippet</category><pubDate>2026-12-01 11:58:18 AM</pubDate><content:encoded><![CDATA[<ul>
+<li>use winget to query version in scripts/strings expansion
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> you have to sometimes <code>winget update</code> to update database. then you have to refresh <code>Get-WinGetPackage</code></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> and quit current shell or so.
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">(Get-WinGetPackage lrreader).InstalledVersion
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> happened when you used internal update mechanism (e.g. LRReader or Discord..)</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>IETF language tag - BCP47</title><category>locale</category><category>misc</category><pubDate>2026-12-01 11:55:29 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/IETF_language_tag">IETF language tag - BCP47</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>HyperLynx | Siemens</title><category>analysis</category><category>pcba</category><category>power</category><category>signal/integrity</category><pubDate>2026-12-01 11:30:22 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://www.siemens.com/en-us/products/pcb/hyperlynx/">HyperLynx | Siemens</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -266,30 +293,6 @@ ffmpeg -i .\DreamsComeTrue-Aespa-.mkv -i &#39;D:\ProgramDataD\3-Audio\proj\downl
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/kbkcbe/website_end_all_websites">discussion in Lobsters</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50674218">Unkernel: Real Linux kernel, compiled to WebAssembly</a></li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Nov 28 18:30:08 2026] <a href="https://github.com/gbl08ma/waarm64">gbl08ma/waarm64: A whole 64-bit ARM computer in a browser tab.</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>algorithm - What is the difference between an edge case and a corner case?</title><category>prog</category><category>term</category><pubDate>2026-11-27 09:53:29 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://stackoverflow.com/questions/47560177/what-is-the-difference-between-an-edge-case-and-a-corner-case">algorithm - What is the difference between an edge case and a corner case?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Elicitation technique</title><category>ai</category><category>mcp</category><category>vocab</category><pubDate>2026-11-27 03:44:18 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Elicitation_technique">Elicitation technique</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50653477">Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>

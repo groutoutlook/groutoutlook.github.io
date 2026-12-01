@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <title>TIL: use winget to query version in scripts/strings expansion</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/blog/syntect.css">
+        <link rel="stylesheet" href="/blog/style.css">
+    </head>
+    <body>
+        <script type="text/javascript" src="/blog/index.js"></script>
+        <nav class="top-links" aria-label="Site navigation">
+            <a class="top-link" href="/blog/">All TILs</a>
+            <a class="top-link" href="/blog/calendar/">Calendar</a>
+            <label class="theme-toggle">
+                <input type="checkbox" role="switch" onchange="setTheme(this.checked ? 'dark' : 'light')">
+                <span>Dark mode</span>
+            </label>
+        </nav>
+
+        <header class="til-header">
+            <h1 class="til-title" title="use winget to query version in scripts/strings expansion">use winget to query version in scripts/strings expansion</h1>
+        </header>
+
+        <div class="til-subheader">
+            <span class="til-date">2026-12-01 11:58:18 AM</span>
+            <ul class="topic-list">
+                <li class="topic-list-tag"><a class="til-tag parent-tag" href="/blog/category/snippet"><span>#snippet</span></a></li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/pacman/winget">
+                        <span>pacman/winget</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/powershell">
+                        <span>powershell</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/shim">
+                        <span>shim</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div class="til-content">
+            <ul>
+<li>use winget to query version in scripts/strings expansion
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> you have to sometimes <code>winget update</code> to update database. then you have to refresh <code>Get-WinGetPackage</code></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> and quit current shell or so.
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">(Get-WinGetPackage lrreader).InstalledVersion
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> happened when you used internal update mechanism (e.g. LRReader or Discord..)</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+
+        <hr>
+    </body>
+</html>
