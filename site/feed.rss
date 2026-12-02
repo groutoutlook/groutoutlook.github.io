@@ -1,4 +1,50 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Home of delightful curated lists of free software, open science and information sources</title><category>meta</category><category>misc</category><category>web/directory</category><pubDate>2026-12-02 08:09:05 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`sdk-nrf` nRF Connect SDK</title><category>cpp</category><category>embed</category><category>libc</category><category>sdk</category><pubDate>2026-12-02 09:26:06 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/nrfconnect/sdk-nrf"><code>sdk-nrf</code> nRF Connect SDK</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this is more on <code>zephyr</code> than other kinds of MCU vendor.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #baremetal <a href="https://github.com/nrfconnect/sdk-nrf-bm"><code>sdk-nrf-bm</code> NCS Bare Metal</a></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.nordicsemi.com/Nordic-news/2025/08/Nordic-Semiconductor-launches-nRF-Connect-SDK-Bare-Metal-option-for-nRF54L-Series">Nordic Semiconductor launches nRF Connect SDK Bare Metal option for nRF54L Series</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #annoucement <a href="https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/whats-new-in-bluetooth-v5-4-an-overview">What's new in Bluetooth v5.4: An overview - Blogs - Nordic Blog - Nordic DevZone</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #acronym: ESL : Electronic Shelf Label profile. good application for low power thing.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 09:26:06 2026] <a href="https://www.zhsunyco.com/user-cases/smart-office/">Digital Meeting Room Signage for office | NFC ESL</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>智能家居与Mesh-昂瑞微 OnMicro OM6629C / OM6626 | 官方网站</title><category>ble</category><category>mcu</category><category>network/mesh</category><pubDate>2026-12-02 09:22:21 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.onmicro.com.cn/znjj.html">智能家居与Mesh-昂瑞微 OnMicro OM6629C / OM6626 | 官方网站</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so this kind of BLE centric chip.. to provide BLE+RF capability to MCU+MPU is called data pump.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://community.renesas.com/wireles-connectivity/f/bluetooth-low-energy/53008/da14531-codeless-data-pump-building-custom-codeless-data-pump">BLE DA14531 Codeless Data pump, building custom data pump - Bluetooth Low Energy - Wireless Connectivity - Renesas Engineering Community</a>
+<ul>
+<li><a href="https://lpccs-docs.renesas.com/Tutorial_SDK6/codeless.html">18. CodeLess™ AT Commands — DA145XX Tutorial SDK Getting started</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.silabs.com/bluetooth/latest/bluetooth-electronic-shelf-label/">Bluetooth LE Electronic Shelf Label | Electronic Shelf Label | Bluetooth LE | latest | Silicon Labs</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #acronym <a href="https://www.bluetooth.com/learn-about-bluetooth/use-cases/electronic-shelf-labels/">BLE ESL: Electronic Shelf Labels</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.zhsunyco.com/digital-display-solution-for-small-retail-business/nfc-esls/">Access your ESL through NFC |SUNY</a>
+<ul>
+<li>or even proprietary #protocol <a href="https://www.zhsunyco.com/digital-display-solution-for-large-and-medium-retail-business/2-4ghz-esls/">Efficient 2.4GHz ESLs Provider |ZHSUNY</a></li>
+<li>#english #terminology <a href="https://wikipedia.org/wiki/Major_appliance">(Smart) White good - Major appliance</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Home of delightful curated lists of free software, open science and information sources</title><category>meta</category><category>misc</category><category>web/directory</category><pubDate>2026-12-02 08:09:05 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://codeberg.org/delightful-commons/delightful-commons">Home of delightful curated lists of free software, open science and information sources</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -267,33 +313,6 @@ $T=$S+$FL-$D;
 ffmpeg -i .\DreamsComeTrue-Aespa-.mkv -i &#39;D:\ProgramDataD\3-Audio\proj\downloads\1. Dreams Come True.flac&#39; -filter_complex &quot;[0:a]atrim=0:$($S+$D),asetpts=PTS-STARTPTS[head];[1:a]atrim=0:$FL,asetpts=PTS-STARTPTS[flac];[0:a]atrim=start=$T,asetpts=PTS-STARTPTS[tail];[head][flac]acrossfade=d=${D}:c1=qsin:c2=qsin[m1];[m1][tail]acrossfade=d=${D}:c1=qsin:c2=qsin[aout]&quot; -map 0:v:0 -map &quot;[aout]&quot; -map 0:a:0 -c:v copy -c:a:0 libopus -b:a:0 160k -c:a:1 copy -disposition:a:0 default -disposition:a:1 0 .\DreamsComeTrue-Aespa.mkv -y
 </span></code></pre>
 </li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`ffmpeg` make second track of video become main one audio track again.</title><category>cli</category><category>ffmpeg</category><category>snippet</category><pubDate>2026-11-30 03:50:29 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><code>ffmpeg</code> make second track of video become main one audio track again.
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -i .\thatsANoNo-Itzy.mkv -map 0:v:0 -map 0:a:1 -c copy .\thatsANoNo-Itzy-single.mkv -y
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Wi-fi R-Mesh — Ameba IoT Docs 文档</title><category>proto</category><category>wifi</category><pubDate>2026-11-30 09:51:28 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://ameba-aiot.github.io/ameba-iot-docs/freertos/cn/latest/rst_rtos/2_wifi_tunnel/1_wifi_tunnel_toprst_cn.html">Wi-fi R-Mesh — Ameba IoT Docs 文档</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
