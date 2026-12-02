@@ -1,4 +1,129 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`SPECTRA` Transform coding for the LLM KV cache — training-free spectral latent + reverse water-filling bit allocation, pushing past the 2-bit cliff (arXiv:2608.07915)</title><category>backend</category><category>software</category><category>technologia</category><pubDate>2026-12-01 04:31:27 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Home of delightful curated lists of free software, open science and information sources</title><category>meta</category><category>misc</category><category>web/directory</category><pubDate>2026-12-02 08:09:05 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://codeberg.org/delightful-commons/delightful-commons">Home of delightful curated lists of free software, open science and information sources</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>User manual | Shizuku</title><category>adb</category><category>soft</category><category>software</category><pubDate>2026-12-01 10:04:42 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://shizuku.rikka.app/guide/setup/#start-by-connecting-to-a-computer">User manual | Shizuku</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">adb</span></span><span class="meta function-call arguments shell"> shell /data/app/<span class="meta group expansion tilde"><span class="variable language tilde shell">~</span></span><span class="meta group expansion tilde"><span class="variable language tilde shell">~</span></span>yXyS-3sPE4AlRbAo3Tj4RQ==/moe.shizuku.privileged.api-PI6F2CSGYVuv0EdJRTOt1A==/lib/arm64/libshizuku.so</span>
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`deskflow`</title><category>crossplatform</category><category>os</category><category>peripheral</category><category>remote</category><category>soft</category><pubDate>2026-12-01 09:38:56 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/deskflow/deskflow"><code>deskflow</code></a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>deskflow</code> is quite old... forked from <a href="https://github.com/debauchee/barrier"><code>barrier</code></a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> [2025-02-25 01:41:26 PM] #android #windows #macos #ios <a href="https://apps.kde.org/kdeconnect/">KDE Connect - KDE Applications</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> across many OS. I choose this as the tools for mouse controller when I feel bored controlling mouse.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> shim to <code>kdec</code>.</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> only thing that work with keycode of modifiers key properly.(win/meta, alt, ctrl).
+<ul>
+<li>This could help me control computers with phones, from faraway which I need a pair of glasses.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop #nightly at that.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/darusc/Mousedroid"><code>Mousedroid</code> Use your android phone as a mouse &amp; keyboard</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  1 21:38:56 2026] <a href="https://github.com/anasvhora284/input-leaf"><code>input-leaf</code> Android client for Input Leap - share keyboard &amp; mouse from your pc to your phone</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`SimpleX` first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!</title><category>network</category><category>social</category><category>soft</category><pubDate>2026-12-01 08:50:37 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/simplex-chat/simplex-chat"><code>SimpleX</code> first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/simplex-chat/simplexmq"><code>SimpleXMQ</code> reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</title><category>ai</category><category>api</category><category>backend</category><category>harness/inference</category><category>host/self</category><pubDate>2026-12-01 06:09:23 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=50707490">Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing</title><category>netw</category><category>tcpip</category><category>wifi</category><pubDate>2026-12-01 06:08:26 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=50686422">Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>PC to PC file transfer with USB-C ↔ USB-C or USB-C ↔ USB ordinary cables. Is it possible?</title><category>networking</category><category>proto</category><category>usb</category><pubDate>2026-12-01 06:07:13 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://superuser.com/questions/1681119/pc-to-pc-file-transfer-with-usb-c-%E2%86%94-usb-c-or-usb-c-%E2%86%94-usb-ordinary-cables-is-it">PC to PC file transfer with USB-C ↔ USB-C or USB-C ↔ USB ordinary cables. Is it possible?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> looking for solution of <code>usbip</code>...</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://unix.stackexchange.com/questions/779502/usb-over-ip-speed-much-lower-than-it-could-be">USB over IP speed much lower than it could be</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://wikipedia.org/wiki/USB_Attached_SCSI">USB Attached SCSI</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> protocol normally used for usb drive(high capacity one). For quickly migrating data.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  1 18:07:13 2026] #protocol/scsi <a href="https://news.ycombinator.com/item?id=50706614">Usb2shell: Root on Linux from a USB Plug-In</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Pricing · Cloudflare Workers AI docs</title><category>ai</category><category>api</category><category>cloudflare</category><category>harness</category><category>wprog</category><pubDate>2026-12-01 05:55:22 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://developers.cloudflare.com/workers-ai/platform/pricing/">Pricing · Cloudflare Workers AI docs</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`SPECTRA` Transform coding for the LLM KV cache — training-free spectral latent + reverse water-filling bit allocation, pushing past the 2-bit cliff (arXiv:2608.07915)</title><category>backend</category><category>software</category><category>technologia</category><pubDate>2026-12-01 04:31:27 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://github.com/nokia-applied-research/SPECTRA"><code>SPECTRA</code> Transform coding for the LLM KV cache — training-free spectral latent + reverse water-filling bit allocation, pushing past the 2-bit cliff (arXiv:2608.07915)</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -170,130 +295,6 @@ ffmpeg -i .\DreamsComeTrue-Aespa-.mkv -i &#39;D:\ProgramDataD\3-Audio\proj\downl
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>If you want failover to work well, use it often</title><category>methodology</category><category>prog</category><pubDate>2026-11-30 09:24:41 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=50689816">If you want failover to work well, use it often</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`awawausb` WebUSB for fopses</title><category>browser</category><category>usb</category><category>web/api</category><category>wprog</category><pubDate>2026-11-30 08:48:06 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/ArcaneNibble/awawausb"><code>awawausb</code> WebUSB for fopses</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #ota #ch32 <a href="https://github.com/ArcaneNibble/wch-uf2">wch-uf2: CH32V UF2 bootloader</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`nanoMODBUS` compact MODBUS RTU/TCP C library for embedded/microcontrollers</title><category>libc</category><category>library</category><category>modbus</category><category>proto</category><category>rs485</category><pubDate>2026-11-30 08:17:13 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/debevv/nanoMODBUS"><code>nanoMODBUS</code> compact MODBUS RTU/TCP C library for embedded/microcontrollers</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/Jacajack/liblightmodbus"><code>liblightmodbus</code> lightweight, header-only, hardware-agnostic Modbus RTU/TCP library</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/sanny32/OpenModScan">Open ModScan is a Free Modbus Master (Client) Utility</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Nov 30 08:17:13 2026] <a href="https://github.com/sanny32/OpenModSim">Open ModSim is a Free Modbus Slave (Server) Utility</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>postfix - Why do I need an A and AAAA record in addition to MX record for my mail server?</title><category>acro</category><category>email</category><category>selfhost</category><category>smtp</category><pubDate>2026-11-30 08:01:46 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://serverfault.com/questions/1015629/why-do-i-need-an-a-and-aaaa-record-in-addition-to-mx-record-for-my-mail-server">postfix - Why do I need an A and AAAA record in addition to MX record for my mail server?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> lots of news acronym and #terminology related to web tech.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.cloudflare.com/learning/dns/dns-records/dns-mx-record/">What is a DNS MX record? | Cloudflare</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://github.com/vdukhovni/postfix"><code>Postfix</code> MTA by Wietse Venema</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/mjl-/mox"><code>mox</code> mail server for low-maintenance self-hosted email</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Nov 30 08:01:46 2026] <a href="https://www.postfix.org/">The Postfix Home Page</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #blog <a href="https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox">Why I can't sell you a €1 email inbox</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Native regions: a borrow-checked sublanguage inside Clojure</title><category>clojure</category><category>lang</category><pubDate>2026-11-29 07:27:32 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://lobste.rs/s/vx6ovd/native_regions_borrow_checked">Native regions: a borrow-checked sublanguage inside Clojure</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>dissertation is like theses/thesis.</title><category>noun</category><category>vocab</category><pubDate>2026-11-29 07:26:05 PM</pubDate><content:encoded><![CDATA[<ul>
-<li>dissertation is like theses/thesis.
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Donald Knuth is the creator of TeX.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://youtu.be/Y65FRxE7uMc">Badness 0 (Apostrophe‛s version)</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Emeritus">Emeritus</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 19:26:05 2026] <a href="https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports">Knuth: Moratorium on Bug Reports</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>FitGirl Repacks - The ONLY official site for FitGirl Repacks</title><category>games</category><category>misc</category><category>web</category><pubDate>2026-11-29 05:39:05 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://fitgirl-repacks.site/">FitGirl Repacks - The ONLY official site for FitGirl Repacks</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #web quite like wordle. <a href="https://gerrymandle.com/#how-to-play">Daily gerrymandering puzzle - Gerrymandle</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #chinese #alternative <a href="https://www.jidiyouxi.com/">玩游戏来机地_3A大作_单机游戏_PC单机游戏下载_免费电脑单机游戏_存档</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://igg-games.com/">IGGGAMES » Free Download PC Games - Direct Links - Torrent</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 17:39:05 2026] #meta #web/ui #game <a href="https://daily.gkoberger.com/">Daily Games</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`mlua` High level Lua 5.4/5.3/5.2/5.1 (including LuaJIT) and Roblox Luau bindings to Rust with async/await support</title><category>api</category><category>embedded</category><category>rust</category><category>scripting/lua</category><pubDate>2026-11-29 05:35:41 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/mlua-rs/mlua"><code>mlua</code> High level Lua 5.4/5.3/5.2/5.1 (including LuaJIT) and Roblox Luau bindings to Rust with async/await support</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> embedded Lua in Rust. used in <code>yazi</code>.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #libman <a href="https://github.com/pesde-pkg/pesde"><code>pesde</code> package manager for the Luau programming language</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>#tui : <a href="https://github.com/curlpipe/ox"><code>ox</code> simple but flexible text editor</a>
-<ul>
-<li>somewhat micro/nano #editor clone.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/zhaojh329/lua-eco"><code>lua-eco</code> Coroutine-first Lua 5.4 runtime for Linux: epoll-driven scheduler with synchronous-style, non-blocking APIs, plus built-in networking, TLS, HTTP/WebSocket, MQTT, DNS, and OpenWrt integrations.</a>
-<ul>
-<li>hyper focus on #networking</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 17:35:41 2026] <a href="https://github.com/ianm199/omnilua"><code>omnilua</code> Every Lua, everywhere — pure-Rust Lua 5.1-5.5, suite-passing, LuaRocks-compatible, wasm-ready.</a></li>
 </ul>
 </li>
 </ul>
