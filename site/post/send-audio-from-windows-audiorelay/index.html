@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <title>TIL: Send audio from Windows - AudioRelay</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/blog/syntect.css">
+        <link rel="stylesheet" href="/blog/style.css">
+    </head>
+    <body>
+        <script type="text/javascript" src="/blog/index.js"></script>
+        <nav class="top-links" aria-label="Site navigation">
+            <a class="top-link" href="/blog/">All TILs</a>
+            <a class="top-link" href="/blog/calendar/">Calendar</a>
+            <label class="theme-toggle">
+                <input type="checkbox" role="switch" onchange="setTheme(this.checked ? 'dark' : 'light')">
+                <span>Dark mode</span>
+            </label>
+        </nav>
+
+        <header class="til-header">
+            <h1 class="til-title" title="Send audio from Windows - AudioRelay">Send audio from Windows - AudioRelay</h1>
+        </header>
+
+        <div class="til-subheader">
+            <span class="til-date">2026-12-02 12:47:55 PM</span>
+            <ul class="topic-list">
+                <li class="topic-list-tag"><a class="til-tag parent-tag" href="/blog/category/netw"><span>#netw</span></a></li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/audio">
+                        <span>audio</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag master-tag" href="/blog/category/software">
+                        <span>software</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/usb">
+                        <span>usb</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/wlan">
+                        <span>wlan</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="til-subtags" aria-label="In-topic tags">
+            <span class="til-subtags-label">In-topic tags</span>
+            <a class="til-tag in-topic-tag" href="/blog/subtag/ble">#ble</a>
+            <a class="til-tag in-topic-tag" href="/blog/subtag/sdr">#sdr</a>
+            <a class="til-tag in-topic-tag" href="/blog/subtag/slop">#slop</a>
+            <a class="til-tag in-topic-tag" href="/blog/subtag/tailscale">#tailscale</a>
+        </div>
+
+        <hr>
+
+        <div class="til-content">
+            <ul>
+<li><a href="https://audiorelay.net/docs/windows/stream-audio-from-your-pc-to-your-phone">Send audio from Windows - AudioRelay</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://community.audiorelay.net/"><code>AudioRelay</code> forum</a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> can resolve #tailscale easily</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #slop <a href="https://github.com/MengBad/lan-audio/"><code>lan-audio</code> LAN Audio captures system audio from a Windows PC via WASAPI Loopback and streams it in real-time to Android devices on the same local network. Supports Wi-Fi and USB (adb) connections with automatic mDNS discovery</a>
+<ul>
+<li>also #slop <a href="https://github.com/Clypus/AudioRelayPlus"><code>AudioRelayPlus</code> Android phone as a glitch-free, low-latency PC microphone (Windows/Linux) over Wi-Fi or USB: Opus + FEC, adaptive jitter buffer, auto-reconnect, RNNoise noise suppression, soundpad.</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/guicn555/RoomRelay"><code>RoomRelay</code> Stream Windows system or per-app audio to Sonos speakers over your local network.</a>
+<ul>
+<li>#sdr #ble <a href="https://github.com/cjenschede/ThetisLink"><code>ThetisLink</code> remote control for ANAN + Thetis SDR and Yaesu radios, audio, PTT, spectrum, LAN or optional internet relay.</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/mkckr0/audio-share"><code>Audio Share</code> can share Windows/Linux computer's audio to Android phone over network, so your phone becomes the speaker of computer. (You needn't buy a new speaker😄.)</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+
+        <hr>
+    </body>
+</html>

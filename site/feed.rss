@@ -1,4 +1,177 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`sdk-nrf` nRF Connect SDK</title><category>cpp</category><category>embed</category><category>libc</category><category>sdk</category><pubDate>2026-12-02 09:26:06 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>‎TestFlightBeta Testing App -iOS App Store</title><category>ios</category><category>meta</category><category>misc</category><category>soft</category><pubDate>2026-12-02 01:58:57 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://apps.apple.com/us/app/testflight/id899247664">‎TestFlightBeta Testing App -iOS App Store </a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Send audio from Windows - AudioRelay</title><category>audio</category><category>netw</category><category>software</category><category>usb</category><category>wlan</category><pubDate>2026-12-02 12:47:55 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://audiorelay.net/docs/windows/stream-audio-from-your-pc-to-your-phone">Send audio from Windows - AudioRelay</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://community.audiorelay.net/"><code>AudioRelay</code> forum</a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> can resolve #tailscale easily</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #slop <a href="https://github.com/MengBad/lan-audio/"><code>lan-audio</code> LAN Audio captures system audio from a Windows PC via WASAPI Loopback and streams it in real-time to Android devices on the same local network. Supports Wi-Fi and USB (adb) connections with automatic mDNS discovery</a>
+<ul>
+<li>also #slop <a href="https://github.com/Clypus/AudioRelayPlus"><code>AudioRelayPlus</code> Android phone as a glitch-free, low-latency PC microphone (Windows/Linux) over Wi-Fi or USB: Opus + FEC, adaptive jitter buffer, auto-reconnect, RNNoise noise suppression, soundpad.</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/guicn555/RoomRelay"><code>RoomRelay</code> Stream Windows system or per-app audio to Sonos speakers over your local network.</a>
+<ul>
+<li>#sdr #ble <a href="https://github.com/cjenschede/ThetisLink"><code>ThetisLink</code> remote control for ANAN + Thetis SDR and Yaesu radios, audio, PTT, spectrum, LAN or optional internet relay.</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/mkckr0/audio-share"><code>Audio Share</code> can share Windows/Linux computer's audio to Android phone over network, so your phone becomes the speaker of computer. (You needn't buy a new speaker😄.)</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Any sufficiently advanced uninstaller is indistinguishable from malware</title><category>debugging</category><category>infosec</category><category>multithread</category><pubDate>2026-12-02 12:27:02 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=37491862">Any sufficiently advanced uninstaller is indistinguishable from malware</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://devblogs.microsoft.com/oldnewthing/20251204-00/?p=111841">read the standard output of an already-running process? - The Old New Thing</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> no you cant. have to DLL injection/ remote thread injection.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #windows <a href="https://learn.microsoft.com/en-us/windows/console/getstdhandle">GetStdHandle function - Windows Console</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 12:27:02 2026] #discussion <a href="https://news.ycombinator.com/item?id=50723511">Can we stop with the vulnerability fear, uncertainty and doubt, please</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>How the FART radio network works – µArt.cz</title><category>proto</category><category>protocol/fart</category><category>rf</category><pubDate>2026-12-02 12:21:31 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://uart.cz/3224/how-the-fart-radio-network-works/">How the FART radio network works – µArt.cz</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50687515">TCP/IP over the air with LinHT</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> now we even have FART in place of HART..</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Remote access windows PC over Tailscale</title><category>rdp</category><category>remote</category><category>windows</category><pubDate>2026-12-02 12:11:35 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.reddit.com/r/Tailscale/comments/15s67iq">Remote access windows PC over Tailscale</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> to punch through NAT.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #acronym CGNAT - <a href="https://wikipedia.org/wiki/Carrier-grade_NAT">Carrier-grade NAT</a>
+<ul>
+<li>imposed by ISPs.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/2pi9sn/de_escalating_tailscale_cgnat_conflict">De-escalating Tailscale CGNAT conflict</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://tailscale.com/kb/1095/secure-rdp-windows">Secure a Windows RDP server · Tailscale Docs</a>
+<ul>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/solutions/access-remote-desktops-using-windows-rdp">Access remote desktops using Windows RDP · Tailscale Docs</a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://tailscale.com/kb/1015/100.x-addresses">What are these 100.x.y.z addresses? · Tailscale Docs</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 12:11:35 2026] <a href="https://github.com/anshuman960/windows-11-rdp"><code>windows-11-rdp</code> GitHub Actions workflow to create a Windows 11 RDP environment using ngrok tunneling</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>KDEConnect Virtualmonitor</title><category>monitor</category><category>netw</category><category>remote</category><pubDate>2026-12-02 11:47:47 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.reddit.com/r/kde/comments/x3w9h4">KDEConnect Virtualmonitor</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://discuss.kde.org/t/how-do-i-use-virtual-display-in-kdeconnect/2413">How do I use virtual display in KDEconnect? - Help - KDE Discuss</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/kde/comments/1ihmtbd">KDE connect to use desktop from android (with live screen sharing)</a>
+<ul>
+<li><a href="https://github.com/KDE/krdp"><code>krdp</code> Remote Desktop Protocol server for the KDE Plasma desktop.</a></li>
+<li><a href="https://github.com/iiordanov/remote-desktop-clients">iiordanov/remote-desktop-clients: VNC, RDP, SPICE, and oVirt/RHEV/Proxmox Clients for Android and Blackberry 10</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>tangled · tightly-knit social coding</title><category>code/forge</category><category>prog</category><category>web</category><pubDate>2026-12-02 11:17:08 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://tangled.org/">tangled · tightly-knit social coding</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li>[Sun Nov  1 23:35:27 2026] quite like github pages, <a href="https://tangled.org/docs/sites/">Sites · Tangled Docs</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/g9jlyl/what_are_best_developer_tools_built">What are the best developer tools built around Markdown?</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/ymqjuj/tangled_hire_front_end_accessibility">Tangled, hire a front-end accessibility expert</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=46732213"><code>Radicle</code> The Sovereign Forge</a>
+<ul>
+<li>and there is comparison down this discussion.</li>
+<li><a href="https://news.ycombinator.com/item?id=49334209">Cursor launches <code>Origin</code>, GitHub alternative</a>
+<ul>
+<li><a href="https://agentmgmt.dev/">Agent MGMT — The independent guide to coding agent orchestrators</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 11:17:08 2026] <a href="https://atmosphereaccount.com/">Atmosphere Account — The last social account you’ll ever need.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #code/forge <a href="https://knotless.dev/">knotless</a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50719485">ATProto's private data protocol is now in beta</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`triggers` Event triggering with Tekton!</title><category>cicd</category><category>debugger</category><category>k8s</category><category>scripting</category><category>wprog</category><pubDate>2026-12-02 10:55:53 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/tektoncd/triggers"><code>triggers</code> Event triggering with Tekton!</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/devops/comments/13s8jga">How do you debug CI/CD pipelines? Breakpoints?</a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I  wonder how people &quot;debug&quot; CI/CD pipelines.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>#utils #k8s : <a href="https://github.com/yokecd/yoke"><code>yoke</code>: Kubernetes Package Management as Code; infrastructure as code, but actually.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> another k8s tools.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/kmizrf/what_would_kubernetes_2_0_look_like">What Would a Kubernetes 2.0 Look Like</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/arnarg/nixidy"><code>nixidy</code>: Kubernetes GitOps with nix and Argo CD.</a>
+<ul>
+<li><a href="https://github.com/GoogleContainerTools/skaffold">skaffold: Easy and Repeatable Kubernetes Development</a></li>
+<li><a href="https://github.com/ThePhaseless/Interstellar">this guy's homelab stack also GitOps-oriented</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 10:55:53 2026] <a href="https://tailscale.com/docs/gitops"><code>GitOps</code> for Tailscale · Tailscale Docs</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>LAN - LPR protocol for LAN printer.</title><category>LAN</category><category>netw</category><category>printer</category><pubDate>2026-12-02 10:30:00 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://docs.gl-inet.com/router/en/4/interface_guide/lan/">LAN - LPR protocol for LAN printer.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://forum.openwrt.org/t/wireless-ap-as-a-usb-print-server/117113">Wireless AP as a usb print server - Installing and Using OpenWrt - OpenWrt Forum</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`sdk-nrf` nRF Connect SDK</title><category>cpp</category><category>embed</category><category>libc</category><category>sdk</category><pubDate>2026-12-02 09:26:06 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://github.com/nrfconnect/sdk-nrf"><code>sdk-nrf</code> nRF Connect SDK</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this is more on <code>zephyr</code> than other kinds of MCU vendor.</li>
@@ -90,7 +263,7 @@
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop #nightly at that.</li>
 </ul>
 </li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/tailscale/tailscale/issues/14476"><code>Tailscale</code> incompatible with <code>KDEConnect</code></a></li>
 <li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/darusc/Mousedroid"><code>Mousedroid</code> Use your android phone as a mouse &amp; keyboard</a></li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  1 21:38:56 2026] <a href="https://github.com/anasvhora284/input-leaf"><code>input-leaf</code> Android client for Input Leap - share keyboard &amp; mouse from your pc to your phone</a></li>
 </ul>
@@ -178,142 +351,6 @@
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50710269">Cloudflare Clairic System One Extraction Models Are Now Open-Weight</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://huggingface.co/Cloudflare/clairic"><code>clairic</code> · Hugging Face</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`tailscale funnel` command</title><category>cli</category><category>network</category><category>tailscale</category><category>tunnel</category><pubDate>2026-12-01 03:52:51 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://tailscale.com/docs/reference/tailscale-cli/funnel"><code>tailscale funnel</code> command</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/features/tailscale-serve">Tailscale Serve · Tailscale Docs</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> you will be asked to auth your tailnet again in main exit node... and be asked to optional to toggle funnel on.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>hibernate - What are hiberfil.sys and pagefile.sys files, and can I safely delete them?</title><category>ram</category><category>windows</category><pubDate>2026-12-01 03:43:56 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://superuser.com/questions/360381/what-are-hiberfil-sys-and-pagefile-sys-files-and-can-i-safely-delete-them">hibernate - What are hiberfil.sys and pagefile.sys files, and can I safely delete them?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> mine are 15 and 52 GB right now. And no, dont delete them.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>wiztree</code> since my usage are going thru the roof now...</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Manufactured Sand - Artificial Sand – What Is It and How to Make It?</title><category>construction</category><category>mate</category><pubDate>2026-12-01 12:28:25 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://cementindustrial.com/artificial-sand-guide/">Manufactured Sand - Artificial Sand – What Is It and How to Make It?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> 123k VND/cbm . which is really low. next to me some of the guys discussed about things like that.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>use winget to query version in scripts/strings expansion</title><category>pacman/winget</category><category>powershell</category><category>shim</category><category>snippet</category><pubDate>2026-12-01 11:58:18 AM</pubDate><content:encoded><![CDATA[<ul>
-<li>use winget to query version in scripts/strings expansion
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> you have to sometimes <code>winget update</code> to update database. then you have to refresh <code>Get-WinGetPackage</code></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> and quit current shell or so.
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">(Get-WinGetPackage lrreader).InstalledVersion
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> happened when you used internal update mechanism (e.g. LRReader or Discord..)</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>IETF language tag - BCP47</title><category>locale</category><category>misc</category><pubDate>2026-12-01 11:55:29 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/IETF_language_tag">IETF language tag - BCP47</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>HyperLynx | Siemens</title><category>analysis</category><category>pcba</category><category>power</category><category>signal/integrity</category><pubDate>2026-12-01 11:30:22 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.siemens.com/en-us/products/pcb/hyperlynx/">HyperLynx | Siemens</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>kicad</code> now support exporting to hyperlynx for further analysis.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Swiss franc - CHF</title><category>currency</category><category>europe</category><category>society</category><pubDate>2026-12-01 11:22:21 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Swiss_franc">Swiss franc - CHF</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`hydroxide` third-party, open-source ProtonMail CardDAV, IMAP and SMTP bridge</title><category>backend</category><category>email</category><pubDate>2026-12-01 11:16:21 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://codeberg.org/emersion/hydroxide"><code>hydroxide</code> third-party, open-source ProtonMail CardDAV, IMAP and SMTP bridge</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://proton.me/mail/bridge">Encrypt your desktop email app with Proton Mail Bridge in <code>scoop</code></a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://proton.me/support/bridge-cli-guide">Bridge CLI (command line interface) guide | Proton</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`ffprobe` find keyframes so I can ffmpeg things without fully reencode..</title><category>cli</category><category>ffmpeg</category><category>probe</category><category>snippet</category><pubDate>2026-11-30 04:51:34 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><code>ffprobe</code> find keyframes so I can ffmpeg things without fully reencode..
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>av1</code> have keyframes that is bigger than your resolutions.. hence you abruptly cut to 5-6 seconds on them.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffprobe -select_streams v:0 -skip_frame nokey -show_entries frame=pts_time -of csv=p=0 .\DreamsComeTrue-Aespa.webm |
-  ForEach-Object {
-    $t = [double]$_
-    &#39;{0:hh\:mm\:ss\.fff}&#39; -f [TimeSpan]::FromSeconds($t)
-  }
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> if you really brute force that out to find end of first chunk.. start of end chunk to your range.
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -y -ss 00:04 -to 00:05.333 -i .\DreamsComeTrue-Aespa.webm -c:v libsvtav1 -c:a libopus _a.mkv;
-ffmpeg -y -ss 00:05.333 -to 03:44 -i .\DreamsComeTrue-Aespa.webm -c copy _b.mkv;
-ffmpeg -y -ss 03:44 -to 03:45 -i .\DreamsComeTrue-Aespa.webm -c:v libsvtav1 -c:a libopus _c.mkv;
-&quot;file &#39;_a.mkv&#39;`nfile &#39;_b.mkv&#39;`nfile &#39;_c.mkv&#39;&quot; | Set-Content -Encoding ascii _l.txt;
-ffmpeg -y -f concat -safe 0 -i _l.txt -c copy .\DreamsComeTrue-Aespa-.mkv
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> to finally rework my shit
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">$S=1.85; $D=0.3;
-$FL=[double](ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 &#39;D:\ProgramDataD\3-Audio\proj\downloads\1. Dreams Come True.flac&#39;);
-$FL=3*60+18.8 # because the end have some void.
-$T=$S+$FL-$D;
-ffmpeg -i .\DreamsComeTrue-Aespa-.mkv -i &#39;D:\ProgramDataD\3-Audio\proj\downloads\1. Dreams Come True.flac&#39; -filter_complex &quot;[0:a]atrim=0:$($S+$D),asetpts=PTS-STARTPTS[head];[1:a]atrim=0:$FL,asetpts=PTS-STARTPTS[flac];[0:a]atrim=start=$T,asetpts=PTS-STARTPTS[tail];[head][flac]acrossfade=d=${D}:c1=qsin:c2=qsin[m1];[m1][tail]acrossfade=d=${D}:c1=qsin:c2=qsin[aout]&quot; -map 0:v:0 -map &quot;[aout]&quot; -map 0:a:0 -c:v copy -c:a:0 libopus -b:a:0 160k -c:a:1 copy -disposition:a:0 default -disposition:a:1 0 .\DreamsComeTrue-Aespa.mkv -y
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
