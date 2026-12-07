@@ -1,4 +1,241 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>impedance control vs line length matching - somewhat the same</title><category>pcb</category><category>proto</category><category>usb</category><pubDate>2026-12-06 06:40:33 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Heuristic</title><category>csci</category><category>definition</category><category>methodology</category><pubDate>2026-12-07 12:13:02 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Heuristic">Heuristic</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> pragmatic method that is not necessarily optimized, perfected, or rationalized, but is nevertheless &quot;good enough&quot; as an approximation or attribute substitution.[</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>URI redirection.. one-line</title><category>cli</category><category>proxy/reverse</category><category>scripting</category><pubDate>2026-12-06 09:26:58 PM</pubDate><content:encoded><![CDATA[<ul>
+<li>URI redirection.. one-line
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">caddy respond --listen :8080 --status 302 --header &quot;Location: https://drive.google.com/file/d/1eiEtOZjDZbnpVPEssuSqY_LGBujgUUv_&quot;
+# http://192.168.137.1:8080
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>networking - How to share files on double-NAT</title><category>filesystem</category><category>netw</category><category>sharing</category><pubDate>2026-12-06 09:16:34 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://superuser.com/questions/1558702/how-to-share-files-on-double-nat">networking - How to share files on double-NAT</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://easysend.co/developer-api">File Sharing API for Developers - Free, No Auth Required</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>How to set up text-to-speech using PowerShell (for pranks!) | PDQ</title><category>blog</category><category>powershell</category><category>tts</category><category>windows</category><pubDate>2026-12-06 05:23:51 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.pdq.com/blog/powershell-text-to-speech-examples/">How to set up text-to-speech using PowerShell (for pranks!) | PDQ</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> it's using .NET 4.8 so windows only.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li>#linux : <a href="https://askubuntu.com/questions/53896/natural-sounding-text-to-speech">Natural Sounding Text to Speech?</a>
+<ul>
+<li>#tui <a href="https://github.com/OpenVoiceOS/ovos-installer"><code>ovos-installer</code> OpenVoiceOS and HiveMind installer using Ansible with TUI</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/mediatechlab/tts-wrapper">TTS-Wrapper makes it easier to use text-to-speech APIs by providing a unified and easy-to-use interface.</a>
+<ul>
+<li>#cpp #ml #audio : <a href="https://github.com/ggml-org/whisper.cpp"><code>whisper.cpp</code> Port of OpenAI's Whisper model in C/C++</a>
+<ul>
+<li><a href="https://wikipedia.org/wiki/GGUF">GGUF model file format</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50633922">Ternary Bonsai 2.5 27B</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="https://github.com/k2-fsa/sherpa-onnx"><code>sherpa-onnx</code> Speech-to-text, text-to-speech</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 17:23:51 2026] <a href="https://news.ycombinator.com/item?id=50780836">MAI Transcribe 2.5: The new frontier of speech recognition</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Eponym</title><category>english</category><category>eponym</category><category>linguistic</category><category>meta</category><category>origin</category><category>vocab</category><pubDate>2026-12-06 11:41:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Eponym">Eponym</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> wago or <a href="https://wikipedia.org/wiki/Velcro">Velcro</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Power-line Communication (PLC) ICs, SoCs, Transceivers - STMicroelectronics</title><category>module</category><category>protocol/plc</category><pubDate>2026-12-06 11:38:19 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.st.com/en/interfaces-and-transceivers/power-line-transceivers.html">Power-line Communication (PLC) ICs, SoCs, Transceivers - STMicroelectronics</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://www.invertersupply.com/media/data/Solis_Manual_PLC_V1,2.pdf?srsltid=AfmBOoov637NnpPfQM_xbe_WN4H6M0E17Sr-XvixXhjrsW5-ebIcUDP8">Solis Manual PLC V1.2</a>
+<ul>
+<li>about PLC usage with inverter on a PV farm system...</li>
+<li>#acronym CCO is central coordinator. STA is station as usual.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.st.com/en/interfaces-and-transceivers/st8500.html">ST8500 Programmable power-line communication modem SoC</a>
+<ul>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://www.st.com/en/interfaces-and-transceivers/stknx.html">STKNX 4*4mm QFN24 Miniature KNX transceiver with voltage regulators and microcontroller</a>
+<ul>
+<li><a href="https://www.1home.io/blog/knx-cable-why-and-how/">KNX cable: Why and how?</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://www.st.com/en/interfaces-and-transceivers/stld1.html">STLD1 QFN24 Power-line communication dual line driver</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://www.xxter.com/en/what-is-the-difference-between-knx-system-design-and-traditional-building-automation/">What is the difference between KNX system design and traditional building automation? – xxter</a>
+<ul>
+<li>KNX system is 29-32VDC, around that.. It's literally powerline but DC. more wire as well.</li>
+<li><a href="https://sid.siemens.com/r/A6V11602351/22505934987__V6.3_en-US_13226780939">KNX PL-Link architecture (FLN) • Desigo Building automation system 6.3 Basic Documentation • Smart Information Delivery</a></li>
+<li><a href="https://www.ekinex.com/media/doc/STEKGD1TP4LVM_EN_v.1.0.pdf">one hardware which comply to KNX at 12/24/48VDC</a></li>
+</ul>
+</li>
+<li><a href="https://www.wago.com/global/installation-terminal-blocks-and-connectors/4-conductor-modular-pcb-connector/p/243-211">4-conductor modular PCB connector (WAGO 243-211)</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 11:38:19 2026] <a href="https://www.wago.com/us/products/electrical-interconnect/discover-wire-and-splicing-connectors">High-Performance Wire &amp; Splicing Connectors | WAGO USA | WAGO</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> more terminal block and solderless connector for high power application.. the brand is famous to the point of #eponym.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`lwpkt` protocol structure for multi-device communication focused on RS-485</title><category>embed</category><category>libc</category><category>protocol/rs485</category><pubDate>2026-12-06 11:31:03 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/MaJerle/lwpkt"><code>lwpkt</code> protocol structure for multi-device communication focused on RS-485</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li>#introduction #ee <a href="https://blog.mbedded.ninja/electronics/communication-protocols/rs-485-protocol/#specialised-tvs-diodes">RS-485 Protocol | mbedded.ninja</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/SbzTnny1BDocvE8DEyx0aw"><code>lwpkt</code> lightweight package protocol manager that helps you transfer data over a multi-device network</a>
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/e_yvMNMILzvpLtvmDw3iCw">Embedded lightweight communication protocol tool! - 嵌入式中轻量级通信协议利器！</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://mp.weixin.qq.com/s/jmgYYWlX-mkhAoL2-MRLFw">A lightweight ring buffer management library for embedded! - 适用于嵌入式的轻量级环缓冲区管理库！</a>
+<ul>
+<li>#buffer/ring : <a href="https://github.com/MaJerle/lwrb"><code>lwrb</code> Lightweight generic ring buffer manager library</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> useful for DMA, it's FIFO buffer.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 11:31:03 2026] #uart #rs485 <a href="https://mitxela.com/projects/flipflip#decoder-boards">FLIP Fluid using RS-485 UART Encoder Decoder Boards - mimic DMX &quot;universe&quot; here</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>MP1476 18V, 2A, 800kHz, High-Efficiency, Synchronous, Step-Down Converter in SOT563 Package</title><category>buck</category><category>module</category><category>pmic</category><pubDate>2026-12-06 11:23:23 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.monolithicpower.com/en/mp1476.html">MP1476 18V, 2A, 800kHz, High-Efficiency, Synchronous, Step-Down Converter in SOT563 Package</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so a 4.7-10uH is fine.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://components101.com/modules/mini360-dc-dc-buck-converter-module">Mini360 DC-DC Buck Converter Module Pinout, Datasheet, Features, Specs and Applications</a>
+<ul>
+<li>from mitxela's flipflip.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://icdayroi.com/mach-giam-ap-mini-360-dc-dc-3a">Mạch giảm áp Buck DC-DC Mini-360 3A</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>joystick for general public interaction with boards</title><category>hard</category><category>input/hmi</category><category>mcu</category><category>pcb</category><pubDate>2026-12-06 11:20:35 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://mitxela.com/projects/flipflip#joystick">joystick for general public interaction with boards</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>show top 10 largest items from git history</title><category>bash</category><category>cli</category><category>git</category><category>justfile</category><category>powershell</category><category>runner</category><pubDate>2026-12-06 10:59:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://askubuntu.com/questions/1259129/how-to-show-top-10-largest-items-from-git-history/1259248#1259248">show top 10 largest items from git history</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> #idea : in the mean time I do something like porting every bash script into powershell
+I could also put those small snippets into a recipe and run them like this.
+<pre class="syntax-highlighting"><code class="language-make"><span class="source makefile">[script(<span class="meta function makefile"><span class="entity name function makefile">&quot;C</span></span><span class="keyword operator assignment makefile">:</span><span class="meta function arguments makefile"><span class="string unquoted makefile">//Program Files//Git//bin//bash.exe&quot;,&quot;-eu&quot;)]</span></span><span class="meta function body makefile">
+</span><span class="meta function makefile"><span class="entity name function makefile">show-big-object</span></span><span class="keyword operator assignment makefile">:</span>
+<span class="meta function arguments makefile"></span><span class="meta function body makefile"></span><span class="meta function body makefile">    <span class="source shell"><span class="meta function-call shell"><span class="variable function shell">git</span></span><span class="meta function-call arguments shell"> ls-tree<span class="variable parameter option shell"><span class="punctuation definition parameter shell">  -</span>rl</span> HEAD</span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">sort</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>k4</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>n</span></span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">tail</span></span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">awk</span></span><span class="meta function-call arguments shell"> <span class="string quoted single shell"><span class="punctuation definition string begin shell">&#39;</span>{print $4, $5}<span class="punctuation definition string end shell">&#39;</span></span></span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">numfmt</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>to</span><span class="keyword operator assignment option shell">=</span>iec-i</span></span>
+</span></span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> there's better way to do, an example is in this <code>obsidian</code> vault justfile.
+<ul>
+<li>Workaround for <code>bash</code>/<code>bash.exe</code> issue is shim <code>bash.exe</code> to <code>sh.exe</code> in <code>~/.local/bin</code>
+So that <code>just</code> or <code>helix</code> can find the binary and act as normal...
+<ul>
+<li>and I happen to use <code>[script(&quot;sh&quot;,&quot;-eu&quot;)]</code> instead.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/casey/just/issues/2671">Cross-platform <code>sh</code> via <code>deno</code> or <code>busybox</code></a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50058528"><code>busybox</code> can serve HTTP.</a>
+<ul>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> serve via <code>busybox httpd -p 9000 -h . -f -v</code> with a <code>cgi-bin</code> folder dropped in current directory.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 10:59:17 2026] #cli/multicall <a href="https://github.com/reubeno/brush"><code>brush</code> bash/POSIX-compatible shell in Rust</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Coase theorem</title><category>definition</category><category>econ</category><category>theorem</category><pubDate>2026-12-06 10:52:36 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Coase_theorem">Coase theorem</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50772977">OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>impedance control vs line length matching - somewhat the same</title><category>pcb</category><category>proto</category><category>usb</category><pubDate>2026-12-06 06:40:33 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://www.reddit.com/r/ElectricalEngineering/comments/1fp8v3o">impedance control vs line length matching - somewhat the same</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -147,227 +384,6 @@ systems or programmers hardcoding rules is programs like ELIZA or Generalised Pr
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50687515">TCP/IP over the air with LinHT</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> now we even have FART in place of HART..</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Remote access windows PC over Tailscale</title><category>rdp</category><category>remote</category><category>windows</category><pubDate>2026-12-02 12:11:35 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.reddit.com/r/Tailscale/comments/15s67iq">Remote access windows PC over Tailscale</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> to punch through NAT.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #acronym CGNAT - <a href="https://wikipedia.org/wiki/Carrier-grade_NAT">Carrier-grade NAT</a>
-<ul>
-<li>imposed by ISPs.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/2pi9sn/de_escalating_tailscale_cgnat_conflict">De-escalating Tailscale CGNAT conflict</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://tailscale.com/kb/1095/secure-rdp-windows">Secure a Windows RDP server · Tailscale Docs</a>
-<ul>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/solutions/access-remote-desktops-using-windows-rdp">Access remote desktops using Windows RDP · Tailscale Docs</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://tailscale.com/kb/1015/100.x-addresses">What are these 100.x.y.z addresses? · Tailscale Docs</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 12:11:35 2026] <a href="https://github.com/anshuman960/windows-11-rdp"><code>windows-11-rdp</code> GitHub Actions workflow to create a Windows 11 RDP environment using ngrok tunneling</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>KDEConnect Virtualmonitor</title><category>monitor</category><category>netw</category><category>remote</category><pubDate>2026-12-02 11:47:47 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.reddit.com/r/kde/comments/x3w9h4">KDEConnect Virtualmonitor</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://discuss.kde.org/t/how-do-i-use-virtual-display-in-kdeconnect/2413">How do I use virtual display in KDEconnect? - Help - KDE Discuss</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/kde/comments/1ihmtbd">KDE connect to use desktop from android (with live screen sharing)</a>
-<ul>
-<li><a href="https://github.com/KDE/krdp"><code>krdp</code> Remote Desktop Protocol server for the KDE Plasma desktop.</a></li>
-<li><a href="https://github.com/iiordanov/remote-desktop-clients">iiordanov/remote-desktop-clients: VNC, RDP, SPICE, and oVirt/RHEV/Proxmox Clients for Android and Blackberry 10</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>tangled · tightly-knit social coding</title><category>code/forge</category><category>prog</category><category>web</category><pubDate>2026-12-02 11:17:08 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://tangled.org/">tangled · tightly-knit social coding</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>[Sun Nov  1 23:35:27 2026] quite like github pages, <a href="https://tangled.org/docs/sites/">Sites · Tangled Docs</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/g9jlyl/what_are_best_developer_tools_built">What are the best developer tools built around Markdown?</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/ymqjuj/tangled_hire_front_end_accessibility">Tangled, hire a front-end accessibility expert</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=46732213"><code>Radicle</code> The Sovereign Forge</a>
-<ul>
-<li>and there is comparison down this discussion.</li>
-<li><a href="https://news.ycombinator.com/item?id=49334209">Cursor launches <code>Origin</code>, GitHub alternative</a>
-<ul>
-<li><a href="https://agentmgmt.dev/">Agent MGMT — The independent guide to coding agent orchestrators</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 11:17:08 2026] <a href="https://atmosphereaccount.com/">Atmosphere Account — The last social account you’ll ever need.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #code/forge <a href="https://knotless.dev/">knotless</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50719485">ATProto's private data protocol is now in beta</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`triggers` Event triggering with Tekton!</title><category>cicd</category><category>debugger</category><category>k8s</category><category>scripting</category><category>wprog</category><pubDate>2026-12-02 10:55:53 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/tektoncd/triggers"><code>triggers</code> Event triggering with Tekton!</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/devops/comments/13s8jga">How do you debug CI/CD pipelines? Breakpoints?</a></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I  wonder how people &quot;debug&quot; CI/CD pipelines.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>#utils #k8s : <a href="https://github.com/yokecd/yoke"><code>yoke</code>: Kubernetes Package Management as Code; infrastructure as code, but actually.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> another k8s tools.</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/kmizrf/what_would_kubernetes_2_0_look_like">What Would a Kubernetes 2.0 Look Like</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/arnarg/nixidy"><code>nixidy</code>: Kubernetes GitOps with nix and Argo CD.</a>
-<ul>
-<li><a href="https://github.com/GoogleContainerTools/skaffold">skaffold: Easy and Repeatable Kubernetes Development</a></li>
-<li><a href="https://github.com/ThePhaseless/Interstellar">this guy's homelab stack also GitOps-oriented</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 10:55:53 2026] <a href="https://tailscale.com/docs/gitops"><code>GitOps</code> for Tailscale · Tailscale Docs</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>LAN - LPR protocol for LAN printer.</title><category>LAN</category><category>netw</category><category>printer</category><pubDate>2026-12-02 10:30:00 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://docs.gl-inet.com/router/en/4/interface_guide/lan/">LAN - LPR protocol for LAN printer.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://forum.openwrt.org/t/wireless-ap-as-a-usb-print-server/117113">Wireless AP as a usb print server - Installing and Using OpenWrt - OpenWrt Forum</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`sdk-nrf` nRF Connect SDK</title><category>cpp</category><category>embed</category><category>libc</category><category>sdk</category><pubDate>2026-12-02 09:26:06 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/nrfconnect/sdk-nrf"><code>sdk-nrf</code> nRF Connect SDK</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this is more on <code>zephyr</code> than other kinds of MCU vendor.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #baremetal <a href="https://github.com/nrfconnect/sdk-nrf-bm"><code>sdk-nrf-bm</code> NCS Bare Metal</a></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.nordicsemi.com/Nordic-news/2025/08/Nordic-Semiconductor-launches-nRF-Connect-SDK-Bare-Metal-option-for-nRF54L-Series">Nordic Semiconductor launches nRF Connect SDK Bare Metal option for nRF54L Series</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #annoucement <a href="https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/whats-new-in-bluetooth-v5-4-an-overview">What's new in Bluetooth v5.4: An overview - Blogs - Nordic Blog - Nordic DevZone</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #acronym: ESL : Electronic Shelf Label profile. good application for low power thing.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 09:26:06 2026] <a href="https://www.zhsunyco.com/user-cases/smart-office/">Digital Meeting Room Signage for office | NFC ESL</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>智能家居与Mesh-昂瑞微 OnMicro OM6629C / OM6626 | 官方网站</title><category>ble</category><category>mcu</category><category>network/mesh</category><pubDate>2026-12-02 09:22:21 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.onmicro.com.cn/znjj.html">智能家居与Mesh-昂瑞微 OnMicro OM6629C / OM6626 | 官方网站</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so this kind of BLE centric chip.. to provide BLE+RF capability to MCU+MPU is called data pump.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://community.renesas.com/wireles-connectivity/f/bluetooth-low-energy/53008/da14531-codeless-data-pump-building-custom-codeless-data-pump">BLE DA14531 Codeless Data pump, building custom data pump - Bluetooth Low Energy - Wireless Connectivity - Renesas Engineering Community</a>
-<ul>
-<li><a href="https://lpccs-docs.renesas.com/Tutorial_SDK6/codeless.html">18. CodeLess™ AT Commands — DA145XX Tutorial SDK Getting started</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.silabs.com/bluetooth/latest/bluetooth-electronic-shelf-label/">Bluetooth LE Electronic Shelf Label | Electronic Shelf Label | Bluetooth LE | latest | Silicon Labs</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #acronym <a href="https://www.bluetooth.com/learn-about-bluetooth/use-cases/electronic-shelf-labels/">BLE ESL: Electronic Shelf Labels</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.zhsunyco.com/digital-display-solution-for-small-retail-business/nfc-esls/">Access your ESL through NFC |SUNY</a>
-<ul>
-<li>or even proprietary #protocol <a href="https://www.zhsunyco.com/digital-display-solution-for-large-and-medium-retail-business/2-4ghz-esls/">Efficient 2.4GHz ESLs Provider |ZHSUNY</a></li>
-<li>#english #terminology <a href="https://wikipedia.org/wiki/Major_appliance">(Smart) White good - Major appliance</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Home of delightful curated lists of free software, open science and information sources</title><category>meta</category><category>misc</category><category>web/directory</category><pubDate>2026-12-02 08:09:05 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://codeberg.org/delightful-commons/delightful-commons">Home of delightful curated lists of free software, open science and information sources</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>User manual | Shizuku</title><category>adb</category><category>soft</category><category>software</category><pubDate>2026-12-01 10:04:42 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://shizuku.rikka.app/guide/setup/#start-by-connecting-to-a-computer">User manual | Shizuku</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">adb</span></span><span class="meta function-call arguments shell"> shell /data/app/<span class="meta group expansion tilde"><span class="variable language tilde shell">~</span></span><span class="meta group expansion tilde"><span class="variable language tilde shell">~</span></span>yXyS-3sPE4AlRbAo3Tj4RQ==/moe.shizuku.privileged.api-PI6F2CSGYVuv0EdJRTOt1A==/lib/arm64/libshizuku.so</span>
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`deskflow`</title><category>crossplatform</category><category>os</category><category>peripheral</category><category>remote</category><category>soft</category><pubDate>2026-12-01 09:38:56 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/deskflow/deskflow"><code>deskflow</code></a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>deskflow</code> is quite old... forked from <a href="https://github.com/debauchee/barrier"><code>barrier</code></a></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> [2025-02-25 01:41:26 PM] #android #windows #macos #ios <a href="https://apps.kde.org/kdeconnect/">KDE Connect - KDE Applications</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> across many OS. I choose this as the tools for mouse controller when I feel bored controlling mouse.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> shim to <code>kdec</code>.</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> only thing that work with keycode of modifiers key properly.(win/meta, alt, ctrl).
-<ul>
-<li>This could help me control computers with phones, from faraway which I need a pair of glasses.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop #nightly at that.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/tailscale/tailscale/issues/14476"><code>Tailscale</code> incompatible with <code>KDEConnect</code></a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/darusc/Mousedroid"><code>Mousedroid</code> Use your android phone as a mouse &amp; keyboard</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  1 21:38:56 2026] <a href="https://github.com/anasvhora284/input-leaf"><code>input-leaf</code> Android client for Input Leap - share keyboard &amp; mouse from your pc to your phone</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`SimpleX` first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!</title><category>network</category><category>social</category><category>soft</category><pubDate>2026-12-01 08:50:37 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/simplex-chat/simplex-chat"><code>SimpleX</code> first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/simplex-chat/simplexmq"><code>SimpleXMQ</code> reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
