@@ -1,4 +1,106 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Heuristic</title><category>csci</category><category>definition</category><category>methodology</category><pubDate>2026-12-07 12:13:02 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`ctrl+win+left`/`ctrl+win+right` switch focus to the top windows once you switch virtual desktop.</title><category>default</category><category>desktop</category><category>windows</category><pubDate>2026-12-07 10:06:59 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><code>ctrl+win+left</code>/<code>ctrl+win+right</code> switch focus to the top windows once you switch virtual desktop.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so if there is anything hijack your <code>win</code>/<code>meta</code> key like <code>ultraviewer</code> or <code>teamviewer</code> you will get stuck.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> switch focus to something non intrusive.</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec  7 22:06:59 2026] <a href="https://news.ycombinator.com/item?id=50793983">RCE Exploit in TeamViewer</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Rhombus - or equilateral quadrilateral.. a diamond but can be not parallelized</title><category>english</category><category>shape</category><pubDate>2026-12-07 10:00:04 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Rhombus">Rhombus - or equilateral quadrilateral.. a diamond but can be not parallelized</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> most famous could be the diamond or lozenge</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Parallelogram">Parallelogram - hình bình hành</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`crush` AI coding agent for your terminal</title><category>AI</category><category>cli</category><category>llm/agent</category><pubDate>2026-12-07 12:29:42 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/charmbracelet/crush"><code>crush</code> AI coding agent for your terminal</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #nightly. Require your API keys though.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://github.com/charmbracelet/crush#local-models"> Local Models </a>
+<ul>
+<li>can also be configured via OpenAI-compatible API, Ollama and LM Studio.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/openai/codex/discussions/33854">Using Codex CLI with llama.cpp local models via model_catalog.json · openai/codex · Discussion #33854</a>
+<ul>
+<li>and shell mode in codex is this <code>!</code> exclaimation that you can rerun in text input, and visible to the agent.
+<ul>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> exit shell mode by simply <code>backspace</code> in the start. <code>wt -d .</code> is the only way to launch a terminal on current dir
+<ul>
+<li>since right now codex dont have a whole thing baked in like <code>neovim</code>.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>#github <a href="https://github.com/charmbracelet/crush/issues/348">Github Copilot Model Support · Issue #348 · charmbracelet/crush</a>
+<ul>
+<li>nope, it wont be supported.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec  7 12:29:42 2026] <a href="https://news.ycombinator.com/item?id=50783316">Local models are good enough now</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> hoax, cant trust yet since 6 months ago there are <a href="https://news.ycombinator.com/item?id=48555993">quite similar word</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`Pi`</title><category>cli</category><category>harness</category><category>llm</category><category>tui</category><pubDate>2026-12-07 12:26:39 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://pi.dev/"><code>Pi</code></a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so pi work with Anthropic message. Right now it's my DeepSeek.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>cc-switch</code> I believe so.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://github.com/elidickinson/pi-claude-bridge">Claude Code inference provider Pi. Allows the use of Claude Code of Pro/Max subscriptions from pi.dev.</a></li>
+<li><a href="https://pi.dev/packages/pi-codex">pi-codex · Packages · Pi</a></li>
+<li><a href="https://github.com/can1357/oh-my-pi"><code>oh-my-pi</code> Coding agent with the IDE wired in. Built by Stencil Labs.</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>codex</code>, <code>claude</code>, <code>grok-cli</code> , every one of them are in <code>scoop</code>.</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec  7 12:26:39 2026] <a href="https://github.com/microsoft/FreeHand"><code>Freehand</code> agent harness, leaves the decisions to the model</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://microsoft.github.io/SkillOpt/agentopt/">AgentOpt · Optimizing every part of an agent system</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Visited links are purple – David Bushell – Web Dev (UK)</title><category>css</category><category>uiweb</category><category>url</category><pubDate>2026-12-07 12:22:20 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://dbushell.com/2026/11/16/visited-links/">Visited links are purple – David Bushell – Web Dev (UK)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Heuristic</title><category>csci</category><category>definition</category><category>methodology</category><pubDate>2026-12-07 12:13:02 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://wikipedia.org/wiki/Heuristic">Heuristic</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> pragmatic method that is not necessarily optimized, perfected, or rationalized, but is nevertheless &quot;good enough&quot; as an approximation or attribute substitution.[</li>
@@ -293,97 +395,6 @@ So that <code>just</code> or <code>helix</code> can find the binary and act as n
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Chiptune</title><category>audio</category><category>misc</category><category>music</category><pubDate>2026-12-03 11:34:52 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Chiptune">Chiptune</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> those so called 8-bit music, which is simplify melody based on sound chips.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #cpp #gui <a href="https://github.com/tildearrow/furnace"><code>furnace</code> multi-system chiptune tracker compatible with DefleMask modules</a></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=45356226">Greatest irony of the AI age: Humans hired to clean AI slop</a>
-<ul>
-<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> We have been doing this for decades. I was hired to correct and train speech
-recognition and OCR programs like 20 years ago, friend of mine corrected geolocated tags.
-In the history of AI systems you basically had people inputing Prolog rules in &quot;smart&quot;
-systems or programmers hardcoding rules is programs like ELIZA or Generalised Problem Solvers.
-<ul>
-<li>Human refine AI results is nothing new. It's labeled with new term and acronym as RLHF.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #culture  <a href="https://www.youtube.com/watch?v=_dUJvlpjwq4">Star Spangled Banner 8-Bit Chiptune</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 26 15:56:43 2026] #codec #library/cpp <a href="https://github.com/jarikomppa/audio2ay"><code>audio2ay</code> audio file to low rate AY data stream</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec  3 11:34:52 2026] <a href="https://news.ycombinator.com/item?id=50731512">B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> AI hire human now.</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>‎TestFlightBeta Testing App -iOS App Store</title><category>ios</category><category>meta</category><category>misc</category><category>soft</category><pubDate>2026-12-02 01:58:57 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://apps.apple.com/us/app/testflight/id899247664">‎TestFlightBeta Testing App -iOS App Store </a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Send audio from Windows - AudioRelay</title><category>audio</category><category>netw</category><category>software</category><category>usb</category><category>wlan</category><pubDate>2026-12-02 12:47:55 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://audiorelay.net/docs/windows/stream-audio-from-your-pc-to-your-phone">Send audio from Windows - AudioRelay</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://community.audiorelay.net/"><code>AudioRelay</code> forum</a></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> can resolve #tailscale easily</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #slop <a href="https://github.com/MengBad/lan-audio/"><code>lan-audio</code> LAN Audio captures system audio from a Windows PC via WASAPI Loopback and streams it in real-time to Android devices on the same local network. Supports Wi-Fi and USB (adb) connections with automatic mDNS discovery</a>
-<ul>
-<li>also #slop <a href="https://github.com/Clypus/AudioRelayPlus"><code>AudioRelayPlus</code> Android phone as a glitch-free, low-latency PC microphone (Windows/Linux) over Wi-Fi or USB: Opus + FEC, adaptive jitter buffer, auto-reconnect, RNNoise noise suppression, soundpad.</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/guicn555/RoomRelay"><code>RoomRelay</code> Stream Windows system or per-app audio to Sonos speakers over your local network.</a>
-<ul>
-<li>#sdr #ble <a href="https://github.com/cjenschede/ThetisLink"><code>ThetisLink</code> remote control for ANAN + Thetis SDR and Yaesu radios, audio, PTT, spectrum, LAN or optional internet relay.</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/mkckr0/audio-share"><code>Audio Share</code> can share Windows/Linux computer's audio to Android phone over network, so your phone becomes the speaker of computer. (You needn't buy a new speaker😄.)</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Any sufficiently advanced uninstaller is indistinguishable from malware</title><category>debugging</category><category>infosec</category><category>multithread</category><pubDate>2026-12-02 12:27:02 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=37491862">Any sufficiently advanced uninstaller is indistinguishable from malware</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://devblogs.microsoft.com/oldnewthing/20251204-00/?p=111841">read the standard output of an already-running process? - The Old New Thing</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> no you cant. have to DLL injection/ remote thread injection.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #windows <a href="https://learn.microsoft.com/en-us/windows/console/getstdhandle">GetStdHandle function - Windows Console</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  2 12:27:02 2026] #discussion <a href="https://news.ycombinator.com/item?id=50723511">Can we stop with the vulnerability fear, uncertainty and doubt, please</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>How the FART radio network works – µArt.cz</title><category>proto</category><category>protocol/fart</category><category>rf</category><pubDate>2026-12-02 12:21:31 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://uart.cz/3224/how-the-fart-radio-network-works/">How the FART radio network works – µArt.cz</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50687515">TCP/IP over the air with LinHT</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> now we even have FART in place of HART..</li>
 </ul>
 </li>
 </ul>
