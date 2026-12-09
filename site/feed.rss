@@ -1,4 +1,138 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`ctrl+win+left`/`ctrl+win+right` switch focus to the top windows once you switch virtual desktop.</title><category>default</category><category>desktop</category><category>windows</category><pubDate>2026-12-07 10:06:59 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`tailscale funnel` command</title><category>cli</category><category>network</category><category>tailscale</category><category>tunnel</category><pubDate>2026-12-09 12:35:12 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://tailscale.com/docs/reference/tailscale-cli/funnel"><code>tailscale funnel</code> command</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/reference/tailscale-cli/funnel#use-a-tcp-forwarder">use a tcp forwarder</a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> port 10000 by #default and normally changed</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/features/tailscale-serve">Tailscale Serve · Tailscale Docs</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> you will be asked to auth your tailnet again in main exit node... and be asked to optional to toggle funnel on.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/Tailscale/comments/1xcszfe">How safe is Tailscale Funnels?</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  9 00:35:12 2026] <a href="https://www.reddit.com/r/Tailscale/comments/1p8fym4">I'm confused about setting up &quot;tailscale serve --service&quot;. and now my brain hurts...help</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`ChronoMock` Run any Windows app at a different date without touching the system clock - and know whether it worked, change time speed: freeze or accelerate the clock, comes with date calculator, GUI + CLI</title><category>api</category><category>chrono</category><category>rust</category><category>test/integration</category><pubDate>2026-12-08 10:53:27 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/donislawdev/ChronoMock"><code>ChronoMock</code> Run any Windows app at a different date without touching the system clock - and know whether it worked, change time speed: freeze or accelerate the clock, comes with date calculator, GUI + CLI</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite #slop</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #tui #dashboard <a href="https://github.com/jchultarsky/mirador"><code>mirador</code> world clocks, calendar and agenda, weather, tasks, notes, markets, live system metrics in TUI</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite #slop</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`termux` USB mass storage mount (without rooting)</title><category>android</category><category>library</category><category>soft</category><category>usb</category><pubDate>2026-12-08 04:20:16 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/termux/termux-packages/issues/27035"><code>termux</code> USB mass storage mount (without rooting)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li>#python <a href="https://github.com/JacobTDC/asyncusb#built-in-termux-compatibility"><code>asyncusb</code></a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/MarkWllms/Termux-serial-tty">Termux-serial-tty: Termux adaption of USB UART driver based on libusb. Implemented as a relay of bulk endpoint data to Linux pipes.</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #rs232 <a href="https://github.com/MarkWllms/slirp-termux">slirp-termux: Updated SLIRP to run under Termux</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 16:20:16 2026] <a href="https://github.com/termux/termux-packages/pull/30715">addpkg(x11/kstars): 3.8.3 KDE KStars by 3ls-it · Pull Request #30715 · termux/termux-packages</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`searxng` metasearch engine which aggregates results from various search services and databases</title><category>host/self</category><category>meta</category><category>search</category><category>soft</category><pubDate>2026-12-08 03:02:58 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/searxng/searxng"><code>searxng</code> metasearch engine which aggregates results from various search services and databases</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://docs.searxng.org/user/search-syntax.html">Search syntax — SearXNG Documentation (2025.8.29+b8085d27a)</a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Metasearch_engine">Metasearch engine</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->  <a href="https://lobste.rs/s/ujlr19/uruky_paid_european_search_engine">Uruky - The Paid European Search Engine</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> Kagi.</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 15:02:58 2026] <a href="https://docs.searxng.org/dev/engines/offline/search-indexer-engines.html">Local Search APIs - <code>SearXNG</code> Documentation</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`ublacklist` Blocks specific sites from appearing in Google search results</title><category>browser</category><category>plugin</category><category>web</category><pubDate>2026-12-08 02:56:08 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/iorate/ublacklist"><code>ublacklist</code> Blocks specific sites from appearing in Google search results</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://chromewebstore.google.com/detail/ublacklist/pncfbmialoiaghdehhbnbhkkgmjanfhe">Chrome Extension pages</a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/cpp/comments/1fh82j9">cplusplus.com vs cppreference.com</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #comparison : <a href="https://www.reddit.com/r/cpp/comments/1lilmot">How good is w3schools for learning C++</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> fucking garbage.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 14:56:08 2026] <a href="https://news.ycombinator.com/item?id=50797973">Ask HN: Is learning a waste of time?</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>config files `ccswitch`</title><category>config</category><category>llm</category><category>swgui</category><category>telemetry</category><pubDate>2026-12-08 12:45:07 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/farion1231/cc-switch/blob/main/docs/user-manual/en/5-faq/5.1-config-files.md">config files <code>ccswitch</code></a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 12:45:07 2026] <a href="https://github.com/JinShichang/cc-switch-android/tree/main">JinShichang/cc-switch-android: codex-desktop-android 的专属配套工具：在 Android 上管理、切换 Codex 服务商与配置。</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Don&apos;t be a Meat Proxy</title><category>blog</category><category>llm</category><category>prog</category><category>software</category><pubDate>2026-12-08 11:36:46 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://meatproxy.me/">Don't be a Meat Proxy</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49458418">Meat CEO fired developers to make room for AI. Developers create open source AI CEO</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://github.com/ForeactLabs/OpenExecutive"><code>OpenExecutive</code> AI virtual executive team, single coherent executive persona backed by 8 specialist, FastAPI + Next</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`devicechain` IoT platform, ready for AI agents: MQTT, Sparkplug B, LwM2M and LoRaWAN ingest, rules, alarms, commands and OTA on Kubernetes, plus an MCP server that reads with the user&apos;s own permissions</title><category>http</category><category>iot</category><category>mqtt</category><category>ota</category><category>proto</category><pubDate>2026-12-08 10:57:02 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/devicechain-io/devicechain"><code>devicechain</code> IoT platform, ready for AI agents: MQTT, Sparkplug B, LwM2M and LoRaWAN ingest, rules, alarms, commands and OTA on Kubernetes, plus an MCP server that reads with the user's own permissions</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Network UPS Tools - Welcome</title><category>hard</category><category>power</category><category>ups</category><category>wifi</category><pubDate>2026-12-08 09:38:35 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://networkupstools.org/">Network UPS Tools - Welcome</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #esp32/s3 <a href="https://github.com/maverick1982/esp32-nut">esp32-nut: A standalone Network UPS Tools (NUT) server for ESP32-S3: connects USB HID UPS units (APC, Eaton, CyberPower, Powercom, EcoFlow…) and serves them over Wi-Fi to Home Assistant, NAS and any NUT client. Web UI, OTA updates, UPS commands. Say goodbye to the Pi!</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`ctrl+win+left`/`ctrl+win+right` switch focus to the top windows once you switch virtual desktop.</title><category>default</category><category>desktop</category><category>windows</category><pubDate>2026-12-07 10:06:59 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><code>ctrl+win+left</code>/<code>ctrl+win+right</code> switch focus to the top windows once you switch virtual desktop.
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so if there is anything hijack your <code>win</code>/<code>meta</code> key like <code>ultraviewer</code> or <code>teamviewer</code> you will get stuck.</li>
@@ -128,8 +262,8 @@
 </ul>
 </li>
 </ul>
-]]></content:encoded></item><item><title>networking - How to share files on double-NAT</title><category>filesystem</category><category>netw</category><category>sharing</category><pubDate>2026-12-06 09:16:34 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://superuser.com/questions/1558702/how-to-share-files-on-double-nat">networking - How to share files on double-NAT</a>
+]]></content:encoded></item><item><title>How to share files on double-NAT</title><category>filesystem</category><category>netw</category><category>sharing</category><pubDate>2026-12-06 09:16:34 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://superuser.com/questions/1558702/how-to-share-files-on-double-nat">How to share files on double-NAT</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
@@ -229,172 +363,6 @@
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> more terminal block and solderless connector for high power application.. the brand is famous to the point of #eponym.</li>
 </ul>
 </li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`lwpkt` protocol structure for multi-device communication focused on RS-485</title><category>embed</category><category>libc</category><category>protocol/rs485</category><pubDate>2026-12-06 11:31:03 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/MaJerle/lwpkt"><code>lwpkt</code> protocol structure for multi-device communication focused on RS-485</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>#introduction #ee <a href="https://blog.mbedded.ninja/electronics/communication-protocols/rs-485-protocol/#specialised-tvs-diodes">RS-485 Protocol | mbedded.ninja</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/SbzTnny1BDocvE8DEyx0aw"><code>lwpkt</code> lightweight package protocol manager that helps you transfer data over a multi-device network</a>
-<ul>
-<li><a href="https://mp.weixin.qq.com/s/e_yvMNMILzvpLtvmDw3iCw">Embedded lightweight communication protocol tool! - 嵌入式中轻量级通信协议利器！</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://mp.weixin.qq.com/s/jmgYYWlX-mkhAoL2-MRLFw">A lightweight ring buffer management library for embedded! - 适用于嵌入式的轻量级环缓冲区管理库！</a>
-<ul>
-<li>#buffer/ring : <a href="https://github.com/MaJerle/lwrb"><code>lwrb</code> Lightweight generic ring buffer manager library</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> useful for DMA, it's FIFO buffer.</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 11:31:03 2026] #uart #rs485 <a href="https://mitxela.com/projects/flipflip#decoder-boards">FLIP Fluid using RS-485 UART Encoder Decoder Boards - mimic DMX &quot;universe&quot; here</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>MP1476 18V, 2A, 800kHz, High-Efficiency, Synchronous, Step-Down Converter in SOT563 Package</title><category>buck</category><category>module</category><category>pmic</category><pubDate>2026-12-06 11:23:23 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.monolithicpower.com/en/mp1476.html">MP1476 18V, 2A, 800kHz, High-Efficiency, Synchronous, Step-Down Converter in SOT563 Package</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so a 4.7-10uH is fine.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://components101.com/modules/mini360-dc-dc-buck-converter-module">Mini360 DC-DC Buck Converter Module Pinout, Datasheet, Features, Specs and Applications</a>
-<ul>
-<li>from mitxela's flipflip.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://icdayroi.com/mach-giam-ap-mini-360-dc-dc-3a">Mạch giảm áp Buck DC-DC Mini-360 3A</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>joystick for general public interaction with boards</title><category>hard</category><category>input/hmi</category><category>mcu</category><category>pcb</category><pubDate>2026-12-06 11:20:35 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://mitxela.com/projects/flipflip#joystick">joystick for general public interaction with boards</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>show top 10 largest items from git history</title><category>bash</category><category>cli</category><category>git</category><category>justfile</category><category>powershell</category><category>runner</category><pubDate>2026-12-06 10:59:17 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://askubuntu.com/questions/1259129/how-to-show-top-10-largest-items-from-git-history/1259248#1259248">show top 10 largest items from git history</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> #idea : in the mean time I do something like porting every bash script into powershell
-I could also put those small snippets into a recipe and run them like this.
-<pre class="syntax-highlighting"><code class="language-make"><span class="source makefile">[script(<span class="meta function makefile"><span class="entity name function makefile">&quot;C</span></span><span class="keyword operator assignment makefile">:</span><span class="meta function arguments makefile"><span class="string unquoted makefile">//Program Files//Git//bin//bash.exe&quot;,&quot;-eu&quot;)]</span></span><span class="meta function body makefile">
-</span><span class="meta function makefile"><span class="entity name function makefile">show-big-object</span></span><span class="keyword operator assignment makefile">:</span>
-<span class="meta function arguments makefile"></span><span class="meta function body makefile"></span><span class="meta function body makefile">    <span class="source shell"><span class="meta function-call shell"><span class="variable function shell">git</span></span><span class="meta function-call arguments shell"> ls-tree<span class="variable parameter option shell"><span class="punctuation definition parameter shell">  -</span>rl</span> HEAD</span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">sort</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>k4</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>n</span></span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">tail</span></span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">awk</span></span><span class="meta function-call arguments shell"> <span class="string quoted single shell"><span class="punctuation definition string begin shell">&#39;</span>{print $4, $5}<span class="punctuation definition string end shell">&#39;</span></span></span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">numfmt</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>to</span><span class="keyword operator assignment option shell">=</span>iec-i</span></span>
-</span></span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> there's better way to do, an example is in this <code>obsidian</code> vault justfile.
-<ul>
-<li>Workaround for <code>bash</code>/<code>bash.exe</code> issue is shim <code>bash.exe</code> to <code>sh.exe</code> in <code>~/.local/bin</code>
-So that <code>just</code> or <code>helix</code> can find the binary and act as normal...
-<ul>
-<li>and I happen to use <code>[script(&quot;sh&quot;,&quot;-eu&quot;)]</code> instead.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/casey/just/issues/2671">Cross-platform <code>sh</code> via <code>deno</code> or <code>busybox</code></a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50058528"><code>busybox</code> can serve HTTP.</a>
-<ul>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> serve via <code>busybox httpd -p 9000 -h . -f -v</code> with a <code>cgi-bin</code> folder dropped in current directory.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 10:59:17 2026] #cli/multicall <a href="https://github.com/reubeno/brush"><code>brush</code> bash/POSIX-compatible shell in Rust</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Coase theorem</title><category>definition</category><category>econ</category><category>theorem</category><pubDate>2026-12-06 10:52:36 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Coase_theorem">Coase theorem</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50772977">OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>impedance control vs line length matching - somewhat the same</title><category>pcb</category><category>proto</category><category>usb</category><pubDate>2026-12-06 06:40:33 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.reddit.com/r/ElectricalEngineering/comments/1fp8v3o">impedance control vs line length matching - somewhat the same</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>embedded - How does multimaster I2C work and its significance?</title><category>i2c</category><category>proto</category><pubDate>2026-12-04 04:02:36 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://electronics.stackexchange.com/questions/115577/how-does-multimaster-i2c-work-and-its-significance">embedded - How does multimaster I2C work and its significance?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>64K flash multi-function universal MCU</title><category>mcu</category><category>riscv</category><category>wch</category><pubDate>2026-12-04 08:09:17 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.wch.cn/products/CH32V006.html">64K flash multi-function universal MCU</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #blog <a href="https://mp.weixin.qq.com/s/1HtnthqD_F89ma6dPYWQRA">DIY projects done in those years with a 7 cent microcontroller CH32V003</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://www.wch.cn/products/CH32M006.html">5V Motor &amp; Power Drive MCU CH32M006</a>
-<ul>
-<li><a href="https://www.wch.cn/products/CH32V007.html">MCU for Basic Motor Applications CH32V007</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec  4 08:09:17 2026] <a href="https://github.com/WeActStudio/WeActStudio.CH32L103Cx">WeActStudio/WeActStudio.CH32L103Cx: Software and hardware resources for WeAct CH32L103 development board.</a>
-<ul>
-<li><a href="https://www.wch.cn/products/CH32L103.html">PDUSB Low Power RISC-V Microcontroller CH32L103</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Network&apos;s Waterfall in Chrome Dev Tool to diagnose web rendering performance issue?</title><category>chrome</category><category>network</category><category>wprog</category><pubDate>2026-12-03 12:14:16 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://stackoverflow.com/questions/42605476/how-to-use-networks-waterfall-in-chrome-dev-tool-to-diagnose-web-rendering-perf">Network's Waterfall in Chrome Dev Tool to diagnose web rendering performance issue?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
