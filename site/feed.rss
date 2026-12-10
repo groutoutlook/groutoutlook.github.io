@@ -1,4 +1,60 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`tailscale funnel` command</title><category>cli</category><category>network</category><category>tailscale</category><category>tunnel</category><pubDate>2026-12-09 12:35:12 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>openwrt-feed-st: OpenWrt feed for STMicroelectonics boards</title><category>buildsystem</category><category>libc</category><category>linux</category><category>network</category><category>stm32/mpu</category><pubDate>2026-12-09 10:10:44 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/bootlin/openwrt-feed-st/">openwrt-feed-st: OpenWrt feed for STMicroelectonics boards</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/bootlin/elixir">Elixir Cross Referencer</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> I see a device pop up on my wireless scanning.
+<ul>
+<li><a href="https://elixir.bootlin.com">Live version</a>, default to linux's latest release.</li>
+<li>there are more in this, <code>toybox</code>, <code>u-boot</code>, <a href="https://github.com/barebox/barebox"><code>barebox</code> bootloader</a>, etc...</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/rockchip-linux/u-boot"><code>u-boot</code> U-Boot tree for pending commits</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=46066280">Linux Kernel Explorer&quot;&quot;</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #mcu/wch CH32V303 <a href="https://bootlin.com/engineering/zephyr/">Zephyr engineering - Bootlin</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #build #prod/flash <a href="https://github.com/zephyrproject-rtos/west"><code>west</code> West, Zephyr's meta-tool</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://docs.nordicsemi.com/bundle/ncs-latest/page/zephyr/develop/west/index.html"><code>West</code> in nrf54 development.</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  9 10:10:44 2026] <a href="https://mcuoneclipse.com/2026/11/29/flashing-zephyr-applications-with-west-flash-runners-linkserver-j-link-more/">Flashing Zephyr Applications with west flash: Runners, LinkServer, J-Link &amp; More | MCU on Eclipse</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Elf Loader</title><category>embed</category><category>firmware/mcu</category><category>libc</category><category>ota</category><pubDate>2026-12-09 10:04:44 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://ourembeddeds.github.io/blog/2020/08/16/elf-loader/">Elf Loader</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> some explaination about MMU on modern CPU and how to execute ELF in MCU.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://ourembeddeds.github.io/blog/2020/11/02/armv7m-semihosting/">Remote control via semihosting</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://ourembeddeds.github.io/blog/2020/09/21/arm7m-startup-ldscript/">Armv7m Startup (2) - Linker script</a>
+<ul>
+<li>more explaination about linker scripts</li>
+</ul>
+</li>
+<li><a href="https://mklimenko.github.io/english/2018/11/02/disable-semihosting/">Disable semihosting with ARM Compiler 5/6 | GNSS C++ solutions</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 26 17:34:00 2026] <a href="https://www.qemu.org/docs/master/about/emulation.html#semihosting">Emulation and semihosting <code>QEMU</code> documentation</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/groutoutlook/cortex-m-qemu">cortex-m-qemu</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  9 10:04:44 2026] <a href="https://mcuoneclipse.com/2023/03/09/using-semihosting-the-direct-way/">Using Semihosting the direct Way | MCU on Eclipse</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`tailscale funnel` command</title><category>cli</category><category>network</category><category>tailscale</category><category>tunnel</category><pubDate>2026-12-09 12:35:12 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://tailscale.com/docs/reference/tailscale-cli/funnel"><code>tailscale funnel</code> command</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/reference/tailscale-cli/funnel#use-a-tcp-forwarder">use a tcp forwarder</a></li>
@@ -305,64 +361,6 @@
 </ul>
 </li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 17:23:51 2026] <a href="https://news.ycombinator.com/item?id=50780836">MAI Transcribe 2.5: The new frontier of speech recognition</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Eponym</title><category>english</category><category>eponym</category><category>linguistic</category><category>meta</category><category>origin</category><category>vocab</category><pubDate>2026-12-06 11:41:17 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Eponym">Eponym</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> wago or <a href="https://wikipedia.org/wiki/Velcro">Velcro</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Power-line Communication (PLC) ICs, SoCs, Transceivers - STMicroelectronics</title><category>module</category><category>protocol/plc</category><pubDate>2026-12-06 11:38:19 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.st.com/en/interfaces-and-transceivers/power-line-transceivers.html">Power-line Communication (PLC) ICs, SoCs, Transceivers - STMicroelectronics</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://www.invertersupply.com/media/data/Solis_Manual_PLC_V1,2.pdf?srsltid=AfmBOoov637NnpPfQM_xbe_WN4H6M0E17Sr-XvixXhjrsW5-ebIcUDP8">Solis Manual PLC V1.2</a>
-<ul>
-<li>about PLC usage with inverter on a PV farm system...</li>
-<li>#acronym CCO is central coordinator. STA is station as usual.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.st.com/en/interfaces-and-transceivers/st8500.html">ST8500 Programmable power-line communication modem SoC</a>
-<ul>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://www.st.com/en/interfaces-and-transceivers/stknx.html">STKNX 4*4mm QFN24 Miniature KNX transceiver with voltage regulators and microcontroller</a>
-<ul>
-<li><a href="https://www.1home.io/blog/knx-cable-why-and-how/">KNX cable: Why and how?</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://www.st.com/en/interfaces-and-transceivers/stld1.html">STLD1 QFN24 Power-line communication dual line driver</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://www.xxter.com/en/what-is-the-difference-between-knx-system-design-and-traditional-building-automation/">What is the difference between KNX system design and traditional building automation? – xxter</a>
-<ul>
-<li>KNX system is 29-32VDC, around that.. It's literally powerline but DC. more wire as well.</li>
-<li><a href="https://sid.siemens.com/r/A6V11602351/22505934987__V6.3_en-US_13226780939">KNX PL-Link architecture (FLN) • Desigo Building automation system 6.3 Basic Documentation • Smart Information Delivery</a></li>
-<li><a href="https://www.ekinex.com/media/doc/STEKGD1TP4LVM_EN_v.1.0.pdf">one hardware which comply to KNX at 12/24/48VDC</a></li>
-</ul>
-</li>
-<li><a href="https://www.wago.com/global/installation-terminal-blocks-and-connectors/4-conductor-modular-pcb-connector/p/243-211">4-conductor modular PCB connector (WAGO 243-211)</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 11:38:19 2026] <a href="https://www.wago.com/us/products/electrical-interconnect/discover-wire-and-splicing-connectors">High-Performance Wire &amp; Splicing Connectors | WAGO USA | WAGO</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> more terminal block and solderless connector for high power application.. the brand is famous to the point of #eponym.</li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
