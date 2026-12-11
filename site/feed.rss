@@ -1,4 +1,80 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>openwrt-feed-st: OpenWrt feed for STMicroelectonics boards</title><category>buildsystem</category><category>libc</category><category>linux</category><category>network</category><category>stm32/mpu</category><pubDate>2026-12-09 10:10:44 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Bring back netbooks please</title><category>blog</category><category>device/handheld</category><category>hard</category><category>mpu</category><pubDate>2026-12-11 08:07:03 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=50844197">Bring back netbooks please</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite a nice form factor of mini PC.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`std::hypot`, std::hypotf, std::hypotl</title><category>cpp</category><category>float</category><category>lang</category><category>math</category><category>numeric</category><pubDate>2026-12-10 08:06:31 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://cppreference.com/cpp/numeric/math/hypot"><code>std::hypot</code>, std::hypotf, std::hypotl</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Hypotenuse">Hypotenuse</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`bb` agent IDE that builds itself</title><category>ai/harness</category><category>android</category><category>ide</category><category>windows</category><pubDate>2026-12-10 05:11:23 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/get-bb/bb"><code>bb</code> agent IDE that builds itself</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50749139">Rex is now available to everyone</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50825254">HashiCorp has identified unauthorized access to HCP Terraform</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>herdr</code>, <code>t3code</code> and some more.. btw t3 code is seen as super lame. kinda agree.</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>CAN FD for Remote Hardware Debugging of Cortex-M Devices | MCU on Eclipse</title><category>can/fd</category><category>mcu</category><category>proto</category><pubDate>2026-12-10 03:34:04 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://mcuoneclipse.com/2025/09/25/using-can-fd-for-remote-hardware-debugging-of-cortex-m-devices/">CAN FD for Remote Hardware Debugging of Cortex-M Devices | MCU on Eclipse</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> use DebugMonitor in Cortex M0+.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://blog.csdn.net/m0_38106923/article/details/152052101">为何CAN FD还不能大规模取代CAN总线？_canfd什么时候出来的</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> CAN XL(3rd gen, #successor to CAN FD), EtherCAT.
+<ul>
+<li><a href="https://electronics.stackexchange.com/questions/671855/why-do-microcontrollers-always-need-external-can-tranceiver#671876">MCU need external CAN transceiver</a></li>
+<li><a href="https://www.eevblog.com/forum/projects/is-cat5-ok-for-can-bus/">Is CAT5 OK for CAN bus?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted -->  On cars and trucks its just a 0.35mm pair with 50ish twists per metre and
+it can runs up to 1M baud or more, being can 2.0b or even can FD.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 10 15:34:04 2026] #can #pcb <a href="https://community.nxp.com/t5/S32K/CAN-Communication-without-transceiver-using-s32k144-and-another/m-p/2109452">CAN Communication without transceiver using s32k144 and another controller - NXP Community</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://community.nxp.com/t5/S32K/One-Wire-Communication-with-S32k146/m-p/1838993">One Wire Communication with S32k146</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`magnitude` spread models across your GPU, RAM, and SSD so they run on Macs and PCs</title><category>ai/inference</category><category>host/self</category><category>llm</category><category>swgui</category><pubDate>2026-12-10 09:29:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/magnitudedev/magnitude"><code>magnitude</code> spread models across your GPU, RAM, and SSD so they run on Macs and PCs</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50806994">Local LLM development is here?</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>openwrt-feed-st: OpenWrt feed for STMicroelectonics boards</title><category>buildsystem</category><category>libc</category><category>linux</category><category>network</category><category>stm32/mpu</category><pubDate>2026-12-09 10:10:44 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://github.com/bootlin/openwrt-feed-st/">openwrt-feed-st: OpenWrt feed for STMicroelectonics boards</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -275,92 +351,6 @@
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://microsoft.github.io/SkillOpt/agentopt/">AgentOpt · Optimizing every part of an agent system</a></li>
 </ul>
 </li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Visited links are purple – David Bushell – Web Dev (UK)</title><category>css</category><category>uiweb</category><category>url</category><pubDate>2026-12-07 12:22:20 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://dbushell.com/2026/11/16/visited-links/">Visited links are purple – David Bushell – Web Dev (UK)</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Heuristic</title><category>csci</category><category>definition</category><category>methodology</category><pubDate>2026-12-07 12:13:02 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Heuristic">Heuristic</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> pragmatic method that is not necessarily optimized, perfected, or rationalized, but is nevertheless &quot;good enough&quot; as an approximation or attribute substitution.[</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>URI redirection.. one-line</title><category>cli</category><category>proxy/reverse</category><category>scripting</category><pubDate>2026-12-06 09:26:58 PM</pubDate><content:encoded><![CDATA[<ul>
-<li>URI redirection.. one-line
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">caddy respond --listen :8080 --status 302 --header &quot;Location: https://drive.google.com/file/d/1eiEtOZjDZbnpVPEssuSqY_LGBujgUUv_&quot;
-# http://192.168.137.1:8080
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>How to share files on double-NAT</title><category>filesystem</category><category>netw</category><category>sharing</category><pubDate>2026-12-06 09:16:34 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://superuser.com/questions/1558702/how-to-share-files-on-double-nat">How to share files on double-NAT</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://easysend.co/developer-api">File Sharing API for Developers - Free, No Auth Required</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>How to set up text-to-speech using PowerShell (for pranks!) | PDQ</title><category>blog</category><category>powershell</category><category>tts</category><category>windows</category><pubDate>2026-12-06 05:23:51 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.pdq.com/blog/powershell-text-to-speech-examples/">How to set up text-to-speech using PowerShell (for pranks!) | PDQ</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> it's using .NET 4.8 so windows only.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>#linux : <a href="https://askubuntu.com/questions/53896/natural-sounding-text-to-speech">Natural Sounding Text to Speech?</a>
-<ul>
-<li>#tui <a href="https://github.com/OpenVoiceOS/ovos-installer"><code>ovos-installer</code> OpenVoiceOS and HiveMind installer using Ansible with TUI</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/mediatechlab/tts-wrapper">TTS-Wrapper makes it easier to use text-to-speech APIs by providing a unified and easy-to-use interface.</a>
-<ul>
-<li>#cpp #ml #audio : <a href="https://github.com/ggml-org/whisper.cpp"><code>whisper.cpp</code> Port of OpenAI's Whisper model in C/C++</a>
-<ul>
-<li><a href="https://wikipedia.org/wiki/GGUF">GGUF model file format</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50633922">Ternary Bonsai 2.5 27B</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><a href="https://github.com/k2-fsa/sherpa-onnx"><code>sherpa-onnx</code> Speech-to-text, text-to-speech</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec  6 17:23:51 2026] <a href="https://news.ycombinator.com/item?id=50780836">MAI Transcribe 2.5: The new frontier of speech recognition</a></li>
 </ul>
 </li>
 </ul>
