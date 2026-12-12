@@ -1,4 +1,120 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Bring back netbooks please</title><category>blog</category><category>device/handheld</category><category>hard</category><category>mpu</category><pubDate>2026-12-11 08:07:03 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Programming Vehicles in Games</title><category>blog</category><category>prog</category><pubDate>2026-12-12 07:05:46 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=50837498">Programming Vehicles in Games</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>c4 models as code - simon brown - ndc porto 2023</title><category>format/uml</category><category>prog</category><category>video</category><pubDate>2026-12-11 01:53:38 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://youtu.be/4HEd1EEQLR0">c4 models as code - simon brown - ndc porto 2023</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/c4_model">c4 model - wikipedia</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>#web : <a href="https://c4model.com/">the c4 model for visualising software architecture</a></li>
+<li>#plugin: <a href="https://github.com/plantuml-stdlib/c4-plantuml">c4-plantuml combines the benefits of plantuml and the c4 model for providing a simple way of describing and communicate software architectures</a></li>
+<li>#vscode/plugin: <a href="https://gitlab.com/systemticks/c4-grammar">c4-grammar · gitlab</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> [Fri Sep 25 15:57:19 2026] <a href="https://github.com/likec4/likec4"><code>likec4</code>: Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49833867">Show HN: Whiteboard (YC W26) – An open-source IDE for thoughtful software design</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Nov 17 22:15:55 2026] <a href="https://github.com/likec4/likec4">likec4/likec4: Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 11 13:53:38 2026] <a href="https://github.com/ballerina-platform/ballerina-lang">ballerina-platform/ballerina-lang: The Ballerina Programming Language</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50843876">Visualizing code helps a lot</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Is your son an open source AI hacker?</title><category>culture</category><category>humor</category><pubDate>2026-12-11 01:49:07 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=50848787">Is your son an open source AI hacker?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> ridiculous of course.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Jumbo frame</title><category>ethernet</category><category>netw</category><category>tcpip</category><pubDate>2026-12-11 01:44:55 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Jumbo_frame">Jumbo frame</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://stackoverflow.com/questions/2613734/maximum-packet-size-for-a-tcp-connection">network programming - Maximum packet size for a TCP connection</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>padre mean father - Used as a form of address for a priest in Italy, Spain, Portugal, Latin America.</title><category>vocab</category><pubDate>2026-12-11 01:16:22 PM</pubDate><content:encoded><![CDATA[]]></content:encoded></item><item><title>`ollama` running Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.</title><category>AI</category><category>soft</category><pubDate>2026-12-11 12:10:58 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/ollama/ollama"><code>ollama</code> running Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>minja.hpp</code></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://github.com/menloresearch/cortex.cpp">cortex.cpp: Local AI API Platform</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49150470">Qwen3.8-Max: A New Bar for Coding and Cowork</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Sep  8 14:19:55 2026] <a href="https://news.ycombinator.com/item?id=49605767">Mistral raises €3B to make sovereign, open-weight AI the technology frontier</a>
+<ul>
+<li>well, lagger, bottom feeder is the antonym of frontier.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50289418">releasing the weights of Mistral Large 4</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 11 12:10:58 2026] <a href="https://wikipedia.org/wiki/GigaChat"><code>GigaChat</code> russian deepseek</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50847856">US govt and frontier AI labs plotting to quickly kill off open-weight AI models</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Deciding when to build a GitHub App - OAuth apps</title><category>cicd</category><category>code/forge</category><category>github</category><category>web/service</category><category>wprog</category><pubDate>2026-12-11 11:13:58 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/deciding-when-to-build-a-github-app">Deciding when to build a GitHub App - OAuth apps</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>mcpp-community/mcpp: A module-first build system for modern C++ — written in pure C++23/26, self-hosting, and agent-native</title><category>buildsystem</category><category>cmake</category><category>cpp</category><category>sdk</category><pubDate>2026-12-11 10:38:55 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/mcpp-community/mcpp">mcpp-community/mcpp: A module-first build system for modern C++ — written in pure C++23/26, self-hosting, and agent-native</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> another metabuild system like <code>cmake</code>.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> it's really rust-like tooling, very impressive work.</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Bring back netbooks please</title><category>blog</category><category>device/handheld</category><category>hard</category><category>mpu</category><pubDate>2026-12-11 08:07:03 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://news.ycombinator.com/item?id=50844197">Bring back netbooks please</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite a nice form factor of mini PC.</li>
@@ -208,149 +324,6 @@ it can runs up to 1M baud or more, being can 2.0b or even can FD.</li>
 </ul>
 </li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 14:56:08 2026] <a href="https://news.ycombinator.com/item?id=50797973">Ask HN: Is learning a waste of time?</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>config files `ccswitch`</title><category>config</category><category>llm</category><category>swgui</category><category>telemetry</category><pubDate>2026-12-08 12:45:07 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/farion1231/cc-switch/blob/main/docs/user-manual/en/5-faq/5.1-config-files.md">config files <code>ccswitch</code></a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 12:45:07 2026] <a href="https://github.com/JinShichang/cc-switch-android/tree/main">JinShichang/cc-switch-android: codex-desktop-android 的专属配套工具：在 Android 上管理、切换 Codex 服务商与配置。</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Don&apos;t be a Meat Proxy</title><category>blog</category><category>llm</category><category>prog</category><category>software</category><pubDate>2026-12-08 11:36:46 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://meatproxy.me/">Don't be a Meat Proxy</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49458418">Meat CEO fired developers to make room for AI. Developers create open source AI CEO</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://github.com/ForeactLabs/OpenExecutive"><code>OpenExecutive</code> AI virtual executive team, single coherent executive persona backed by 8 specialist, FastAPI + Next</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`devicechain` IoT platform, ready for AI agents: MQTT, Sparkplug B, LwM2M and LoRaWAN ingest, rules, alarms, commands and OTA on Kubernetes, plus an MCP server that reads with the user&apos;s own permissions</title><category>http</category><category>iot</category><category>mqtt</category><category>ota</category><category>proto</category><pubDate>2026-12-08 10:57:02 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/devicechain-io/devicechain"><code>devicechain</code> IoT platform, ready for AI agents: MQTT, Sparkplug B, LwM2M and LoRaWAN ingest, rules, alarms, commands and OTA on Kubernetes, plus an MCP server that reads with the user's own permissions</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Network UPS Tools - Welcome</title><category>hard</category><category>power</category><category>ups</category><category>wifi</category><pubDate>2026-12-08 09:38:35 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://networkupstools.org/">Network UPS Tools - Welcome</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #esp32/s3 <a href="https://github.com/maverick1982/esp32-nut">esp32-nut: A standalone Network UPS Tools (NUT) server for ESP32-S3: connects USB HID UPS units (APC, Eaton, CyberPower, Powercom, EcoFlow…) and serves them over Wi-Fi to Home Assistant, NAS and any NUT client. Web UI, OTA updates, UPS commands. Say goodbye to the Pi!</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`ctrl+win+left`/`ctrl+win+right` switch focus to the top windows once you switch virtual desktop.</title><category>default</category><category>desktop</category><category>windows</category><pubDate>2026-12-07 10:06:59 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><code>ctrl+win+left</code>/<code>ctrl+win+right</code> switch focus to the top windows once you switch virtual desktop.
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so if there is anything hijack your <code>win</code>/<code>meta</code> key like <code>ultraviewer</code> or <code>teamviewer</code> you will get stuck.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> switch focus to something non intrusive.</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec  7 22:06:59 2026] <a href="https://news.ycombinator.com/item?id=50793983">RCE Exploit in TeamViewer</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Rhombus - or equilateral quadrilateral.. a diamond but can be not parallelized</title><category>english</category><category>shape</category><pubDate>2026-12-07 10:00:04 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Rhombus">Rhombus - or equilateral quadrilateral.. a diamond but can be not parallelized</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> most famous could be the diamond or lozenge</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Parallelogram">Parallelogram - hình bình hành</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`crush` AI coding agent for your terminal</title><category>AI</category><category>cli</category><category>llm/agent</category><pubDate>2026-12-07 12:29:42 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/charmbracelet/crush"><code>crush</code> AI coding agent for your terminal</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #nightly. Require your API keys though.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://github.com/charmbracelet/crush#local-models"> Local Models </a>
-<ul>
-<li>can also be configured via OpenAI-compatible API, Ollama and LM Studio.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/openai/codex/discussions/33854">Using Codex CLI with llama.cpp local models via model_catalog.json · openai/codex · Discussion #33854</a>
-<ul>
-<li>and shell mode in codex is this <code>!</code> exclaimation that you can rerun in text input, and visible to the agent.
-<ul>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> exit shell mode by simply <code>backspace</code> in the start. <code>wt -d .</code> is the only way to launch a terminal on current dir
-<ul>
-<li>since right now codex dont have a whole thing baked in like <code>neovim</code>.</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>#github <a href="https://github.com/charmbracelet/crush/issues/348">Github Copilot Model Support · Issue #348 · charmbracelet/crush</a>
-<ul>
-<li>nope, it wont be supported.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec  7 12:29:42 2026] <a href="https://news.ycombinator.com/item?id=50783316">Local models are good enough now</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> hoax, cant trust yet since 6 months ago there are <a href="https://news.ycombinator.com/item?id=48555993">quite similar word</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`Pi`</title><category>cli</category><category>harness</category><category>llm</category><category>tui</category><pubDate>2026-12-07 12:26:39 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://pi.dev/"><code>Pi</code></a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> so pi work with Anthropic message. Right now it's my DeepSeek.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>cc-switch</code> I believe so.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://github.com/elidickinson/pi-claude-bridge">Claude Code inference provider Pi. Allows the use of Claude Code of Pro/Max subscriptions from pi.dev.</a></li>
-<li><a href="https://pi.dev/packages/pi-codex">pi-codex · Packages · Pi</a></li>
-<li><a href="https://github.com/can1357/oh-my-pi"><code>oh-my-pi</code> Coding agent with the IDE wired in. Built by Stencil Labs.</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>codex</code>, <code>claude</code>, <code>grok-cli</code> , every one of them are in <code>scoop</code>.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec  7 12:26:39 2026] <a href="https://github.com/microsoft/FreeHand"><code>Freehand</code> agent harness, leaves the decisions to the model</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://microsoft.github.io/SkillOpt/agentopt/">AgentOpt · Optimizing every part of an agent system</a></li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
