@@ -1,7 +1,7 @@
 <!DOCTYPE html>
     <head>
         <meta charset="UTF-8">
-        <title>TIL: &#x60;comrak&#x60;: CommonMark + GFM compatible Markdown parser and renderer</title>
+        <title>TIL: &#x60;comrak&#x60; CommonMark + GFM compatible Markdown parser and renderer</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/blog/syntect.css">
         <link rel="stylesheet" href="/blog/style.css">
@@ -18,7 +18,7 @@
         </nav>
 
         <header class="til-header">
-            <h1 class="til-title" title="&#x60;comrak&#x60;: CommonMark + GFM compatible Markdown parser and renderer"><code>comrak</code>: CommonMark + GFM compatible Markdown parser and renderer</h1>
+            <h1 class="til-title" title="&#x60;comrak&#x60; CommonMark + GFM compatible Markdown parser and renderer"><code>comrak</code> CommonMark + GFM compatible Markdown parser and renderer</h1>
         </header>
 
         <div class="til-subheader">
@@ -76,7 +76,7 @@
 
         <div class="til-content">
             <ul>
-<li><a href="https://github.com/kivikakk/comrak"><code>comrak</code>: CommonMark + GFM compatible Markdown parser and renderer</a>
+<li><a href="https://github.com/kivikakk/comrak"><code>comrak</code> CommonMark + GFM compatible Markdown parser and renderer</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> convert from a markdown file with the path into HTML in the stdout.
 <ul>
@@ -98,11 +98,9 @@ comrak $jtb[&quot;fm&quot;] &gt; ($a = New-TemporaryFile -extension html); msedg
 </li>
 </ul>
 </li>
-<li>
-<h2><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></h2>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> you could pipe to a Temp file and let <code>miniserve</code> serve it.
 <ul>
-<li>you could pipe to a Temp file and let <code>miniserve</code> serve it.</li>
-<li>#nodejs #cli #pipeline <a href="https://github.com/kessler/node-bcat">node-bcat: A pipe to browser utility</a>
+<li>#nodejs #cli #pipeline <a href="https://github.com/kessler/node-bcat"><code>node-bcat</code> pipe to browser utility</a>
 <ul>
 <li>#alternative : <a href="https://unix.stackexchange.com/questions/271945/how-to-pipe-html-into-lynx">How to pipe html into lynx?</a>
 <pre class="syntax-highlighting"><code class="language-powershell"><span class="text plain">cat ./a-file-ends-with.html | lynx -stdin        
@@ -112,7 +110,7 @@ comrak $jtb[&quot;fm&quot;] &gt; ($a = New-TemporaryFile -extension html); msedg
 </li>
 </ul>
 </li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> it can let me render markdown on the fly.</li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> used in <code>zola</code> <a href="https://github.com/pulldown-cmark/pulldown-cmark#pulldown-cmark"><code>pulldown-cmark</code> efficient, reliable parser for CommonMark, a standard dialect of Markdown</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
 <ul>

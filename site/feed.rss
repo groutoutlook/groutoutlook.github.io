@@ -1,4 +1,339 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Programming Vehicles in Games</title><category>blog</category><category>prog</category><pubDate>2026-12-12 07:05:46 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>USB3.0 copy control chip CH9339, the secret weapon of multi-machine collaboration</title><category>annoucement</category><category>module</category><category>usb</category><pubDate>2026-12-13 08:47:20 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://mp.weixin.qq.com/s/xfnfif9BtTE3rtI--lHkKA">USB3.0 copy control chip CH9339, the secret weapon of multi-machine collaboration</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this can have two USB host at the same time. USB CrossShare named...
+<ul>
+<li>USB/data/keyboard/mouse/screen sharing across two hosts, not just &quot;expanding a few USB ports&quot;, combine
+2 hosts + multiple USB peripherals + casting function + Type-C/PD power supply into &quot;cross-host sharing system&quot;</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> take/sink USB-PD and source to other device.</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/aEqu6BrB9IdVPXBB78JMEw">Supports screen casting/Windows screen expansion, USB 3.0 mirror casting chip CH9339 is here!</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://www.isdt.co/mp305.html?lang=en">MP305A/MP305B - ISDT</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/5b1PETq4tlCWpsSG8kMOOQ">Demonstration of the PowerPi MP305B WebLink web-based remote control system</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 08:47:20 2026] <a href="https://www.wch.cn/products/CH9347.html">移动电源与终端便捷通信的USB桥接芯片 CH9347</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #usb #battery #i2c <a href="https://mp.weixin.qq.com/s/lziESh_SguIVn553G_5fsQ">CH9347 QFN12 transparent transmit battery data, full duplex I2C, 2 UARTs, GPIO</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`fpp` Falcon Player</title><category>business</category><category>hard</category><category>lighting</category><category>rgb</category><category>software</category><pubDate>2026-12-13 01:53:01 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/FalconChristmas/fpp"><code>fpp</code> Falcon Player</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/xLightsSequencer/xLights"><code>xLights</code> has usb and E1.31 drivers, create playlists, schedule, test hardware, convert between different sequencers</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>5G MODEM Dev Board (GL-M2) | 5G Development Board for Customization — GL.iNet</title><category>evb</category><category>modem</category><category>proto</category><category>rf</category><pubDate>2026-12-12 04:49:42 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.gl-inet.com/products/gl-m2?variant=45270851322039">5G MODEM Dev Board (GL-M2) | 5G Development Board for Customization — GL.iNet</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> 225 usd from glinet including <a href="https://www.quectel.com/product/5g-rm520n-series/">5G RM520N</a>, Nano SIM.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`std::ceil`, std::ceilf, std::ceill</title><category>cpp</category><category>lang</category><category>math</category><pubDate>2026-12-12 02:01:40 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://cppreference.com/cpp/numeric/math/ceil"><code>std::ceil</code>, std::ceilf, std::ceill</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> ceil and floor function.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>20米小体积高集成dToF激光测距模块红外厘米精度工业激光雷达模组</title><category>hard</category><category>module</category><category>sensor</category><pubDate>2026-12-12 10:24:40 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://item.taobao.com/item.htm?id=751037798640">20米小体积高集成dToF激光测距模块红外厘米精度工业激光雷达模组</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> dToF direct time of flight.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted -->  <a href="http://www.shsenky.com/index.php?c=category&amp;id=1">Product Center_SenkyLaser LiDAR Ranging Sensor Depth Scan Camera</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #blog #hardware <a href="https://news.ycombinator.com/item?id=46472930">Revisiting the original Roomba and its simple architecture</a>
+<ul>
+<li>LiDAR is not camera. It just record depth.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 10:24:40 2026] #library <a href="https://github.com/ros-drivers/velodyne">ROS support for Velodyne 3D LIDARs</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>ESPHome on Shelly Gen2/Gen3/Gen4 devices, packs your app image into an official-style Shelly OTA ZIP, no UART needed.</title><category>esphome</category><category>firmware</category><category>hard</category><category>mqtt</category><pubDate>2026-12-12 10:17:44 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/oxynatOr/free-shelly-ota">ESPHome on Shelly Gen2/Gen3/Gen4 devices, packs your app image into an official-style Shelly OTA ZIP, no UART needed.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://shelly-api-docs.shelly.cloud/gen2/">Welcome! | Shelly Technical Documentation</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/bieniu/ha-shellies-discovery-gen2">Script that adds MQTT discovery support for Shellies Gen2+ devices</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>What is this port labeled &quot;ONT&quot; and what does it do?</title><category>acro</category><category>network</category><category>router</category><pubDate>2026-12-12 10:14:33 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://superuser.com/questions/596558/what-is-this-port-labeled-ont-and-what-does-it-do">What is this port labeled &quot;ONT&quot; and what does it do?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> ONT : Optical Network Terminal, which is the port ISP physically route to you.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://wikipedia.org/wiki/DSL_modem">DSL :  digital subscriber line modem</a>
+<ul>
+<li>Mostly a legacy, see <a href="https://superuser.com/questions/645365/convert-wireless-adsl-modem-router-into-a-wireless-access-point-possible">Convert Wireless ADSL Modem Router into a Wireless Access Point, possible?</a></li>
+<li>[2024-07-31 11:23:28 AM] #prog DSL is also Domain Specific Language.</li>
+</ul>
+</li>
+<li><a href="https://superuser.com/questions/1643216/understanding-fiber-internet-setup-using-my-wan-port-router">Understanding Fiber Internet Setup - Using my WAN port router</a>
+<ul>
+<li>ONT device isnt needed to be one with router, some ISPs provide them separatedly.</li>
+</ul>
+</li>
+<li><a href="https://wikipedia.org/wiki/GPON">GPON : gigabit-capable passive optical network</a>
+<ul>
+<li>#hardware #pcb/hdi <a href="https://dev.qmaxsys.com/case-studies/high-density-pcb-design-gpon-olt">High-Density PCB Design for a GPON OLT Networking Platform | Case Study</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> it's in VNPT gateway</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>#server/nas <a href="https://superuser.com/questions/226636/what-is-the-difference-between-dlna-and-upnp">What is the difference between DLNA and UPNP?</a>
+<ul>
+<li>UPnP : Universal Plug and Play and DLNA : Digital Living Network Alliance
+The latter is more of a legacy now, it's pratically the same as the former</li>
+<li>This is more like a feature of a NAS.
+<ul>
+<li><a href="https://www.reddit.com/r/kodi/comments/10wtpvy">SMB vs NFS vs DLNA vs UPNP</a></li>
+</ul>
+</li>
+<li><a href="https://github.com/MediaBrowser/Emby.Releases">Emby.Releases: Contains binary releases</a>
+<ul>
+<li><a href="https://emby.media/truenas-server.html"><code>Emby</code> Server for <code>TrueNAS</code></a></li>
+</ul>
+</li>
+<li><a href="https://github.com/danb35/freenas-iocage-nextcloud"><code>freenas-iocage-nextcloud</code> Script to create an iocage jail on FreeNAS for the latest Nextcloud 28 release, including Caddy, MariaDB or PostgreSQL, and Let's Encrypt</a>
+<ul>
+<li><a href="https://www.truenas.com/blog/truenas-vs-freenas-and-why-you-should-upgrade/">TrueNAS is the successor of FreeNAS</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="https://wikipedia.org/wiki/TR-069">TR-069</a>
+<ul>
+<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> TR069 is a SOAP-based protocol for communication between an internet
+service provider ACS : auto configuration server and CPE : customer-premises
+equipment.</li>
+<li>It's in the ONT gateway.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 10:14:33 2026] #re <a href="https://github.com/ResearcherPT/vnptmodemresearch">Dự án nghiên cứu khai thác modem VNPT các dòng H, NS, XS: phân tích firmware, UART, root shell, mở telnet/ssh và tùy chỉnh cấu hình</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`circt` Circuit IR Compilers and Tools</title><category>buildsystem</category><category>compiler/llvm</category><category>compsci</category><category>fpga</category><category>hls</category><category>verilog</category><pubDate>2026-12-12 10:07:11 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/llvm/circt"><code>circt</code> Circuit IR Compilers and Tools</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/google/xls"><code>XLS</code> Accelerated HW Synthesis</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`CherryUSB` USB host and device stack for embedded system with USB IP</title><category>api</category><category>firmware</category><category>usb/otg</category><pubDate>2026-12-12 10:04:26 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/cherry-embedded/CherryUSB"><code>CherryUSB</code> USB host and device stack for embedded system with USB IP</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this has USB DFU related source files, although I dont know will that work with AT32.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> #shell #scripting <a href="https://github.com/cherry-embedded/CherrySH"><code>CherrySH</code> shell designed for embedded applications</a>
+<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> just about anything here</span><span class="comment line number-sign shell">
+</span></span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> It has an example on it though. Using different pin than PA10/PA11</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> <a href="https://github.com/Links0617/wch-support-cherryusb">ch32 mcu support cherryusb</a>
+<ul>
+<li>#mcu <a href="https://www.wch.cn/products/CH32X315.html">USBSS support USB3.0多通道ADC高速MCU CH32X315 480MHz 480/64 Kb</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>cherrydap</code></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --><code>dfu-util</code>. <code>Microboot</code> as well.</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`CherryECAT` tiny and beautiful, highly real-time and low-jitter EtherCAT master stack, especially designed for MCUs running with RTOS</title><category>ethercat</category><category>firmware</category><category>libc</category><category>proto</category><pubDate>2026-12-12 10:03:00 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/cherry-embedded/CherryECAT"><code>CherryECAT</code> tiny and beautiful, highly real-time and low-jitter EtherCAT master stack, especially designed for MCUs running with RTOS</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`ffi` Call C libraries from Clojure, babashka and Node.js.</title><category>api</category><category>clojure</category><category>ffi</category><pubDate>2026-12-12 09:44:50 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/babashka/ffi"><code>ffi</code> Call C libraries from Clojure, babashka and Node.js.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/kylc/jank-imgui"><code>jank-imgui</code> Create Dear ImGui GUIs in jank</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/clojurenative/clojurenative"><code>clojurenative</code> native Clojure dialect with seamless C++/LLVM interop</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50857365">Jank is being renamed to ClojureNative</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>DEAD `lnk` - `git` dotfiles management that doesn&apos;t suck.</title><category>cli</category><category>crossplatform</category><category>dotfiles</category><category>manager/dotfile</category><pubDate>2026-12-12 09:01:12 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/yarlson/lnk">DEAD <code>lnk</code> - <code>git</code> dotfiles management that doesn't suck.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=44080410">Show HN: Lnk – Git-native dotfiles manager</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> DEAD <a href="https://github.com/bbkane/fling"><code>fling</code> File/directory symlinker similar to <code>stow</code>.</a>
+<ul>
+<li>DEAD <a href="https://github.com/volllly/rotz"><code>rotz</code> dotfile manager and dev environment bootstrapper written in Rust.</a></li>
+<li>DEAD <a href="https://github.com/oknozor/toml-bombadil"><code>bombadil</code> - dotfile manager with templating</a>
+<ul>
+<li>the only modern one which appear in <code>pacman</code> beside <code>chezmoi</code>. but just dead now.</li>
+</ul>
+</li>
+<li>LIMBO <a href="https://github.com/SuperCuber/dotter"><code>dotter</code> A dotfile manager and templater written in rust </a>
+<ul>
+<li>Have to clone and <code>makepkg</code> for this, made me unregister once.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 09:01:12 2026] everything, dead. Only <code>chezmoi</code> prevailed.</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Silego Technology Inc.</title><category>acronym</category><category>analog</category><category>ic</category><category>module</category><pubDate>2026-12-12 08:38:43 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Silego_Technology_Inc.">Silego Technology Inc.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> SLG4E42232V is their chips... CMIC - Configurable mixed-signal IC.. I2C flash.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.renesas.com/en/products/programmable-mixed-signal-asic-ip-products/greenpak-programmable-mixed-signal-products">GreenPAK™ Programmable Mixed-Signal Products | Renesas</a>
+<ul>
+<li>All about GreenPAK board.
+<ul>
+<li>Mixed between analog and digital signal.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://www.eevblog.com/forum/fpga/help-finding-a-small-and-low-cost-programable-logic-ic/?all">Help finding a small and low cost programable logic IC.</a></li>
+<li><a href="https://www.eevblog.com/forum/fpga/renesas-lowest-cost-forgefpga-low-density-fpga-free-eval-boards/?all">Renesas &quot;lowest cost&quot; ForgeFPGA low-density FPGA - free eval boards</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Jul 31 12:24:49 2026] 3rd Party board : <a href="https://github.com/vicharak-in/shrike">Shrike : MCU + SLG47910</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #meta <a href="https://github.com/drik245/v4k_shrike">projects as a refrence with Shrike-Lite/ ShrikeFi</a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> <a href="https://github.com/vicharak-in/shrike_projects">Project Repository for <code>shrike</code></a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 08:38:43 2026] <a href="https://www.renesas.com/en/products/programmable-logic/analogpak#product-portfolio">AnalogPAK: Programmable Mixed‑Signal with Advanced Analog Features | Renesas</a>
+<ul>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #ide <a href="https://github.com/fred-corp/greenpak-starter">greenpak starter cpld - yosys required</a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.youtube.com/watch?v=T4epSgPk52Q">How to Program the GreenPAK SLG47004V Chip</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>急 / jí / cấp</title><category>chinese</category><category>vocab</category><pubDate>2026-12-12 08:26:10 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://hvdic.thivien.net/whv/%E6%80%A5">急 / jí / cấp</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> gấp or so.this is close to vietnamese.. the canton pronounciation</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`skate` personal key value store</title><category>cli/utils</category><category>golang</category><category>soft</category><pubDate>2026-12-12 08:20:59 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/charmbracelet/skate"><code>skate</code> personal key value store </a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://github.com/charmbracelet/skate#keep-secrets-out-of-your-scripts">Keep secrets out of your scripts</a></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/bashbunni?tab=repositories&amp;type=source">bashbunni left <code>charm</code></a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 08:20:59 2026] but it is super dead by now.</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Completely remove a package installed with &quot;go get&quot;?</title><category>build</category><category>buildsystem</category><category>cache</category><category>filesystem</category><category>golang</category><category>module</category><pubDate>2026-12-12 07:49:26 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://stackoverflow.com/questions/58224679/completely-remove-a-package-installed-with-go-get">Completely remove a package installed with &quot;go get&quot;?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">go clean -modcache # that shit is 20GB on my machine.
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>hibernate - What are hiberfil.sys and pagefile.sys files, and can I safely delete them?</title><category>ram</category><category>windows</category><pubDate>2026-12-12 07:42:54 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://superuser.com/questions/360381/what-are-hiberfil-sys-and-pagefile-sys-files-and-can-i-safely-delete-them">hibernate - What are hiberfil.sys and pagefile.sys files, and can I safely delete them?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> mine are 15 and 52 GB right now. And no, dont delete them.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>wiztree</code> since my usage are going thru the roof now...</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 07:42:54 2026] hiberfil of me == 10gb and pagefile of me gone just now.</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Programming Vehicles in Games</title><category>blog</category><category>prog</category><pubDate>2026-12-12 07:05:46 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://news.ycombinator.com/item?id=50837498">Programming Vehicles in Games</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -48,282 +383,6 @@
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Jumbo frame</title><category>ethernet</category><category>netw</category><category>tcpip</category><pubDate>2026-12-11 01:44:55 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Jumbo_frame">Jumbo frame</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://stackoverflow.com/questions/2613734/maximum-packet-size-for-a-tcp-connection">network programming - Maximum packet size for a TCP connection</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>padre mean father - Used as a form of address for a priest in Italy, Spain, Portugal, Latin America.</title><category>vocab</category><pubDate>2026-12-11 01:16:22 PM</pubDate><content:encoded><![CDATA[]]></content:encoded></item><item><title>`ollama` running Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.</title><category>AI</category><category>soft</category><pubDate>2026-12-11 12:10:58 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/ollama/ollama"><code>ollama</code> running Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>minja.hpp</code></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://github.com/menloresearch/cortex.cpp">cortex.cpp: Local AI API Platform</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49150470">Qwen3.8-Max: A New Bar for Coding and Cowork</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Sep  8 14:19:55 2026] <a href="https://news.ycombinator.com/item?id=49605767">Mistral raises €3B to make sovereign, open-weight AI the technology frontier</a>
-<ul>
-<li>well, lagger, bottom feeder is the antonym of frontier.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50289418">releasing the weights of Mistral Large 4</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 11 12:10:58 2026] <a href="https://wikipedia.org/wiki/GigaChat"><code>GigaChat</code> russian deepseek</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50847856">US govt and frontier AI labs plotting to quickly kill off open-weight AI models</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Deciding when to build a GitHub App - OAuth apps</title><category>cicd</category><category>code/forge</category><category>github</category><category>web/service</category><category>wprog</category><pubDate>2026-12-11 11:13:58 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/deciding-when-to-build-a-github-app">Deciding when to build a GitHub App - OAuth apps</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>mcpp-community/mcpp: A module-first build system for modern C++ — written in pure C++23/26, self-hosting, and agent-native</title><category>buildsystem</category><category>cmake</category><category>cpp</category><category>sdk</category><pubDate>2026-12-11 10:38:55 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/mcpp-community/mcpp">mcpp-community/mcpp: A module-first build system for modern C++ — written in pure C++23/26, self-hosting, and agent-native</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> another metabuild system like <code>cmake</code>.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> it's really rust-like tooling, very impressive work.</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Bring back netbooks please</title><category>blog</category><category>device/handheld</category><category>hard</category><category>mpu</category><pubDate>2026-12-11 08:07:03 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=50844197">Bring back netbooks please</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite a nice form factor of mini PC.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`std::hypot`, std::hypotf, std::hypotl</title><category>cpp</category><category>float</category><category>lang</category><category>math</category><category>numeric</category><pubDate>2026-12-10 08:06:31 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://cppreference.com/cpp/numeric/math/hypot"><code>std::hypot</code>, std::hypotf, std::hypotl</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Hypotenuse">Hypotenuse</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`bb` agent IDE that builds itself</title><category>ai/harness</category><category>android</category><category>ide</category><category>windows</category><pubDate>2026-12-10 05:11:23 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/get-bb/bb"><code>bb</code> agent IDE that builds itself</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50749139">Rex is now available to everyone</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50825254">HashiCorp has identified unauthorized access to HCP Terraform</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>herdr</code>, <code>t3code</code> and some more.. btw t3 code is seen as super lame. kinda agree.</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>CAN FD for Remote Hardware Debugging of Cortex-M Devices | MCU on Eclipse</title><category>can/fd</category><category>mcu</category><category>proto</category><pubDate>2026-12-10 03:34:04 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://mcuoneclipse.com/2025/09/25/using-can-fd-for-remote-hardware-debugging-of-cortex-m-devices/">CAN FD for Remote Hardware Debugging of Cortex-M Devices | MCU on Eclipse</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> use DebugMonitor in Cortex M0+.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://blog.csdn.net/m0_38106923/article/details/152052101">为何CAN FD还不能大规模取代CAN总线？_canfd什么时候出来的</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> CAN XL(3rd gen, #successor to CAN FD), EtherCAT.
-<ul>
-<li><a href="https://electronics.stackexchange.com/questions/671855/why-do-microcontrollers-always-need-external-can-tranceiver#671876">MCU need external CAN transceiver</a></li>
-<li><a href="https://www.eevblog.com/forum/projects/is-cat5-ok-for-can-bus/">Is CAT5 OK for CAN bus?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted -->  On cars and trucks its just a 0.35mm pair with 50ish twists per metre and
-it can runs up to 1M baud or more, being can 2.0b or even can FD.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 10 15:34:04 2026] #can #pcb <a href="https://community.nxp.com/t5/S32K/CAN-Communication-without-transceiver-using-s32k144-and-another/m-p/2109452">CAN Communication without transceiver using s32k144 and another controller - NXP Community</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://community.nxp.com/t5/S32K/One-Wire-Communication-with-S32k146/m-p/1838993">One Wire Communication with S32k146</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`magnitude` spread models across your GPU, RAM, and SSD so they run on Macs and PCs</title><category>ai/inference</category><category>host/self</category><category>llm</category><category>swgui</category><pubDate>2026-12-10 09:29:17 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/magnitudedev/magnitude"><code>magnitude</code> spread models across your GPU, RAM, and SSD so they run on Macs and PCs</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50806994">Local LLM development is here?</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>openwrt-feed-st: OpenWrt feed for STMicroelectonics boards</title><category>buildsystem</category><category>libc</category><category>linux</category><category>network</category><category>stm32/mpu</category><pubDate>2026-12-09 10:10:44 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/bootlin/openwrt-feed-st/">openwrt-feed-st: OpenWrt feed for STMicroelectonics boards</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/bootlin/elixir">Elixir Cross Referencer</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> I see a device pop up on my wireless scanning.
-<ul>
-<li><a href="https://elixir.bootlin.com">Live version</a>, default to linux's latest release.</li>
-<li>there are more in this, <code>toybox</code>, <code>u-boot</code>, <a href="https://github.com/barebox/barebox"><code>barebox</code> bootloader</a>, etc...</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/rockchip-linux/u-boot"><code>u-boot</code> U-Boot tree for pending commits</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=46066280">Linux Kernel Explorer&quot;&quot;</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #mcu/wch CH32V303 <a href="https://bootlin.com/engineering/zephyr/">Zephyr engineering - Bootlin</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #build #prod/flash <a href="https://github.com/zephyrproject-rtos/west"><code>west</code> West, Zephyr's meta-tool</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://docs.nordicsemi.com/bundle/ncs-latest/page/zephyr/develop/west/index.html"><code>West</code> in nrf54 development.</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  9 10:10:44 2026] <a href="https://mcuoneclipse.com/2026/11/29/flashing-zephyr-applications-with-west-flash-runners-linkserver-j-link-more/">Flashing Zephyr Applications with west flash: Runners, LinkServer, J-Link &amp; More | MCU on Eclipse</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Elf Loader</title><category>embed</category><category>firmware/mcu</category><category>libc</category><category>ota</category><pubDate>2026-12-09 10:04:44 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://ourembeddeds.github.io/blog/2020/08/16/elf-loader/">Elf Loader</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> some explaination about MMU on modern CPU and how to execute ELF in MCU.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://ourembeddeds.github.io/blog/2020/11/02/armv7m-semihosting/">Remote control via semihosting</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://ourembeddeds.github.io/blog/2020/09/21/arm7m-startup-ldscript/">Armv7m Startup (2) - Linker script</a>
-<ul>
-<li>more explaination about linker scripts</li>
-</ul>
-</li>
-<li><a href="https://mklimenko.github.io/english/2018/11/02/disable-semihosting/">Disable semihosting with ARM Compiler 5/6 | GNSS C++ solutions</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 26 17:34:00 2026] <a href="https://www.qemu.org/docs/master/about/emulation.html#semihosting">Emulation and semihosting <code>QEMU</code> documentation</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/groutoutlook/cortex-m-qemu">cortex-m-qemu</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  9 10:04:44 2026] <a href="https://mcuoneclipse.com/2023/03/09/using-semihosting-the-direct-way/">Using Semihosting the direct Way | MCU on Eclipse</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`tailscale funnel` command</title><category>cli</category><category>network</category><category>tailscale</category><category>tunnel</category><pubDate>2026-12-09 12:35:12 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://tailscale.com/docs/reference/tailscale-cli/funnel"><code>tailscale funnel</code> command</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/reference/tailscale-cli/funnel#use-a-tcp-forwarder">use a tcp forwarder</a></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> port 10000 by #default and normally changed</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://tailscale.com/docs/features/tailscale-serve">Tailscale Serve · Tailscale Docs</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> you will be asked to auth your tailnet again in main exit node... and be asked to optional to toggle funnel on.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/Tailscale/comments/1xcszfe">How safe is Tailscale Funnels?</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec  9 00:35:12 2026] <a href="https://www.reddit.com/r/Tailscale/comments/1p8fym4">I'm confused about setting up &quot;tailscale serve --service&quot;. and now my brain hurts...help</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`ChronoMock` Run any Windows app at a different date without touching the system clock - and know whether it worked, change time speed: freeze or accelerate the clock, comes with date calculator, GUI + CLI</title><category>api</category><category>chrono</category><category>rust</category><category>test/integration</category><pubDate>2026-12-08 10:53:27 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/donislawdev/ChronoMock"><code>ChronoMock</code> Run any Windows app at a different date without touching the system clock - and know whether it worked, change time speed: freeze or accelerate the clock, comes with date calculator, GUI + CLI</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite #slop</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #tui #dashboard <a href="https://github.com/jchultarsky/mirador"><code>mirador</code> world clocks, calendar and agenda, weather, tasks, notes, markets, live system metrics in TUI</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite #slop</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`termux` USB mass storage mount (without rooting)</title><category>android</category><category>library</category><category>soft</category><category>usb</category><pubDate>2026-12-08 04:20:16 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/termux/termux-packages/issues/27035"><code>termux</code> USB mass storage mount (without rooting)</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>#python <a href="https://github.com/JacobTDC/asyncusb#built-in-termux-compatibility"><code>asyncusb</code></a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/MarkWllms/Termux-serial-tty">Termux-serial-tty: Termux adaption of USB UART driver based on libusb. Implemented as a relay of bulk endpoint data to Linux pipes.</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #rs232 <a href="https://github.com/MarkWllms/slirp-termux">slirp-termux: Updated SLIRP to run under Termux</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 16:20:16 2026] <a href="https://github.com/termux/termux-packages/pull/30715">addpkg(x11/kstars): 3.8.3 KDE KStars by 3ls-it · Pull Request #30715 · termux/termux-packages</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`searxng` metasearch engine which aggregates results from various search services and databases</title><category>host/self</category><category>meta</category><category>search</category><category>soft</category><pubDate>2026-12-08 03:02:58 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/searxng/searxng"><code>searxng</code> metasearch engine which aggregates results from various search services and databases</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://docs.searxng.org/user/search-syntax.html">Search syntax — SearXNG Documentation (2025.8.29+b8085d27a)</a></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Metasearch_engine">Metasearch engine</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->  <a href="https://lobste.rs/s/ujlr19/uruky_paid_european_search_engine">Uruky - The Paid European Search Engine</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> Kagi.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 15:02:58 2026] <a href="https://docs.searxng.org/dev/engines/offline/search-indexer-engines.html">Local Search APIs - <code>SearXNG</code> Documentation</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`ublacklist` Blocks specific sites from appearing in Google search results</title><category>browser</category><category>plugin</category><category>web</category><pubDate>2026-12-08 02:56:08 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/iorate/ublacklist"><code>ublacklist</code> Blocks specific sites from appearing in Google search results</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://chromewebstore.google.com/detail/ublacklist/pncfbmialoiaghdehhbnbhkkgmjanfhe">Chrome Extension pages</a></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/cpp/comments/1fh82j9">cplusplus.com vs cppreference.com</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #comparison : <a href="https://www.reddit.com/r/cpp/comments/1lilmot">How good is w3schools for learning C++</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> fucking garbage.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec  8 14:56:08 2026] <a href="https://news.ycombinator.com/item?id=50797973">Ask HN: Is learning a waste of time?</a></li>
 </ul>
 </li>
 </ul>
