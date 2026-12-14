@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <title>TIL: Taildrop · Tailscale Docs</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/blog/syntect.css">
+        <link rel="stylesheet" href="/blog/style.css">
+    </head>
+    <body>
+        <script type="text/javascript" src="/blog/index.js"></script>
+        <nav class="top-links" aria-label="Site navigation">
+            <a class="top-link" href="/blog/">All TILs</a>
+            <a class="top-link" href="/blog/calendar/">Calendar</a>
+            <label class="theme-toggle">
+                <input type="checkbox" role="switch" onchange="setTheme(this.checked ? 'dark' : 'light')">
+                <span>Dark mode</span>
+            </label>
+        </nav>
+
+        <header class="til-header">
+            <h1 class="til-title" title="Taildrop · Tailscale Docs">Taildrop · Tailscale Docs</h1>
+        </header>
+
+        <div class="til-subheader">
+            <span class="til-date">2026-12-13 07:30:11 PM</span>
+            <ul class="topic-list">
+                <li class="topic-list-tag"><a class="til-tag parent-tag" href="/blog/category/netw"><span>#netw</span></a></li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/android">
+                        <span>android</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/crossplatform">
+                        <span>crossplatform</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/filesystem">
+                        <span>filesystem</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag master-tag" href="/blog/category/windows">
+                        <span>windows</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="til-subtags" aria-label="In-topic tags">
+            <span class="til-subtags-label">In-topic tags</span>
+            <a class="til-tag in-topic-tag" href="/blog/subtag/android">#android</a>
+            <a class="til-tag in-topic-tag" href="/blog/subtag/tailscale">#tailscale</a>
+            <a class="til-tag in-topic-tag" href="/blog/subtag/windows">#windows</a>
+        </div>
+
+        <hr>
+
+        <div class="til-content">
+            <ul>
+<li><a href="https://tailscale.com/docs/features/taildrop">Taildrop · Tailscale Docs</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> files sharing between devices in same tailnet.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/Tailscale/comments/pzj8r1">Where does Taildrop place files?</a>
+<ul>
+<li>on #windows it <code>~\Downloads</code>... after I share files to #tailscale from #android, yeah.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+</ul>
+<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">sudo</span></span><span class="meta function-call arguments shell"> find /<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>name</span> PXL_<span class="keyword operator regexp quantifier shell">*</span></span>
+<span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> /var/lib/tailscale/files/REDACTED_USERNAME-REDACTED_UID/PXL_20260730_020915551.MP.jpg</span><span class="comment line number-sign shell">
+</span></span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/bropines/tailsocks"><code>tailsocks</code> unofficial Android Tailscale client SOCKS5/HTTP proxy, TUN VPN or root routing, exit nodes, Taildrop, Taildrive, Serve &amp; Funnel, multiple accounts, Headscale, built-in DPI bypass.</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+
+        <hr>
+    </body>
+</html>

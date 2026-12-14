@@ -1,4 +1,201 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>USB3.0 copy control chip CH9339, the secret weapon of multi-machine collaboration</title><category>annoucement</category><category>module</category><category>usb</category><pubDate>2026-12-13 08:47:20 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>It Came Upon a Midnight Clear (그 맑고 환한 밤중에) | 튠어라운드 TUNE AROUND - YouTube</title><category>jazz</category><category>melody</category><category>misc</category><category>music</category><pubDate>2026-12-14 08:58:01 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://youtu.be/kCP8BQIAwb0&amp;list=RDkCP8BQIAwb0?start_radio=1">It Came Upon a Midnight Clear (그 맑고 환한 밤중에) | 튠어라운드 TUNE AROUND - YouTube</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> well .. for background noise really. one of the more old og song.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Edit access control policies in your tailnet policy file · Tailscale Docs</title><category>config</category><category>netw</category><category>policy</category><category>server</category><category>tailscale</category><pubDate>2026-12-13 08:59:28 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://tailscale.com/docs/features/tailnet-policy-file/manage-tailnet-policies">Edit access control policies in your tailnet policy file · Tailscale Docs</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://console.tailscale.com/admin/acls/file">JSON editor for grants, policies and ACLs - Tailscale</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Use the On-Screen Keyboard (OSK) to type | Microsoft Support</title><category>a11y</category><category>default</category><category>keyboard</category><category>windows</category><pubDate>2026-12-13 08:16:29 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://support.microsoft.com/en-us/accessibility/windows/use-the-on-screen-keyboard-osk-to-type">Use the On-Screen Keyboard (OSK) to type | Microsoft Support</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> onscreen Keyboard == <code>win+ctrl+o</code></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I tried to input password into windows ap through a running machine over android.. that's about the only way.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #rdp have to pin that one to start. I cant even enter in there. could be <code>kanata</code> + <code>mousemaster</code> tho.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> after i log in to the other user i can just do about anything in there..</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`Aegisub` Cross-platform advanced subtitle editor</title><category>ffmpeg</category><category>format/lrc</category><category>gui</category><category>lyric</category><category>soft</category><category>typesetting</category><pubDate>2026-12-13 07:53:52 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/TypesettingTools/Aegisub"><code>Aegisub</code> Cross-platform advanced subtitle editor</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> you can <code>scoop install versions/aegisub-beta</code></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li>#documentation <a href="https://aegisub.org/docs/latest/editing_subtitles/">Editing Subtitles - Aegisub</a>
+<ul>
+<li>every format you will need with this.</li>
+</ul>
+</li>
+<li>#config <a href="https://sgt0.github.io/aegisub-themes/">Aegisub themes</a>
+<ul>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> it's right under <code>aegisub</code> binary's path.</li>
+</ul>
+</li>
+<li>#scripting <a href="https://aegisub.org/docs/latest/automation/manager/">Automation Manager - Aegisub</a>
+<ul>
+<li><a href="https://github.com/mihawk90/aegisub-lrc-scripts">script for exporting LRC and eLRC from <code>Aegisub</code></a></li>
+<li><a href="https://github.com/qwe7989199/Lyric-Importer-for-Aegisub">Lua scripts for importing .krc .qrc .lrc to Aegisub</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/youtube/comments/ahater">Undocumented subtitle format discovered - and boy is it fancy</a>
+<ul>
+<li><a href="https://github.com/magic-akari/lrc-maker/issues/31">Word by word <code>.lrc</code> (<code>ELRC</code>) and .ASS export in <code>lrc-maker</code></a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #libc <a href="https://github.com/libass/libass"><code>libass</code> subtitle renderer for the ASS/SSA (Advanced Substation Alpha/Substation Alpha)</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> dead, but <a href="https://www.reddit.com/r/rust/comments/1ky7dyb">AssParser - A parser for Advanced SubStation Alpha (.ass) files.</a></li>
+<li><a href="https://github.com/TypesettingTools/Aegisub/issues/297">Dark mode is delayed due to old <code>wxWidget</code></a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 19:53:52 2026] <a href="https://github.com/bropines/Kadr"><code>Kadr</code> Rust MCP server and Aegisub Automation bridge for subtitle translation, typesetting and frame inspection</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>GNOME/gnome-remote-desktop: Read-only mirror of https://gitlab.gnome.org/GNOME/gnome-remote-desktop</title><category>desktop</category><category>linux</category><category>remote</category><category>windows</category><pubDate>2026-12-13 07:53:03 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/GNOME/gnome-remote-desktop">GNOME/gnome-remote-desktop: Read-only mirror of https://gitlab.gnome.org/GNOME/gnome-remote-desktop</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> GNOME RDP server.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://superuser.com/questions/1830811/how-do-you-use-windows-remote-desktop-to-connect-to-remmina">linux - How do you use Windows Remote Desktop to connect to Remmina?</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/rustdesk/rustdesk/wiki/FAQ#how-to-use-rdp-via-tcp-tunneling-port-forward-">FAQ · rustdesk/rustdesk Wiki</a>
+<ul>
+<li><code>rustdesk</code> is not a RDP client. It's VNC-based desktop client.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> List of <a href="https://help.ubuntu.com/stable/ubuntu-help/sharing-desktop.html#clients">RDP desktop client</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> thincast, mstsc, remmina and <a href="https://flathub.org/apps/org.gnome.Connections"><code>Connections</code> on Linux | Flathub</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 19:53:03 2026] <a href="https://github.com/bropines/rdpanel">bropines/rdpanel: RD Panel: self-hosted API server + admin panel for RustDesk (Go + React). Drop-in replacement for lejianwen/rustdesk-api: OIDC, passkeys, 2FA, address books, live device presence, hbbs/hbbr control. One container with hbbs/hbbr.</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`fdroidcl` F-Droid desktop client</title><category>adb</category><category>android</category><category>client/desktop</category><category>windows</category><pubDate>2026-12-13 07:50:10 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/Hoverth/fdroidcl"><code>fdroidcl</code> F-Droid desktop client</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> a replacement for <code>adb install *.apk</code></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 19:50:10 2026] dead.</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Taildrop · Tailscale Docs</title><category>android</category><category>crossplatform</category><category>filesystem</category><category>netw</category><category>windows</category><pubDate>2026-12-13 07:30:11 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://tailscale.com/docs/features/taildrop">Taildrop · Tailscale Docs</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> files sharing between devices in same tailnet.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/Tailscale/comments/pzj8r1">Where does Taildrop place files?</a>
+<ul>
+<li>on #windows it <code>~\Downloads</code>... after I share files to #tailscale from #android, yeah.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+</ul>
+<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">sudo</span></span><span class="meta function-call arguments shell"> find /<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>name</span> PXL_<span class="keyword operator regexp quantifier shell">*</span></span>
+<span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> /var/lib/tailscale/files/REDACTED_USERNAME-REDACTED_UID/PXL_20260730_020915551.MP.jpg</span><span class="comment line number-sign shell">
+</span></span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/bropines/tailsocks"><code>tailsocks</code> unofficial Android Tailscale client SOCKS5/HTTP proxy, TUN VPN or root routing, exit nodes, Taildrop, Taildrive, Serve &amp; Funnel, multiple accounts, Headscale, built-in DPI bypass.</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`krdc` Remote Desktop Client</title><category>kde</category><category>netw</category><category>rdp</category><category>remote</category><category>vnc</category><pubDate>2026-12-13 06:59:04 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/KDE/krdc"><code>krdc</code> Remote Desktop Client</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Dell Precision 7670 specs</title><category>asset</category><category>hard</category><category>hardware</category><category>notebook</category><pubDate>2026-12-13 06:54:06 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.delltechnologies.com/asset/en-us/products/workstations/technical-support/precision-7670-technical-guidebook.pdf">Dell Precision 7670 specs</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> yeah.. they took it down.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> for about 2.5 year now.</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> yeah. good enough although it's super slow nowadays. I should move on, broke key each 6 month.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I'm looking at sensors and fingerprint reader part here.</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> [Sun Aug  9 11:38:25 2026] <a href="https://www.dell.com/en-us/shop/dell-laptops/dell-pro-max-18-plus-laptop/spd/dell-pro-max-mb18250-laptop">Dell Pro Max Plus 18 Inch Workstation - Large Display Power</a>
+<ul>
+<li><a href="https://www.dell.com/support/home/en-vn/drivers/driversdetails?driverid=4jdc5">Intel BE200/AX411/AX211 Wi-Fi UWD Driver</a></li>
+<li><a href="https://www.intel.com/content/www/us/en/products/sku/230078/intel-wifi-7-be200/specifications.html">Intel® Wi-Fi 7 BE200</a>
+<ul>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://www.intel.com/content/www/us/en/products/sku/240287/intel-wifi-7-r2-be211/specifications.html">Intel® Wi-Fi 7 R2 BE211</a></li>
+</ul>
+</li>
+<li><a href="https://www.reddit.com/r/Dell/comments/1upt0fd">Thinking about the Dell Pro Max Plus 18 as a desktop replacement for Isaac Sim &amp; CAD (RTX Pro 5000, 64/96GB RAM). Any known issues?</a>
+<ul>
+<li>probably not.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [2025-10-18 12:39:50] Supported accesories for this laptop.
+![[{7F52F97F-F5FC-4603-8C06-060D0BDD2E58}.png]]</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Nov  3 23:57:09 2026] <a href="https://www.dell.com/support/manuals/precision-16-7670-laptop/precision_7670_ss/external-ports-and-slots?guid=guid-4c4cc1ba-66a4-45f0-8dfc-6013a624ddc0&amp;lang=en-us">Precision 7670 Setup and Specifications ports and slots</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 18:54:06 2026] <a href="https://www.anphatpc.com.vn/laptop-khoang-18-inch.html-1?sort=price-desc">Laptop màn hình 18 inch screen size.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> a bit about real price nowadays..</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>number theory - What does proving the Riemann Hypothesis accomplish?</title><category>misc</category><category>news</category><category>shape</category><pubDate>2026-12-13 10:17:12 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://math.stackexchange.com/questions/404624/what-does-proving-the-riemann-hypothesis-accomplish/404630#404630">number theory - What does proving the Riemann Hypothesis accomplish?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #technologia <a href="https://lobste.rs/s/cmifpg/levent_alpoge_claims_proof_riemann">Levent Alpoge Claims Proof of Riemann Hypothesis</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50578358">Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 10:17:12 2026] <a href="https://wikipedia.org/wiki/Extended_Riemann_hypothesis">Extended Riemann hypothesis</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50870672">OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>USB3.0 copy control chip CH9339, the secret weapon of multi-machine collaboration</title><category>annoucement</category><category>module</category><category>usb</category><pubDate>2026-12-13 08:47:20 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://mp.weixin.qq.com/s/xfnfif9BtTE3rtI--lHkKA">USB3.0 copy control chip CH9339, the secret weapon of multi-machine collaboration</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this can have two USB host at the same time. USB CrossShare named...
@@ -192,192 +389,6 @@ equipment.</li>
 <li><a href="https://github.com/cherry-embedded/CherryECAT"><code>CherryECAT</code> tiny and beautiful, highly real-time and low-jitter EtherCAT master stack, especially designed for MCUs running with RTOS</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`ffi` Call C libraries from Clojure, babashka and Node.js.</title><category>api</category><category>clojure</category><category>ffi</category><pubDate>2026-12-12 09:44:50 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/babashka/ffi"><code>ffi</code> Call C libraries from Clojure, babashka and Node.js.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/kylc/jank-imgui"><code>jank-imgui</code> Create Dear ImGui GUIs in jank</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/clojurenative/clojurenative"><code>clojurenative</code> native Clojure dialect with seamless C++/LLVM interop</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50857365">Jank is being renamed to ClojureNative</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>DEAD `lnk` - `git` dotfiles management that doesn&apos;t suck.</title><category>cli</category><category>crossplatform</category><category>dotfiles</category><category>manager/dotfile</category><pubDate>2026-12-12 09:01:12 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/yarlson/lnk">DEAD <code>lnk</code> - <code>git</code> dotfiles management that doesn't suck.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=44080410">Show HN: Lnk – Git-native dotfiles manager</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> DEAD <a href="https://github.com/bbkane/fling"><code>fling</code> File/directory symlinker similar to <code>stow</code>.</a>
-<ul>
-<li>DEAD <a href="https://github.com/volllly/rotz"><code>rotz</code> dotfile manager and dev environment bootstrapper written in Rust.</a></li>
-<li>DEAD <a href="https://github.com/oknozor/toml-bombadil"><code>bombadil</code> - dotfile manager with templating</a>
-<ul>
-<li>the only modern one which appear in <code>pacman</code> beside <code>chezmoi</code>. but just dead now.</li>
-</ul>
-</li>
-<li>LIMBO <a href="https://github.com/SuperCuber/dotter"><code>dotter</code> A dotfile manager and templater written in rust </a>
-<ul>
-<li>Have to clone and <code>makepkg</code> for this, made me unregister once.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 09:01:12 2026] everything, dead. Only <code>chezmoi</code> prevailed.</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Silego Technology Inc.</title><category>acronym</category><category>analog</category><category>ic</category><category>module</category><pubDate>2026-12-12 08:38:43 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Silego_Technology_Inc.">Silego Technology Inc.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> SLG4E42232V is their chips... CMIC - Configurable mixed-signal IC.. I2C flash.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.renesas.com/en/products/programmable-mixed-signal-asic-ip-products/greenpak-programmable-mixed-signal-products">GreenPAK™ Programmable Mixed-Signal Products | Renesas</a>
-<ul>
-<li>All about GreenPAK board.
-<ul>
-<li>Mixed between analog and digital signal.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://www.eevblog.com/forum/fpga/help-finding-a-small-and-low-cost-programable-logic-ic/?all">Help finding a small and low cost programable logic IC.</a></li>
-<li><a href="https://www.eevblog.com/forum/fpga/renesas-lowest-cost-forgefpga-low-density-fpga-free-eval-boards/?all">Renesas &quot;lowest cost&quot; ForgeFPGA low-density FPGA - free eval boards</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Jul 31 12:24:49 2026] 3rd Party board : <a href="https://github.com/vicharak-in/shrike">Shrike : MCU + SLG47910</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #meta <a href="https://github.com/drik245/v4k_shrike">projects as a refrence with Shrike-Lite/ ShrikeFi</a></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> <a href="https://github.com/vicharak-in/shrike_projects">Project Repository for <code>shrike</code></a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 08:38:43 2026] <a href="https://www.renesas.com/en/products/programmable-logic/analogpak#product-portfolio">AnalogPAK: Programmable Mixed‑Signal with Advanced Analog Features | Renesas</a>
-<ul>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #ide <a href="https://github.com/fred-corp/greenpak-starter">greenpak starter cpld - yosys required</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.youtube.com/watch?v=T4epSgPk52Q">How to Program the GreenPAK SLG47004V Chip</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>急 / jí / cấp</title><category>chinese</category><category>vocab</category><pubDate>2026-12-12 08:26:10 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://hvdic.thivien.net/whv/%E6%80%A5">急 / jí / cấp</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> gấp or so.this is close to vietnamese.. the canton pronounciation</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`skate` personal key value store</title><category>cli/utils</category><category>golang</category><category>soft</category><pubDate>2026-12-12 08:20:59 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/charmbracelet/skate"><code>skate</code> personal key value store </a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://github.com/charmbracelet/skate#keep-secrets-out-of-your-scripts">Keep secrets out of your scripts</a></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/bashbunni?tab=repositories&amp;type=source">bashbunni left <code>charm</code></a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 08:20:59 2026] but it is super dead by now.</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Completely remove a package installed with &quot;go get&quot;?</title><category>build</category><category>buildsystem</category><category>cache</category><category>filesystem</category><category>golang</category><category>module</category><pubDate>2026-12-12 07:49:26 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://stackoverflow.com/questions/58224679/completely-remove-a-package-installed-with-go-get">Completely remove a package installed with &quot;go get&quot;?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">go clean -modcache # that shit is 20GB on my machine.
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>hibernate - What are hiberfil.sys and pagefile.sys files, and can I safely delete them?</title><category>ram</category><category>windows</category><pubDate>2026-12-12 07:42:54 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://superuser.com/questions/360381/what-are-hiberfil-sys-and-pagefile-sys-files-and-can-i-safely-delete-them">hibernate - What are hiberfil.sys and pagefile.sys files, and can I safely delete them?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> mine are 15 and 52 GB right now. And no, dont delete them.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>wiztree</code> since my usage are going thru the roof now...</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 07:42:54 2026] hiberfil of me == 10gb and pagefile of me gone just now.</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Programming Vehicles in Games</title><category>blog</category><category>prog</category><pubDate>2026-12-12 07:05:46 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=50837498">Programming Vehicles in Games</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>c4 models as code - simon brown - ndc porto 2023</title><category>format/uml</category><category>prog</category><category>video</category><pubDate>2026-12-11 01:53:38 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://youtu.be/4HEd1EEQLR0">c4 models as code - simon brown - ndc porto 2023</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/c4_model">c4 model - wikipedia</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>#web : <a href="https://c4model.com/">the c4 model for visualising software architecture</a></li>
-<li>#plugin: <a href="https://github.com/plantuml-stdlib/c4-plantuml">c4-plantuml combines the benefits of plantuml and the c4 model for providing a simple way of describing and communicate software architectures</a></li>
-<li>#vscode/plugin: <a href="https://gitlab.com/systemticks/c4-grammar">c4-grammar · gitlab</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> [Fri Sep 25 15:57:19 2026] <a href="https://github.com/likec4/likec4"><code>likec4</code>: Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49833867">Show HN: Whiteboard (YC W26) – An open-source IDE for thoughtful software design</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Nov 17 22:15:55 2026] <a href="https://github.com/likec4/likec4">likec4/likec4: Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 11 13:53:38 2026] <a href="https://github.com/ballerina-platform/ballerina-lang">ballerina-platform/ballerina-lang: The Ballerina Programming Language</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50843876">Visualizing code helps a lot</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Is your son an open source AI hacker?</title><category>culture</category><category>humor</category><pubDate>2026-12-11 01:49:07 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=50848787">Is your son an open source AI hacker?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> ridiculous of course.</li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
