@@ -1,4 +1,28 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>It Came Upon a Midnight Clear (그 맑고 환한 밤중에) | 튠어라운드 TUNE AROUND - YouTube</title><category>jazz</category><category>melody</category><category>misc</category><category>music</category><pubDate>2026-12-14 08:58:01 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`VisualNodeSystem` provides framework for creating and managing visual node systems</title><category>api</category><category>cpp</category><category>editor</category><category>graphic</category><category>imgui</category><category>node</category><pubDate>2026-12-15 08:47:49 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/Azzinoth/VisualNodeSystem"><code>VisualNodeSystem</code> provides framework for creating and managing visual node systems</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Apple Silicon M targeted Linux kernel source tree</title><category>linux</category><category>macos</category><category>windows</category><pubDate>2026-12-14 10:21:57 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/aurora-silicon/linux">Apple Silicon M targeted Linux kernel source tree</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50880229">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>It Came Upon a Midnight Clear (그 맑고 환한 밤중에) | 튠어라운드 TUNE AROUND - YouTube</title><category>jazz</category><category>melody</category><category>misc</category><category>music</category><pubDate>2026-12-14 08:58:01 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://youtu.be/kCP8BQIAwb0&amp;list=RDkCP8BQIAwb0?start_radio=1">It Came Upon a Midnight Clear (그 맑고 환한 밤중에) | 튠어라운드 TUNE AROUND - YouTube</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> well .. for background noise really. one of the more old og song.</li>
@@ -362,37 +386,6 @@ equipment.</li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/google/xls"><code>XLS</code> Accelerated HW Synthesis</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`CherryUSB` USB host and device stack for embedded system with USB IP</title><category>api</category><category>firmware</category><category>usb/otg</category><pubDate>2026-12-12 10:04:26 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/cherry-embedded/CherryUSB"><code>CherryUSB</code> USB host and device stack for embedded system with USB IP</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this has USB DFU related source files, although I dont know will that work with AT32.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> #shell #scripting <a href="https://github.com/cherry-embedded/CherrySH"><code>CherrySH</code> shell designed for embedded applications</a>
-<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> just about anything here</span><span class="comment line number-sign shell">
-</span></span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> It has an example on it though. Using different pin than PA10/PA11</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> <a href="https://github.com/Links0617/wch-support-cherryusb">ch32 mcu support cherryusb</a>
-<ul>
-<li>#mcu <a href="https://www.wch.cn/products/CH32X315.html">USBSS support USB3.0多通道ADC高速MCU CH32X315 480MHz 480/64 Kb</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>cherrydap</code></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --><code>dfu-util</code>. <code>Microboot</code> as well.</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`CherryECAT` tiny and beautiful, highly real-time and low-jitter EtherCAT master stack, especially designed for MCUs running with RTOS</title><category>ethercat</category><category>firmware</category><category>libc</category><category>proto</category><pubDate>2026-12-12 10:03:00 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/cherry-embedded/CherryECAT"><code>CherryECAT</code> tiny and beautiful, highly real-time and low-jitter EtherCAT master stack, especially designed for MCUs running with RTOS</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
