@@ -1,4 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`VisualNodeSystem` provides framework for creating and managing visual node systems</title><category>api</category><category>cpp</category><category>editor</category><category>graphic</category><category>imgui</category><category>node</category><pubDate>2026-12-15 08:47:49 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Show battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar</title><category>battery</category><category>keyboard</category><category>mouse</category><category>ui</category><category>windows</category><category>wireless</category><pubDate>2026-12-15 09:19:28 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">Show battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Statusline/Tray app in #windows.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`VisualNodeSystem` provides framework for creating and managing visual node systems</title><category>api</category><category>cpp</category><category>editor</category><category>graphic</category><category>imgui</category><category>node</category><pubDate>2026-12-15 08:47:49 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://github.com/Azzinoth/VisualNodeSystem"><code>VisualNodeSystem</code> provides framework for creating and managing visual node systems</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -375,18 +387,6 @@ equipment.</li>
 </ul>
 </li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 10:14:33 2026] #re <a href="https://github.com/ResearcherPT/vnptmodemresearch">Dự án nghiên cứu khai thác modem VNPT các dòng H, NS, XS: phân tích firmware, UART, root shell, mở telnet/ssh và tùy chỉnh cấu hình</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`circt` Circuit IR Compilers and Tools</title><category>buildsystem</category><category>compiler/llvm</category><category>compsci</category><category>fpga</category><category>hls</category><category>verilog</category><pubDate>2026-12-12 10:07:11 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/llvm/circt"><code>circt</code> Circuit IR Compilers and Tools</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/google/xls"><code>XLS</code> Accelerated HW Synthesis</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
