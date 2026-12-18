@@ -1,4 +1,222 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>annas-archive.gs to download pirate book</title><category>book</category><category>pirate</category><category>web</category><pubDate>2026-12-17 06:29:46 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>LIN bus Local Interconnect Network</title><category>lin</category><category>mcu</category><category>proto</category><category>uart</category><pubDate>2026-12-18 10:42:09 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Local_Interconnect_Network">LIN bus Local Interconnect Network</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> one wire, comprising 16 nodes (one primary and up to 15 secondary nodes). Better than 1-wire protocol which is I2C based.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://piembsystech.com/lin-protocol/">LIN Protocol - PiEmbSysTech</a></li>
+<li><a href="https://community.nxp.com/t5/NXP-Tech-Blog/101-Local-Interconnect-Network-LIN/ba-p/1284877">101: Local Interconnect Network (LIN) - NXP Community</a></li>
+<li><a href="https://blog.csdn.net/TLY983074808/article/details/141143591">AT32 DMA实现LIN协议从机读写_at32 lin</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
+<ul>
+<li>Pro: simpler than CAN, prevalent in cheap MCU.</li>
+<li>Con: 20kBit/s max.
+<ul>
+<li>modern chipset dont have silicone processing unit for them.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/AskElectronics/comments/yjpr5k">CAN Bus question - can it work over only 1 wire?</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>half-duplex network topology like LINBus can be considered <a href="https://wikipedia.org/wiki/Time-division_multiple_access">TDMA : Time-division multiple access</a>
+<ul>
+<li>only master talk, then slave response one at a time. Industrial automation is like that.</li>
+</ul>
+</li>
+<li>#esp32 <a href="https://github.com/CW-B-W/ESP32-SoftwareLIN">ESP32-SoftwareLIN software LIN bus serial for ESP32</a></li>
+<li>#discussion : <a href="https://www.reddit.com/r/PLC/comments/1hb0dtr">Wi-Fi is rarely used in industrial automation (Even when Latency Isn’t a concern)</a></li>
+<li><a href="https://electronics.stackexchange.com/questions/406766/lin-to-rs485-and-back-to-lin">LIN to RS485 and back to LIN</a>
+<ul>
+<li>no use for things like under 40m.</li>
+</ul>
+</li>
+<li>#soc <a href="https://yamar.com/product/sig100/">LIN BUS over the powerline | SIG100 IC - Yamar</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 10:42:09 2026] <a href="https://www.nxp.com/docs/en/data-sheet/UJA1018.pdf">UJA1018 LIN transceiver with LED drivers</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>How to obtain and use the STM32 96-bit UID | Community</title><category>firmware</category><category>id</category><category>mcu</category><pubDate>2026-12-18 10:40:41 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://community.st.com/stm32-mcus-60/how-to-obtain-and-use-the-stm32-96-bit-uid-125456">How to obtain and use the STM32 96-bit UID | Community</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Totalitarianism</title><category>culture</category><category>media</category><category>society</category><pubDate>2026-12-17 02:01:00 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Totalitarianism">Totalitarianism</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50927980">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>hw-at32f455-bob</title><category>mcu</category><category>pcba</category><category>protocol/cana</category><pubDate>2026-12-17 09:33:56 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/burgrp/hw-at32f455-bob">hw-at32f455-bob</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> about the only board I saw online that use a CAN transceiver with it</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://codeberg.org/blackmagic-debug/blackmagic">blackmagic-debug/blackmagic: In-application debugger for ARM Cortex and RISC-V processors. - Codeberg.org</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.gmmicro.com/uploadfile/202410/48048aefcffa0da.pdf">HMT1040T</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 09:33:56 2026] <a href="https://github.com/krantzanton/lcu27_pcb">lcu27 pcb design, has a pretty nice CAN transceiver schematic.</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Power IoT device from super cap</title><category>battery</category><category>capacitor</category><category>comp</category><pubDate>2026-12-17 09:31:34 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.eevblog.com/forum/projects/power-iot-device-from-super-cap/">Power IoT device from super cap</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.ti.com/product/BQ25570?qgpn=bq25570">BQ25570 data sheet, product information and support | TI.com</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Ultra Low power Harvester power Management IC with boost charger, and Nanopower Buck Converter</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #acronym  <a href="https://wikipedia.org/wiki/Wireless_sensor_network">WSN: Wireless sensor network</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> solar which does mppc, mppt,...</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 09:31:34 2026] <a href="https://github.com/Mictronics/mppt-tester"><code>mppt-tester</code> I-V curve tracer for modules up to about 20 W</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Firmware architecture for RP2350 - Flipper One Documentation</title><category>embed</category><category>mcu</category><category>rp2350</category><pubDate>2026-12-17 08:47:11 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://docs.flipper.net/one/mcu-firmware/architecture#firmware-architecture">Firmware architecture for RP2350 - Flipper One Documentation</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://docs.flipper.net/one/mcu-firmware/mcu-cpu-interconnect">MCU &lt;-&gt; CPU interconnect bridge. UART, SPI, I2C</a></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>UCSI overview</title><category>mpu</category><category>proto</category><category>stm32</category><category>usb/pd</category><category>usbc</category><pubDate>2026-12-17 08:39:53 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wiki.st.com/stm32mpu/wiki/UCSI_overview">UCSI overview</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>M032TC1AE - Nuvoton</title><category>mcu</category><category>protocol/usci</category><pubDate>2026-12-17 08:26:03 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.nuvoton.com/products/microcontrollers/arm-cortex-m0-mcus/m032-series/m032tc1ae/">M032TC1AE - Nuvoton</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> USCI == UART,SPI,I2C in one.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/endurodave/SimpleSocketProtocol">SimpleSocketProtocol: Simple Socket Protocol for Embedded Systems</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/DelegateMQ/device-params">device-params: C++ library for typed, persistent, remotely accessible device parameters.</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 08:26:03 2026] #doc/an <a href="https://www.ti.com/lit/an/slaa382a/slaa382a.pdf">Using the USCI I2C Master</a>
+<ul>
+<li><a href="https://www.ti.com/lit/an/slaa734a/slaa734a.pdf">Solutions to Common eUSCI and USCI Serial Communication Issues on MSP430 MCUs (Rev. A) - slaa734a.pdf</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>After Ubuntu 24.04 upgrade, GUI apps are extremely slow to open · Issue #1250 · microsoft/wslg</title><category>graphic</category><category>windows</category><category>wsl/wslg</category><pubDate>2026-12-17 08:21:58 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/microsoft/wslg/issues/1250">After Ubuntu 24.04 upgrade, GUI apps are extremely slow to open · Issue #1250 · microsoft/wslg</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://askubuntu.com/questions/1530856/wsl2-mesa-error-zink-failed-to-choose-pdev-after-glxinfo-b">drivers - WSL2 MESA: error: ZINK: failed to choose pdev after glxinfo -B</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> looks at <code>mpv</code> complaining.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #protocol : <a href="https://github.com/FreeRDP/FreeRDP">FreeRDP library and clients</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> It's for certain applications written in #cpp, I doubt I would ever write one.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #gui : <a href="https://github.com/FreeRDP/Remmina"><code>remmina</code> GTK+ Remmina Remote Desktop Client</a>
+<ul>
+<li>This is the same as <code>mstsc</code> on windows. Use for #linux if you want to rdp into a remote Windows box.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 08:21:58 2026] <a href="https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/">Is it time to build a new Vulkan runtime?</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Books / Comics / Manga • freemediaheckyeah</title><category>book</category><category>document</category><category>list</category><pubDate>2026-12-17 08:00:20 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://fmhy.net/reading">Books / Comics / Manga • freemediaheckyeah</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> after Anna's Archive closing.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Friedrich Engels “A change in Quantity also entails a change in Quality”</title><category>philosophy</category><category>quote</category><pubDate>2026-12-17 07:40:44 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.goodreads.com/quotes/1289497-a-change-in-quantity-also-entails-a-change-in-quality">Friedrich Engels “A change in Quantity also entails a change in Quality”</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`libzim` Reference implementation of the ZIM specification</title><category>cpp</category><category>documentation</category><category>file</category><category>library</category><pubDate>2026-12-17 07:34:23 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/openzim/libzim"><code>libzim</code> Reference implementation of the ZIM specification</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wiki.openzim.org/wiki/ZIM_file_format">ZIM file format - openZIM</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`hydra` make Emacs bindings that stick around</title><category>api</category><category>keybinding</category><category>lisp</category><pubDate>2026-12-17 06:48:01 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/abo-abo/hydra"><code>hydra</code> make Emacs bindings that stick around</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://stackoverflow.com/questions/70415053/qtc-keybinding-with-buttonfor-my-developing-application">Qt(c++) Keybinding with button(for my developing application)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://doc.qt.io/qt-6/qkeysequence.html">QKeySequence Class and many Standard keyboard Shortcuts on OS. | Qt GUI </a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>annas-archive.gs to download pirate book</title><category>book</category><category>pirate</category><category>web</category><pubDate>2026-12-17 06:29:46 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://annas-archive.gs/md5/c76d0f8388f7c65a51c9f0a499829946">annas-archive.gs to download pirate book</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Since who can afford that many books.</li>
@@ -92,244 +310,6 @@
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://fuckoffaimusic.com/">fuckoffaimusic | fuck off ai music</a></li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 12 16:54:35 2026] <a href="https://lobste.rs/s/nld6x3/what_are_some_no_ai_apps_companies">What are some &quot;No AI&quot; apps/companies/resources you know of?</a></li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 16 12:40:08 2026] #blog <a href="https://www.sheeeeeeeep.art/the-year-i-said-no.html">The Year I Said No</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Differences between `mathoverflow` and `math.stackexchange`</title><category>math</category><category>misc/meta</category><category>trivia</category><category>web</category><pubDate>2026-12-16 12:38:52 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://math.meta.stackexchange.com/questions/41/differences-between-mathoverflow-and-math-stackexchange">Differences between <code>mathoverflow</code> and <code>math.stackexchange</code></a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> mathoverflow focus on the research level problem. tldr higher level than math SE.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://meta.mathoverflow.net/questions/6423/possible-updates-to-our-ai-generated-content-policy">Possible updates to our AI generated content policy - MathOverflow Meta</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> really, an <code>meta.</code> TLD for everything SE.</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://area51.stackexchange.com/">All Proposals</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Cleo_(mathematician">Cleo (mathematician)</a>)
-<ul>
-<li><a href="https://news.ycombinator.com/item?id=49982445">Cleo super terse on math SE</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 16 12:38:52  2026] #psa <a href="https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html">MNT Research: AI Policy—MNT Research GmbH</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>The Complete List of Windows 10 Run Commands - Tactig</title><category>category</category><category>meta</category><category>windows</category><pubDate>2026-12-16 08:11:48 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.tactig.com/complete-list-windows-10-run-commands/">The Complete List of Windows 10 Run Commands - Tactig</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> all that can be run in Terminal.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> or you can list from powershell.
-<pre class="syntax-highlighting"><code class="language-powershell"><span class="text plain">Get-Command *.msc 
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted -->  <a href="https://www.itechtics.com/msc-files/">List Of Microsoft Management .MSC Files In Windows</a>
-<ul>
-<li><code>devmgmt.msc</code> == device manager. Should be aliased to <code>devman</code> though,
-<ul>
-<li>but it's dangerously close with <code>devenv</code>.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/perfmon"><code>perfmon.msc</code></a>
-<ul>
-<li><code>diskmgmt.msc</code> is Disk Management, where you can do some Disk Partition work.
-<ul>
-<li>as you see in <a href="https://learn.microsoft.com/en-us/windows/wsl/wsl2-mount-disk#mounting-a-partitioned-disk">Get started mounting a Linux disk in WSL 2</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://superuser.com/questions/563147/how-to-find-which-hard-drive-represents-each-drive-letter">find which hard drive represents each drive letter</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 16 08:11:48 2026] <a href="https://learn.microsoft.com/en-us/answers/questions/5762901/how-do-i-fix-antimalware-service-executable-high-c">How do I fix Antimalware Service Executable high cpu, ram and disk usage - Microsoft Q&amp;A</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Show battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar</title><category>battery</category><category>keyboard</category><category>mouse</category><category>ui</category><category>windows</category><category>wireless</category><pubDate>2026-12-15 09:19:28 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">Show battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Statusline/Tray app in #windows.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`VisualNodeSystem` provides framework for creating and managing visual node systems</title><category>api</category><category>cpp</category><category>editor</category><category>graphic</category><category>imgui</category><category>node</category><pubDate>2026-12-15 08:47:49 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/Azzinoth/VisualNodeSystem"><code>VisualNodeSystem</code> provides framework for creating and managing visual node systems</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Apple Silicon M targeted Linux kernel source tree</title><category>linux</category><category>macos</category><category>windows</category><pubDate>2026-12-14 10:21:57 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/aurora-silicon/linux">Apple Silicon M targeted Linux kernel source tree</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50880229">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>It Came Upon a Midnight Clear (그 맑고 환한 밤중에) | 튠어라운드 TUNE AROUND - YouTube</title><category>jazz</category><category>melody</category><category>misc</category><category>music</category><pubDate>2026-12-14 08:58:01 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://youtu.be/kCP8BQIAwb0&amp;list=RDkCP8BQIAwb0?start_radio=1">It Came Upon a Midnight Clear (그 맑고 환한 밤중에) | 튠어라운드 TUNE AROUND - YouTube</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> well .. for background noise really. one of the more old og song.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Edit access control policies in your tailnet policy file · Tailscale Docs</title><category>config</category><category>netw</category><category>policy</category><category>server</category><category>tailscale</category><pubDate>2026-12-13 08:59:28 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://tailscale.com/docs/features/tailnet-policy-file/manage-tailnet-policies">Edit access control policies in your tailnet policy file · Tailscale Docs</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://console.tailscale.com/admin/acls/file">JSON editor for grants, policies and ACLs - Tailscale</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Use the On-Screen Keyboard (OSK) to type | Microsoft Support</title><category>a11y</category><category>default</category><category>keyboard</category><category>windows</category><pubDate>2026-12-13 08:16:29 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://support.microsoft.com/en-us/accessibility/windows/use-the-on-screen-keyboard-osk-to-type">Use the On-Screen Keyboard (OSK) to type | Microsoft Support</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> onscreen Keyboard == <code>win+ctrl+o</code></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I tried to input password into windows ap through a running machine over android.. that's about the only way.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #rdp have to pin that one to start. I cant even enter in there. could be <code>kanata</code> + <code>mousemaster</code> tho.
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> after i log in to the other user i can just do about anything in there..</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`Aegisub` Cross-platform advanced subtitle editor</title><category>ffmpeg</category><category>format/lrc</category><category>gui</category><category>lyric</category><category>soft</category><category>typesetting</category><pubDate>2026-12-13 07:53:52 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/TypesettingTools/Aegisub"><code>Aegisub</code> Cross-platform advanced subtitle editor</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> you can <code>scoop install versions/aegisub-beta</code></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>#documentation <a href="https://aegisub.org/docs/latest/editing_subtitles/">Editing Subtitles - Aegisub</a>
-<ul>
-<li>every format you will need with this.</li>
-</ul>
-</li>
-<li>#config <a href="https://sgt0.github.io/aegisub-themes/">Aegisub themes</a>
-<ul>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> it's right under <code>aegisub</code> binary's path.</li>
-</ul>
-</li>
-<li>#scripting <a href="https://aegisub.org/docs/latest/automation/manager/">Automation Manager - Aegisub</a>
-<ul>
-<li><a href="https://github.com/mihawk90/aegisub-lrc-scripts">script for exporting LRC and eLRC from <code>Aegisub</code></a></li>
-<li><a href="https://github.com/qwe7989199/Lyric-Importer-for-Aegisub">Lua scripts for importing .krc .qrc .lrc to Aegisub</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/youtube/comments/ahater">Undocumented subtitle format discovered - and boy is it fancy</a>
-<ul>
-<li><a href="https://github.com/magic-akari/lrc-maker/issues/31">Word by word <code>.lrc</code> (<code>ELRC</code>) and .ASS export in <code>lrc-maker</code></a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #libc <a href="https://github.com/libass/libass"><code>libass</code> subtitle renderer for the ASS/SSA (Advanced Substation Alpha/Substation Alpha)</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> dead, but <a href="https://www.reddit.com/r/rust/comments/1ky7dyb">AssParser - A parser for Advanced SubStation Alpha (.ass) files.</a></li>
-<li><a href="https://github.com/TypesettingTools/Aegisub/issues/297">Dark mode is delayed due to old <code>wxWidget</code></a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 19:53:52 2026] <a href="https://github.com/bropines/Kadr"><code>Kadr</code> Rust MCP server and Aegisub Automation bridge for subtitle translation, typesetting and frame inspection</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>GNOME/gnome-remote-desktop: Read-only mirror of https://gitlab.gnome.org/GNOME/gnome-remote-desktop</title><category>desktop</category><category>linux</category><category>remote</category><category>windows</category><pubDate>2026-12-13 07:53:03 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/GNOME/gnome-remote-desktop">GNOME/gnome-remote-desktop: Read-only mirror of https://gitlab.gnome.org/GNOME/gnome-remote-desktop</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> GNOME RDP server.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://superuser.com/questions/1830811/how-do-you-use-windows-remote-desktop-to-connect-to-remmina">linux - How do you use Windows Remote Desktop to connect to Remmina?</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/rustdesk/rustdesk/wiki/FAQ#how-to-use-rdp-via-tcp-tunneling-port-forward-">FAQ · rustdesk/rustdesk Wiki</a>
-<ul>
-<li><code>rustdesk</code> is not a RDP client. It's VNC-based desktop client.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> List of <a href="https://help.ubuntu.com/stable/ubuntu-help/sharing-desktop.html#clients">RDP desktop client</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> thincast, mstsc, remmina and <a href="https://flathub.org/apps/org.gnome.Connections"><code>Connections</code> on Linux | Flathub</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 19:53:03 2026] <a href="https://github.com/bropines/rdpanel">bropines/rdpanel: RD Panel: self-hosted API server + admin panel for RustDesk (Go + React). Drop-in replacement for lejianwen/rustdesk-api: OIDC, passkeys, 2FA, address books, live device presence, hbbs/hbbr control. One container with hbbs/hbbr.</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`fdroidcl` F-Droid desktop client</title><category>adb</category><category>android</category><category>client/desktop</category><category>windows</category><pubDate>2026-12-13 07:50:10 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/Hoverth/fdroidcl"><code>fdroidcl</code> F-Droid desktop client</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> a replacement for <code>adb install *.apk</code></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 13 19:50:10 2026] dead.</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Taildrop · Tailscale Docs</title><category>android</category><category>crossplatform</category><category>filesystem</category><category>netw</category><category>windows</category><pubDate>2026-12-13 07:30:11 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://tailscale.com/docs/features/taildrop">Taildrop · Tailscale Docs</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> files sharing between devices in same tailnet.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/Tailscale/comments/pzj8r1">Where does Taildrop place files?</a>
-<ul>
-<li>on #windows it <code>~\Downloads</code>... after I share files to #tailscale from #android, yeah.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-</ul>
-<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">sudo</span></span><span class="meta function-call arguments shell"> find /<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>name</span> PXL_<span class="keyword operator regexp quantifier shell">*</span></span>
-<span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> /var/lib/tailscale/files/REDACTED_USERNAME-REDACTED_UID/PXL_20260730_020915551.MP.jpg</span><span class="comment line number-sign shell">
-</span></span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/bropines/tailsocks"><code>tailsocks</code> unofficial Android Tailscale client SOCKS5/HTTP proxy, TUN VPN or root routing, exit nodes, Taildrop, Taildrive, Serve &amp; Funnel, multiple accounts, Headscale, built-in DPI bypass.</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`krdc` Remote Desktop Client</title><category>kde</category><category>netw</category><category>rdp</category><category>remote</category><category>vnc</category><pubDate>2026-12-13 06:59:04 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/KDE/krdc"><code>krdc</code> Remote Desktop Client</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
