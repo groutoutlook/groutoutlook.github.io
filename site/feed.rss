@@ -1,4 +1,301 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>LIN bus Local Interconnect Network</title><category>lin</category><category>mcu</category><category>proto</category><category>uart</category><pubDate>2026-12-18 10:42:09 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>可编程系列产品逞表</title><category>airxxx</category><category>board/linux</category><category>esp32</category><category>gateway</category><category>hard</category><category>iot</category><pubDate>2026-12-18 11:38:30 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.yuque.com/haas506/wiki/ly7g8qfqrg0qucwn">可编程系列产品逞表</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> we have Linux gateway and esp32/air780 gateway</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> Air780EP is a SoC with 4G/LTE and MCU(or should I say CPU) integrated.</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/dumbphones/comments/1nzmdus">T-Mobile/AT&amp;T USA planning to begin LTE phaseout</a>
+<ul>
+<li>I know dumbphone in here as well... seems like in US dumbphones is a thing.</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [2025-10-12 12:27:55] no one in US has made 5G dumbphone yet.
+Mainly due to friction of carrier integration.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #firmware #scripting #lua : <a href="https://old.openluat.com/Product/software/luatools.html">LuaTools - 合宙Luat，让万物互联更简单</a>
+<ul>
+<li>the famous LuatOS. <a href="https://wiki.luatos.com/">LuatOS 文档</a></li>
+<li>#acronym : SoM is System-on-Module.
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/particle-iot/device-os/pull/2864">interface-aware DNS lookups</a></li>
+</ul>
+</li>
+<li><a href="https://www.yuque.com/xingshujun-0bvzz/movbus/wdnrwprwvzeizlw0?singleDoc#SUhLl">PasteMate用户使用手册</a>
+<ul>
+<li><a href="https://www.yuque.com/about/price">定价 · 语雀</a> seems like a place to host guide/documentation(written in Markdown) of products.
+<ul>
+<li>Pricing is by year/年.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> #firmware #sdr: <a href="https://github.com/osmocom/osmo-ttcn3-hacks">Osmocom TTCN3 tests suites</a>
+<ul>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> to use with <a href="https://github.com/osmocom/pysim"><code>pysim</code> python tool to explore and program SIMs / USIMs / ISIMs</a>
+<ul>
+<li>for a private 3G/4G LTE. Maybe in the future, 5G private network?</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #corporation: <a href="https://sysmocom.de/">sysmocom - custom-tailored mobile telephony solutions |</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 23:38:30 2026] #blog <a href="https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html">Making a tiny FPGA + MCU SoM</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>XXIIVV — uxntal</title><category>array</category><category>functional</category><category>lang</category><category>unix</category><pubDate>2026-12-18 11:31:59 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wiki.xxiivv.com/site/uxntal.html">XXIIVV — uxntal</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wiki.xxiivv.com/site/forth.html"><code>forth</code> string based programming language for sure</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`coconut` Simple, elegant, Pythonic functional programming.</title><category>lang</category><category>python</category><pubDate>2026-12-18 11:29:25 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/evhub/coconut"><code>coconut</code> Simple, elegant, Pythonic functional programming.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`ollama` running Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.</title><category>AI</category><category>soft</category><pubDate>2026-12-18 11:24:53 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/ollama/ollama"><code>ollama</code> running Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, Mistral Small 3.1 and other large language models.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>minja.hpp</code></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/janhq/llama.cpp"><code>cortex.cpp</code> Local AI API Platform, DEAD</a>, just use <code>llama.cpp</code></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49150470">Qwen3.8-Max: A New Bar for Coding and Cowork</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Sep  8 14:19:55 2026] <a href="https://news.ycombinator.com/item?id=49605767">Mistral raises €3B to make sovereign, open-weight AI the technology frontier</a>
+<ul>
+<li>well, lagger, bottom feeder is the antonym of frontier.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50289418">releasing the weights of Mistral Large 4</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 11 12:10:58 2026] <a href="https://wikipedia.org/wiki/GigaChat"><code>GigaChat</code> russian deepseek</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50847856">US govt and frontier AI labs plotting to quickly kill off open-weight AI models</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 23:24:53 2026] <a href="https://tildes.net/~comp/1x8y/what_programming_technical_projects_have_you_been_working_on">What programming/technical projects have you been working on? - ~comp - Tildes</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>FitGirl Repacks - The ONLY official site for FitGirl Repacks</title><category>games</category><category>misc</category><category>web</category><pubDate>2026-12-18 11:21:58 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://fitgirl-repacks.site/">FitGirl Repacks - The ONLY official site for FitGirl Repacks</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #web quite like wordle. <a href="https://gerrymandle.com/#how-to-play">Daily gerrymandering puzzle - Gerrymandle</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #chinese #alternative <a href="https://www.jidiyouxi.com/">玩游戏来机地_3A大作_单机游戏_PC单机游戏下载_免费电脑单机游戏_存档</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://igg-games.com/">IGGGAMES » Free Download PC Games - Direct Links - Torrent</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov 29 17:39:05 2026] #meta #web/ui #game <a href="https://daily.gkoberger.com/">Daily Games</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 23:21:58 2026] <a href="https://tildes.net/~games/1xdq/wuzzle_word_puzzle_is_this_too_tough">Wuzzle: Word + Puzzle = is this too tough? - ~games - Tildes</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`lawnchair` No clever tagline needed.</title><category>android</category><category>soft</category><pubDate>2026-12-18 11:15:56 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/LawnchairLauncher/lawnchair"><code>lawnchair</code> No clever tagline needed.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> launcher app for android.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=46696357">Instabridge has acquired Nova Launcher</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> it got pretty famous because of this tranny
+<ul>
+<li><a href="https://wikipedia.org/wiki/Maia_arson_crimew">maia arson crimew</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> Microsoft Launcher, which provides good integration with MS ecosystem.
+<ul>
+<li><a href="https://github.com/Neamar/KISS"><code>KISS</code> fast, open-source, &lt; 250kb Android launcher</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 23:15:56 2026] <a href="https://github.com/tanujnotes/Olauncher"><code>Olauncher</code> Minimal AF Launcher for Android.. almost nothing is there</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Has anyone attempted to use their mobile phone as an offline device? - ~tech - Tildes</title><category>android</category><category>asset</category><category>device</category><category>hard</category><category>phone</category><pubDate>2026-12-18 11:14:49 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://tildes.net/~tech/1x1o/has_anyone_attempted_to_use_their_mobile_phone_as_an_offline_device">Has anyone attempted to use their mobile phone as an offline device? - ~tech - Tildes</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> since it reminded me of eSIM and the creepiness about totalitarianism.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>One Hundred Years of Solitude</title><category>blog</category><category>og</category><category>psychology</category><pubDate>2026-12-18 11:03:55 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/One_Hundred_Years_of_Solitude">One Hundred Years of Solitude</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> a legend in itself. well never read them though.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> Author(Gabriel García Márquez - moniker Gabo) is Nobel Laureate.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50924121">Internet Friends</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> well that is quite scarily .. about how many people are that solitary in life. well this #meta now.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://tildes.net/~tech/1xcx/xkcd_internet_friends">XKCD: Internet Friends - ~tech - Tildes</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 23:03:55 2026] <a href="https://lobste.rs/s/zxir67/internet_friends">same but in Lobsters</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>GMO: Genetically modified organism</title><category>acronym</category><category>anim</category><category>biology</category><pubDate>2026-12-18 11:02:07 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Genetically_modified_organism">GMO: Genetically modified organism</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=45724045">Why Nigeria accepted GMOs</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`glaze` Extremely fast, in memory, JSON and interface library</title><category>api</category><category>format/json</category><pubDate>2026-12-18 09:19:27 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/stephenberry/glaze"><code>glaze</code> Extremely fast, in memory, JSON and interface library</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> I use <code>glaze</code> now.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li>Tip when using: when there is some errors complaining about <code>op</code>
+<ul>
+<li>Just remember to check if you had serialize it or not.</li>
+<li><code>unexpected_brace</code> could also be something about the meta format issue.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://stephenberry.github.io/glaze/msgpack/">MessagePack in Glaze</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://github.com/stephenberry/glaze/discussions/1417">How to handle std::pair, std::vector&lt;std::pair..., and std::ranges of std::pair? · stephenberry/glaze · Discussion #1417</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> #library #cpp <a href="https://github.com/danielaparker/jsoncons"><code>jsoncons</code> header-only library for JSON and JSON-like data formats: JSON Pointer, JSON Patch, JSON Schema, JSONPath, JMESPath, CSV, MessagePack, CBOR, BSON, UBJSON, toon-format</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this thing has both jsonpath and jmespath... to be fair I dont understand..</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 21:19:27 2026] #rust <a href="https://github.com/ormsgpack/ormsgpack"><code>ormsgpack</code> MessagePack serialization library for Python derived from orjson, written in Rust using PyO3</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers : Adafruit Industries, Unique &amp; fun DIY electronics and kits</title><category>hard</category><category>light</category><category>rgb</category><pubDate>2026-12-18 06:48:44 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.adafruit.com/product/6526?srsltid=AY6E960CAFobEUB1AXZfSoPslTxNGrjom0_r3E_TUoSy2qUxBCqJfahq">NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers : Adafruit Industries, Unique &amp; fun DIY electronics and kits</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> WWA is the kind of only white chip with integrated SPI - IC(ws2812b/sk6812). other variants can be RGBW or just RGB but meh.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #devlog <a href="https://curiousscientist.tech/blog/updated-ring-light-sk6812-rgbw-wwa-led">Updated programmable ring light with native white LEDs</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #metrology #equipment <a href="https://wikipedia.org/wiki/Spectrometer">Spectrometer</a>
+<ul>
+<li><a href="https://tru-tone.com/pages/mini-lites">NEW! Mini Lites | Tru-Tone™ vintage-style LED Christmas Lights</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`hifijson` High-fidelity JSON lexer and parser</title><category>api</category><category>format/json</category><category>nostd</category><category>rust</category><category>serializer</category><pubDate>2026-12-18 03:03:46 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/01mf02/hifijson/"><code>hifijson</code> High-fidelity JSON lexer and parser</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #cli #json <a href="https://github.com/01mf02/jaq#performance"><code>jaq</code> - <code>jq</code> clone</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #os/dev : <a href="https://os.phil-opp.com/freestanding-rust-binary/">A Freestanding Rust Binary | Writing an OS in Rust</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 15:03:46 2026] <a href="https://spirali.github.io/blog/apfmt/">apfmt: A Pretty Expressive Rust formatter · Ada's Blog</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Drivetrain</title><category>engine</category><category>mechanical</category><category>vocab</category><pubDate>2026-12-18 03:02:25 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Drivetrain">Drivetrain</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at">Former VirtualBox Developers Looking At Creating A Fork</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Implement multi dimensional std::map with std::tuple and view access</title><category>container/map</category><category>lang</category><category>std</category><pubDate>2026-12-18 12:25:07 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://stackoverflow.com/questions/73418787/implement-multi-dimensional-stdmap-with-stdtuple-and-view-access">Implement multi dimensional std::map with std::tuple and view access</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`pmbus` no_std crate for PMBus manipulation</title><category>embed</category><category>protocol/i2c/pmbus</category><category>rust</category><pubDate>2026-12-18 11:09:46 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/oxidecomputer/pmbus"><code>pmbus</code> no_std crate for PMBus manipulation</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://dev.ti.com/tirex/explore/node?isTheia=false&amp;node=A__AKuF8Xi5m5XzOYfl9ec2qA__MSPM0-SDK__a3PaaoK__LATEST">README about SMBus ARP</a>
+<ul>
+<li><a href="https://github.com/jyha84/SMBus-Interactive-Lab">SMBus 3.3 Interactive Textbook: History, Electrical charac., Timing, Complete Protocol, PEC, ARP, and Verif. Exercises</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>SPND slave node position detection</title><category>doc/an</category><category>lin</category><category>proto</category><pubDate>2026-12-18 10:57:22 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.ti.com/lit/an/slda038/slda038.pdf">SPND slave node position detection</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>TLIN1431-Q1 Automotive LIN SBC with Integrated High-Side Switch and Watchdog</title><category>lin</category><category>module</category><category>transceiver</category><pubDate>2026-12-18 10:53:29 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.ti.com/lit/ds/symlink/tlin1431-q1.pdf">TLIN1431-Q1 Automotive LIN SBC with Integrated High-Side Switch and Watchdog</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>LIN bus Local Interconnect Network</title><category>lin</category><category>mcu</category><category>proto</category><category>uart</category><pubDate>2026-12-18 10:42:09 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://wikipedia.org/wiki/Local_Interconnect_Network">LIN bus Local Interconnect Network</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> one wire, comprising 16 nodes (one primary and up to 15 secondary nodes). Better than 1-wire protocol which is I2C based.</li>
@@ -63,253 +360,6 @@
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50927980">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>hw-at32f455-bob</title><category>mcu</category><category>pcba</category><category>protocol/cana</category><pubDate>2026-12-17 09:33:56 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/burgrp/hw-at32f455-bob">hw-at32f455-bob</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> about the only board I saw online that use a CAN transceiver with it</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://codeberg.org/blackmagic-debug/blackmagic">blackmagic-debug/blackmagic: In-application debugger for ARM Cortex and RISC-V processors. - Codeberg.org</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.gmmicro.com/uploadfile/202410/48048aefcffa0da.pdf">HMT1040T</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 09:33:56 2026] <a href="https://github.com/krantzanton/lcu27_pcb">lcu27 pcb design, has a pretty nice CAN transceiver schematic.</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Power IoT device from super cap</title><category>battery</category><category>capacitor</category><category>comp</category><pubDate>2026-12-17 09:31:34 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.eevblog.com/forum/projects/power-iot-device-from-super-cap/">Power IoT device from super cap</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.ti.com/product/BQ25570?qgpn=bq25570">BQ25570 data sheet, product information and support | TI.com</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Ultra Low power Harvester power Management IC with boost charger, and Nanopower Buck Converter</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #acronym  <a href="https://wikipedia.org/wiki/Wireless_sensor_network">WSN: Wireless sensor network</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> solar which does mppc, mppt,...</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 09:31:34 2026] <a href="https://github.com/Mictronics/mppt-tester"><code>mppt-tester</code> I-V curve tracer for modules up to about 20 W</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Firmware architecture for RP2350 - Flipper One Documentation</title><category>embed</category><category>mcu</category><category>rp2350</category><pubDate>2026-12-17 08:47:11 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://docs.flipper.net/one/mcu-firmware/architecture#firmware-architecture">Firmware architecture for RP2350 - Flipper One Documentation</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://docs.flipper.net/one/mcu-firmware/mcu-cpu-interconnect">MCU &lt;-&gt; CPU interconnect bridge. UART, SPI, I2C</a></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>UCSI overview</title><category>mpu</category><category>proto</category><category>stm32</category><category>usb/pd</category><category>usbc</category><pubDate>2026-12-17 08:39:53 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wiki.st.com/stm32mpu/wiki/UCSI_overview">UCSI overview</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>M032TC1AE - Nuvoton</title><category>mcu</category><category>protocol/usci</category><pubDate>2026-12-17 08:26:03 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.nuvoton.com/products/microcontrollers/arm-cortex-m0-mcus/m032-series/m032tc1ae/">M032TC1AE - Nuvoton</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> USCI == UART,SPI,I2C in one.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/endurodave/SimpleSocketProtocol">SimpleSocketProtocol: Simple Socket Protocol for Embedded Systems</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/DelegateMQ/device-params">device-params: C++ library for typed, persistent, remotely accessible device parameters.</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 08:26:03 2026] #doc/an <a href="https://www.ti.com/lit/an/slaa382a/slaa382a.pdf">Using the USCI I2C Master</a>
-<ul>
-<li><a href="https://www.ti.com/lit/an/slaa734a/slaa734a.pdf">Solutions to Common eUSCI and USCI Serial Communication Issues on MSP430 MCUs (Rev. A) - slaa734a.pdf</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>After Ubuntu 24.04 upgrade, GUI apps are extremely slow to open · Issue #1250 · microsoft/wslg</title><category>graphic</category><category>windows</category><category>wsl/wslg</category><pubDate>2026-12-17 08:21:58 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/microsoft/wslg/issues/1250">After Ubuntu 24.04 upgrade, GUI apps are extremely slow to open · Issue #1250 · microsoft/wslg</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://askubuntu.com/questions/1530856/wsl2-mesa-error-zink-failed-to-choose-pdev-after-glxinfo-b">drivers - WSL2 MESA: error: ZINK: failed to choose pdev after glxinfo -B</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> looks at <code>mpv</code> complaining.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #protocol : <a href="https://github.com/FreeRDP/FreeRDP">FreeRDP library and clients</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> It's for certain applications written in #cpp, I doubt I would ever write one.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #gui : <a href="https://github.com/FreeRDP/Remmina"><code>remmina</code> GTK+ Remmina Remote Desktop Client</a>
-<ul>
-<li>This is the same as <code>mstsc</code> on windows. Use for #linux if you want to rdp into a remote Windows box.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 08:21:58 2026] <a href="https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/">Is it time to build a new Vulkan runtime?</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Books / Comics / Manga • freemediaheckyeah</title><category>book</category><category>document</category><category>list</category><pubDate>2026-12-17 08:00:20 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://fmhy.net/reading">Books / Comics / Manga • freemediaheckyeah</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> after Anna's Archive closing.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Friedrich Engels “A change in Quantity also entails a change in Quality”</title><category>philosophy</category><category>quote</category><pubDate>2026-12-17 07:40:44 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.goodreads.com/quotes/1289497-a-change-in-quantity-also-entails-a-change-in-quality">Friedrich Engels “A change in Quantity also entails a change in Quality”</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`libzim` Reference implementation of the ZIM specification</title><category>cpp</category><category>documentation</category><category>file</category><category>library</category><pubDate>2026-12-17 07:34:23 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/openzim/libzim"><code>libzim</code> Reference implementation of the ZIM specification</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wiki.openzim.org/wiki/ZIM_file_format">ZIM file format - openZIM</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`hydra` make Emacs bindings that stick around</title><category>api</category><category>keybinding</category><category>lisp</category><pubDate>2026-12-17 06:48:01 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/abo-abo/hydra"><code>hydra</code> make Emacs bindings that stick around</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://stackoverflow.com/questions/70415053/qtc-keybinding-with-buttonfor-my-developing-application">Qt(c++) Keybinding with button(for my developing application)</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://doc.qt.io/qt-6/qkeysequence.html">QKeySequence Class and many Standard keyboard Shortcuts on OS. | Qt GUI </a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>annas-archive.gs to download pirate book</title><category>book</category><category>pirate</category><category>web</category><pubDate>2026-12-17 06:29:46 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://annas-archive.gs/md5/c76d0f8388f7c65a51c9f0a499829946">annas-archive.gs to download pirate book</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Since who can afford that many books.</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->.. not anymore.</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 17 06:29:46 2026] <a href="https://news.ycombinator.com/item?id=50924202">The end of Anna's Archive</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Boost.OpenMethod</title><category>api</category><category>cpp</category><category>polymorphism</category><pubDate>2026-12-16 03:31:31 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/jll63/Boost.OpenMethod">Boost.OpenMethod</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 16 15:31:31 2026] due to explosive complexity I may have to use that one.</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`hsmcpp` C++ based Hierarchical / Finite State Machine library oriented for embedded and RTOS systems</title><category>api</category><category>compsci</category><category>fsm</category><category>graph</category><pubDate>2026-12-16 02:59:11 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/igor-krechetov/hsmcpp"><code>hsmcpp</code> C++ based Hierarchical / Finite State Machine library oriented for embedded and RTOS systems</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> not dead yet but.. hmm.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #blog: <a href="https://fastbitlab.com/hierarchical-state-machineshsms-hsms/">Hierarchical State Machines(HSMs) | Finite State Machine (FSM)</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://robotics.stackexchange.com/questions/15876/alternatives-to-finite-state-machines-fsms/20454#20454">Alternatives to Finite State Machines (FSM's)</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted -->  [2024-11-14 01:04:47 PM] #firmware- <a href="https://github.com/notweerdmonk/cfsm"><code>cfsm</code> Compile-time finite state machine library</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 16 14:59:11 2026] <a href="https://github.com/DelegateMQ/active-fsm"><code>active-fsm</code> Active-object C++ state machine providing RAII-safe asynchronous dispatch and pub/sub signals</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</title><category>embedded</category><category>iot</category><category>messaging</category><category>proto</category><pubDate>2026-12-16 02:51:16 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=50914988">Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Mistletoe</title><category>christmas</category><category>event</category><category>plant</category><category>society</category><pubDate>2026-12-16 02:03:54 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Mistletoe">Mistletoe</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.youtube.com/watch?v=s5r7QSPXVvs">EJAE - Christmas in New York (Studio Session Visualizer) - YouTube</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Christmas_lights">Christmas lights</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Is it worth building websites with AI tools now instead of WordPress?</title><category>AI</category><category>frontend</category><category>technologia</category><category>wordpress</category><pubDate>2026-12-16 01:25:36 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.reddit.com/r/vibecoding/comments/1m3fmgb">Is it worth building websites with AI tools now instead of WordPress?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> to be fair <code>replit</code> all the way for frontend's blockhead like me</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> Wordpress is a website builder backend, not like a proper backend kind of things in node or something else.</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #host/self <a href="https://www.reddit.com/r/selfhosted/comments/1jevjy9">Any good Wordpress like website builders which are free?</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #soulseek kind of post. <a href="https://lobste.rs/s/6vsam1/your_ai_is_not_tool">Your AI Is Not a Tool</a>
-<ul>
-<li>nice #discussion tho.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 16 13:25:36 2026] <a href="https://news.ycombinator.com/item?id=50908326">Ask HN: Are you using your co-workers vibecoded tools?</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>No AI — foac</title><category>ai</category><category>blog</category><category>opinion</category><category>prog</category><pubDate>2026-12-16 12:40:08 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="http://txtpunk.com/foac">No AI — foac</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/qbvfll/microsoft_comic_chat_is_now_open_source">Microsoft Comic Chat is now open source</a>
-<ul>
-<li><a href="https://github.com/theAlexes/comic-chat-deslopped">Source code for the Microsoft Comic Chat IRC client, with the AI slop removed</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://fuckoffaimusic.com/">fuckoffaimusic | fuck off ai music</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 12 16:54:35 2026] <a href="https://lobste.rs/s/nld6x3/what_are_some_no_ai_apps_companies">What are some &quot;No AI&quot; apps/companies/resources you know of?</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 16 12:40:08 2026] #blog <a href="https://www.sheeeeeeeep.art/the-year-i-said-no.html">The Year I Said No</a></li>
 </ul>
 </li>
 </ul>
