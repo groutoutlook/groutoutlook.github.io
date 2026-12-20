@@ -1,4 +1,210 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>可编程系列产品逞表</title><category>airxxx</category><category>board/linux</category><category>esp32</category><category>gateway</category><category>hard</category><category>iot</category><pubDate>2026-12-18 11:38:30 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Psychoacoustics</title><category>human</category><category>music</category><category>psychology</category><pubDate>2026-12-19 02:06:54 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Psychoacoustics">Psychoacoustics</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this is literally two greek word slap together.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://sh.reddit.com/r/askpsychology/comments/1fe932h">Is there a widely accepted explanation for WHY humans enjoy music, and beauty in various forms other than the physical appearance of our fellow human beings?</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Feed readers have colossal screaming design issues</title><category>blog</category><category>psychology</category><category>writing</category><pubDate>2026-12-19 11:59:41 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://dynomight.net/feed-readers/">Feed readers have colossal screaming design issues</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Dell DRAC</title><category>hard</category><category>server</category><category>sysadmin</category><pubDate>2026-12-19 10:58:38 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Dell_DRAC">Dell DRAC</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> or known as idrac, remote powering on servers...</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/iiiiiiitttttttttttt/comments/1khj7kb">Feels too real</a></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> maybe a better alternative to WoL method as <a href="https://www.reddit.com/r/CommercialAV/comments/xcfgyr">discussed in reddit</a></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/pikvm/pikvm"><code>pikvm</code> Open and inexpensive DIY IP-KVM based on Raspberry Pi</a>
+<ul>
+<li><a href="https://pikvm.org/">KVM over IP - PiKVM</a>, cant be comparable with IPMI and vPRO though.</li>
+<li><a href="https://github.com/sipeed/NanoKVM"><code>NanoKVM</code> Affordable, Multifunctional, Nano RISC-V IP-KVM</a>
+<ul>
+<li>#acronym eMMC is Embedded <a href="https://wikipedia.org/wiki/MultiMediaCard#eMMC">MultiMediaCard</a></li>
+<li>present on mobile devices and cheap motherboard/SBCs replacing physical SD card slot.</li>
+</ul>
+</li>
+<li>#alternative: <a href="https://github.com/ralsina/kv">ralsina/kv: A modern remote KVM</a>
+<ul>
+<li>#acronym <a href="https://wikipedia.org/wiki/KVM_switch">KVM : KVM switch</a></li>
+</ul>
+</li>
+<li>#discussion <a href="https://www.reddit.com/r/sysadmin/comments/1lf5yra">portable usb c kvm that can be used from my laptop</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/tjmojLcNaQwDR1UeWPjqhQ">SCINTIX P4 (ESP32-P4 compute module) for compatible CM4/CM5 motherboards(e.g. the backplane board.)</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [2025-10-18 09:01:30] #taobao <a href="https://mp.weixin.qq.com/s/eKQ_1UB-ZI6_UxAT9Zit1g">GL-RM1PE 简单开箱测评和拆解，硬件级远程控制方案，可远程设置BIOS或重装系统</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> PoE IPKVM.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/blikvm/blikvm"><code>blikvm</code> &quot;KVM-over-IP&quot;</a></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> BliKVM comes in 4 models: v1 CM4 compatible, v2 PCIe, v3 HAT and v4 Allwinner.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 19 10:58:38 2026] <a href="https://news.ycombinator.com/item?id=50918356">Ubiquiti UniFi Remote and Hardware KVM</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>20米小体积高集成dToF激光测距模块红外厘米精度工业激光雷达模组</title><category>hard</category><category>module</category><category>sensor</category><pubDate>2026-12-19 10:55:41 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://item.taobao.com/item.htm?id=751037798640">20米小体积高集成dToF激光测距模块红外厘米精度工业激光雷达模组</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> dToF direct time of flight.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted -->  <a href="http://www.shsenky.com/index.php?c=category&amp;id=1">Product Center_SenkyLaser LiDAR Ranging Sensor Depth Scan Camera</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #blog #hardware <a href="https://news.ycombinator.com/item?id=46472930">Revisiting the original Roomba and its simple architecture</a>
+<ul>
+<li>LiDAR is not camera. It just record depth.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 12 10:24:40 2026] #library <a href="https://github.com/ros-drivers/velodyne">ROS support for Velodyne 3D LIDARs</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 19 10:55:41 2026] <a href="https://news.ycombinator.com/item?id=50937027">USB Lidar</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`immich` self-hosted photo and video management solution.</title><category>backend</category><category>host/self</category><category>nas/media</category><pubDate>2026-12-19 10:51:23 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/immich-app/immich"><code>immich</code> self-hosted photo and video management solution.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://immich.app/docs/administration/storage-template/">Storage Template | Immich</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=44831704">Cursed Knowledge</a>
+<ul>
+<li>#news <a href="https://news.ycombinator.com/item?id=45675015">Google flags Immich sites as dangerous</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #blog #discussion <a href="https://news.ycombinator.com/item?id=46794971">My ridiculously robust photo management system (Immich edition)</a>
+<ul>
+<li><code>stash</code> mentioned <a href="https://github.com/immich-app/immich/discussions/7786">Hash files to be able to repair path changes</a>
+<ul>
+<li>well... unrelated. it's just the topic of storing images.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/DataHoarder/comments/1v2gbfz">Stash good for amateur porn with no database? most of my collection is personal/amateur/friends.</a>
+<ul>
+<li>if so <code>stash</code> is obviously better than <code>immich</code>.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>#blog <a href="https://jacobian.org/til/immich-setup/">My Immich Setup - Jacob Kaplan-Moss</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://forum.syncthing.net/t/synctrain-photos-sync-feature-with-immich-metadata-and-live-photos/24492/9">Synctrain photos sync feature with Immich: metadata and Live Photos - Support / iOS - Syncthing Community Forum</a>
+<ul>
+<li>so <code>syncthing</code> and <code>immich</code> is not meant to used together.</li>
+<li>Synology Photo is also conflicted with this.</li>
+<li><code>ente</code> which is cloud-hosted and <a href="https://github.com/photoprism/photoprism"><code>photoprism</code> AI-Powered Photos App 🌈💎✨</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov  1 14:22:05 2026] <a href="https://github.com/immich-app/immich/discussions/7264"><code>immich</code> text based search, with LLM/AI context labeling</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 19 10:51:23 2026] <a href="https://news.ycombinator.com/item?id=50957839">Immich v4.0</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Demo on ESP32S3 for USB RNDIS/NCM and Webserial</title><category>board/esp32</category><category>embed</category><category>network</category><pubDate>2026-12-19 10:43:31 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/ESPNetkit/esp_usbnet_usbserial_with_web">Demo on ESP32S3 for USB RNDIS/NCM and Webserial</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.espressif.com/projects/esp-usb/en/latest/esp32s3/usb_device.html">USB Device Stack - ESP32-S3 - — ESP-USB Programming Guide latest documentation</a>
+<ul>
+<li>no ESP32-C3/C6 and the likes having a USB Device or USB Host Stack.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #web/api/webdav #filesystem <a href="https://realtimelogic.com/articles/ESP32-WebDAV-Server">ESP32 WebDAV Server</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 19 10:43:31 2026] #example/repo #libc <a href="https://github.com/CherryUSB/cherryusb_esp32">CherryUSB demo for esp32s2/s3/p4</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`RA8T2` 1GHz Arm Cortex-M85 Microcontroller Optimized for Motor Control</title><category>ethercat</category><category>ethernet</category><category>mcu</category><category>renesas</category><pubDate>2026-12-19 10:41:02 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.renesas.com/en/products/ra8t2"><code>RA8T2</code> 1GHz Arm Cortex-M85 Microcontroller Optimized for Motor Control</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/sakumisu/cherryecat_cpk_ra8t2">cherryecat demo for cpk ra8t2</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.renesas.com/en/products/r9a02g020">R9A02G020 - ASSP EASY MCU for Motor Control Based on RISC-V | Renesas</a>
+<ul>
+<li>#acronym ASSP is Application-specific standard parts <a href="https://www.eetimes.com/asic-assp-soc-fpga-whats-the-difference/">ASIC vs. ASSP vs. SoC vs. FPGA – What's the Difference? - EE Times</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`CherryFlash` xSPI/QSPI Serial Flash library</title><category>embed</category><category>libc</category><category>memory</category><category>spi</category><pubDate>2026-12-19 10:13:32 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/cherry-embedded/CherryFlash"><code>CherryFlash</code> xSPI/QSPI Serial Flash library</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Redis confirms GitHub breach: Hijacked accounts hit signing key</title><category>cicd</category><category>news</category><category>wprog</category><pubDate>2026-12-19 09:32:28 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=50957204">Redis confirms GitHub breach: Hijacked accounts hit signing key</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Inductive whistling causes and solution briefs</title><category>component/inductor</category><category>ee</category><category>hardware/repair</category><category>misc</category><pubDate>2026-12-19 08:36:47 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://mp.weixin.qq.com/s/9yHEg-ncHo3nJWscufIH0w">Inductive whistling causes and solution briefs</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #pmic
+<ul>
+<li><a href="https://e2echina.ti.com/support/power-management/f/power-management-forum/984474/tps55340-howl">TPS55340: howl - Power Management Forum - Power Management - E2E™ Design Support</a></li>
+<li><a href="https://www.ti.com/product/TPS55340">TPS55340 data sheet, product information and support | TI.com</a></li>
+<li><a href="https://www.ti.com/product/LM5158">LM5158 3-A, 85-V, 2.2-MHz wide VIN boost, flyback, &amp; SEPIC converter with dual random spread spectrum </a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/electronics/comments/w9jps">Whistling Inductors?</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>#blog <a href="https://en.chipsourcetek.com/Technology/5542.html">Why does the inductor howl</a></li>
+<li><a href="https://www.ti.com/product/LM5141">LM5141 Low Iq, Wide Input Range Synchronous Buck Controller</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 19 08:36:47 2026] #buck #pmic <a href="https://www.ti.com/lit/ds/symlink/tps548b23.pdf">TPS548B23 4V to 16V Input, 20A, Remote Sense Synchronous Buck Converter</a>
+<ul>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> #doc/an #blog <a href="https://www.analog.com/en/resources/design-notes/48vto5v-dcdc-converter-using-max638-switching-stepdown-regulator-borrows-power-from-phone-lines.html">48V-to-5V DC-DC Converter Using MAX638 Switching Step-Down Regulator Borrows Power from Phone Lines | Analog Devices</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>可编程系列产品逞表</title><category>airxxx</category><category>board/linux</category><category>esp32</category><category>gateway</category><category>hard</category><category>iot</category><pubDate>2026-12-18 11:38:30 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://www.yuque.com/haas506/wiki/ly7g8qfqrg0qucwn">可编程系列产品逞表</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> we have Linux gateway and esp32/air780 gateway</li>
@@ -199,167 +405,6 @@ Mainly due to friction of carrier integration.</li>
 </ul>
 </li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 21:19:27 2026] #rust <a href="https://github.com/ormsgpack/ormsgpack"><code>ormsgpack</code> MessagePack serialization library for Python derived from orjson, written in Rust using PyO3</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers : Adafruit Industries, Unique &amp; fun DIY electronics and kits</title><category>hard</category><category>light</category><category>rgb</category><pubDate>2026-12-18 06:48:44 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.adafruit.com/product/6526?srsltid=AY6E960CAFobEUB1AXZfSoPslTxNGrjom0_r3E_TUoSy2qUxBCqJfahq">NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers : Adafruit Industries, Unique &amp; fun DIY electronics and kits</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> WWA is the kind of only white chip with integrated SPI - IC(ws2812b/sk6812). other variants can be RGBW or just RGB but meh.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #devlog <a href="https://curiousscientist.tech/blog/updated-ring-light-sk6812-rgbw-wwa-led">Updated programmable ring light with native white LEDs</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #metrology #equipment <a href="https://wikipedia.org/wiki/Spectrometer">Spectrometer</a>
-<ul>
-<li><a href="https://tru-tone.com/pages/mini-lites">NEW! Mini Lites | Tru-Tone™ vintage-style LED Christmas Lights</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`hifijson` High-fidelity JSON lexer and parser</title><category>api</category><category>format/json</category><category>nostd</category><category>rust</category><category>serializer</category><pubDate>2026-12-18 03:03:46 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/01mf02/hifijson/"><code>hifijson</code> High-fidelity JSON lexer and parser</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #cli #json <a href="https://github.com/01mf02/jaq#performance"><code>jaq</code> - <code>jq</code> clone</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #os/dev : <a href="https://os.phil-opp.com/freestanding-rust-binary/">A Freestanding Rust Binary | Writing an OS in Rust</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 15:03:46 2026] <a href="https://spirali.github.io/blog/apfmt/">apfmt: A Pretty Expressive Rust formatter · Ada's Blog</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Drivetrain</title><category>engine</category><category>mechanical</category><category>vocab</category><pubDate>2026-12-18 03:02:25 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Drivetrain">Drivetrain</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at">Former VirtualBox Developers Looking At Creating A Fork</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Implement multi dimensional std::map with std::tuple and view access</title><category>container/map</category><category>lang</category><category>std</category><pubDate>2026-12-18 12:25:07 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://stackoverflow.com/questions/73418787/implement-multi-dimensional-stdmap-with-stdtuple-and-view-access">Implement multi dimensional std::map with std::tuple and view access</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`pmbus` no_std crate for PMBus manipulation</title><category>embed</category><category>protocol/i2c/pmbus</category><category>rust</category><pubDate>2026-12-18 11:09:46 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/oxidecomputer/pmbus"><code>pmbus</code> no_std crate for PMBus manipulation</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://dev.ti.com/tirex/explore/node?isTheia=false&amp;node=A__AKuF8Xi5m5XzOYfl9ec2qA__MSPM0-SDK__a3PaaoK__LATEST">README about SMBus ARP</a>
-<ul>
-<li><a href="https://github.com/jyha84/SMBus-Interactive-Lab">SMBus 3.3 Interactive Textbook: History, Electrical charac., Timing, Complete Protocol, PEC, ARP, and Verif. Exercises</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>SPND slave node position detection</title><category>doc/an</category><category>lin</category><category>proto</category><pubDate>2026-12-18 10:57:22 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.ti.com/lit/an/slda038/slda038.pdf">SPND slave node position detection</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>TLIN1431-Q1 Automotive LIN SBC with Integrated High-Side Switch and Watchdog</title><category>lin</category><category>module</category><category>transceiver</category><pubDate>2026-12-18 10:53:29 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.ti.com/lit/ds/symlink/tlin1431-q1.pdf">TLIN1431-Q1 Automotive LIN SBC with Integrated High-Side Switch and Watchdog</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>LIN bus Local Interconnect Network</title><category>lin</category><category>mcu</category><category>proto</category><category>uart</category><pubDate>2026-12-18 10:42:09 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Local_Interconnect_Network">LIN bus Local Interconnect Network</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> one wire, comprising 16 nodes (one primary and up to 15 secondary nodes). Better than 1-wire protocol which is I2C based.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://piembsystech.com/lin-protocol/">LIN Protocol - PiEmbSysTech</a></li>
-<li><a href="https://community.nxp.com/t5/NXP-Tech-Blog/101-Local-Interconnect-Network-LIN/ba-p/1284877">101: Local Interconnect Network (LIN) - NXP Community</a></li>
-<li><a href="https://blog.csdn.net/TLY983074808/article/details/141143591">AT32 DMA实现LIN协议从机读写_at32 lin</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
-<ul>
-<li>Pro: simpler than CAN, prevalent in cheap MCU.</li>
-<li>Con: 20kBit/s max.
-<ul>
-<li>modern chipset dont have silicone processing unit for them.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/AskElectronics/comments/yjpr5k">CAN Bus question - can it work over only 1 wire?</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>half-duplex network topology like LINBus can be considered <a href="https://wikipedia.org/wiki/Time-division_multiple_access">TDMA : Time-division multiple access</a>
-<ul>
-<li>only master talk, then slave response one at a time. Industrial automation is like that.</li>
-</ul>
-</li>
-<li>#esp32 <a href="https://github.com/CW-B-W/ESP32-SoftwareLIN">ESP32-SoftwareLIN software LIN bus serial for ESP32</a></li>
-<li>#discussion : <a href="https://www.reddit.com/r/PLC/comments/1hb0dtr">Wi-Fi is rarely used in industrial automation (Even when Latency Isn’t a concern)</a></li>
-<li><a href="https://electronics.stackexchange.com/questions/406766/lin-to-rs485-and-back-to-lin">LIN to RS485 and back to LIN</a>
-<ul>
-<li>no use for things like under 40m.</li>
-</ul>
-</li>
-<li>#soc <a href="https://yamar.com/product/sig100/">LIN BUS over the powerline | SIG100 IC - Yamar</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 10:42:09 2026] <a href="https://www.nxp.com/docs/en/data-sheet/UJA1018.pdf">UJA1018 LIN transceiver with LED drivers</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>How to obtain and use the STM32 96-bit UID | Community</title><category>firmware</category><category>id</category><category>mcu</category><pubDate>2026-12-18 10:40:41 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://community.st.com/stm32-mcus-60/how-to-obtain-and-use-the-stm32-96-bit-uid-125456">How to obtain and use the STM32 96-bit UID | Community</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Totalitarianism</title><category>culture</category><category>media</category><category>society</category><pubDate>2026-12-17 02:01:00 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Totalitarianism">Totalitarianism</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50927980">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
