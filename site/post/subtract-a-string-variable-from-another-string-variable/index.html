@@ -54,7 +54,7 @@
 <ul>
 <li><a href="https://stackoverflow.com/questions/957928/is-there-a-way-to-get-the-git-root-directory-in-one-command/31696782#31696782">get the git root directory</a></li>
 </ul>
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain"># get git root then subtract the path so we can get the subproject name.
+<pre class="syntax-highlighting"><code class="language-Powershell"><span class="text plain"># get git root then subtract the path so we can get the subproject name.
 $current_gitroot = Split-Path (git rev-parse --show-toplevel)
 $current_proj = $pwd.path.replace(&quot;$current_gitroot\&quot;,&quot;&quot;).replace(&#39;\&#39;,&#39;.&#39;)
 Write-Host &quot;Current project : $current_proj&quot; -Fore Yellow

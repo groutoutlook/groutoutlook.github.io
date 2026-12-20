@@ -64,7 +64,7 @@
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #gui #cpp #nightly #example/repo <a href="https://github.com/xland/ScreenWatermark"><code>ScreenWatermark</code> <em>live</em> screen watermarking tool</a>
 <ul>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> fonts in Windows are in <code>C:/Windows/Fonts</code>
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ScreenWatermark Hello Arial 16 26 -30 66 166 188 1 255 122 0 80
+<pre class="syntax-highlighting"><code class="language-Powershell"><span class="text plain">ScreenWatermark Hello Arial 16 26 -30 66 166 188 1 255 122 0 80
 # even something as absurd as this.
 ScreenWatermark &quot;$(Get-Date -UFormat &quot;%R&quot;)&quot; IosevkaNerdFontMono-Medium 16 26 -30 0 255 120 1 120 255 0 40
 </span></code></pre>
@@ -80,7 +80,7 @@ ScreenWatermark &quot;$(Get-Date -UFormat &quot;%R&quot;)&quot; IosevkaNerdFontM
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> and <a href="https://stackoverflow.com/questions/38726370/ffmpeg-text-watermark-bottom-left"> ffmpeg text watermark bottom left</a></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> bottom left. with text.
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -i input.mp4 -i watermark.png -filter_complex &quot;overlay=5:H-h-5:format=auto,format=yuv420p&quot; -c:a copy output.mp4
+<pre class="syntax-highlighting"><code class="language-Powershell"><span class="text plain">ffmpeg -i input.mp4 -i watermark.png -filter_complex &quot;overlay=5:H-h-5:format=auto,format=yuv420p&quot; -c:a copy output.mp4
 </span></code></pre>
 </li>
 </ul>

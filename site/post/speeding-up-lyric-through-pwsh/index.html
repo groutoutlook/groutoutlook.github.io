@@ -46,7 +46,7 @@
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">$factor = 1.1; $p = &quot;..\music.playlist.rarely\audioMainly\Hypnotize-xg-jazz.lrc&quot;;
+<pre class="syntax-highlighting"><code class="language-Powershell"><span class="text plain">$factor = 1.1; $p = &quot;..\music.playlist.rarely\audioMainly\Hypnotize-xg-jazz.lrc&quot;;
 $c = Get-Content $p -Raw;
 [regex]::Replace($c,&#39;\[(\d+):(\d{2})(?:\.(\d{1,3}))?\]&#39;,{ param($m) $min=[int]$m.Groups[1].Value;
 $sec=[int]$m.Groups[2].Value;

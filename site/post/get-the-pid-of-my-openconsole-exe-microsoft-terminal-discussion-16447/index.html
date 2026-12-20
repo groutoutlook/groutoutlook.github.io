@@ -46,7 +46,7 @@
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">$groups = Get-Process | Where-Object { $_.Parent.ProcessName -eq &#39;WindowsTerminal&#39; }
+<pre class="syntax-highlighting"><code class="language-Powershell"><span class="text plain">$groups = Get-Process | Where-Object { $_.Parent.ProcessName -eq &#39;WindowsTerminal&#39; }
                   | Group-Object { $_.StartTime.ToString() }
 
 foreach ($group in $groups) { $group.Group; &#39;&#39;}
