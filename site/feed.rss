@@ -1,4 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Elliptic curve</title><category>basic</category><category>compsci</category><category>infosec</category><category>key</category><category>math</category><category>terminology</category><category>tls</category><pubDate>2026-12-20 09:12:49 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Simultaneous localization and mapping</title><category>acronym</category><category>hard</category><category>sensor</category><category>vision</category><pubDate>2026-12-20 09:28:30 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Simultaneous_localization_and_mapping">Simultaneous localization and mapping</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50939404">Show HN: Tiny Camera with Lidar and SLAM for drones and robots</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Elliptic curve</title><category>basic</category><category>compsci</category><category>infosec</category><category>key</category><category>math</category><category>terminology</category><category>tls</category><pubDate>2026-12-20 09:12:49 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://wikipedia.org/wiki/Elliptic_curve">Elliptic curve</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> pop math at this point.</li>
@@ -401,18 +413,6 @@ herdr server stop # kill all session.
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> [Sat Dec 19 08:33:47 2026] <a href="https://github.com/trypsynth/paperback"><code>paperback</code> accessible, crossplatform ebook and document reader.</a></li>
 </ul>
 </li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Psychoacoustics</title><category>human</category><category>music</category><category>psychology</category><pubDate>2026-12-19 02:06:54 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Psychoacoustics">Psychoacoustics</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this is literally two greek word slap together.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://sh.reddit.com/r/askpsychology/comments/1fe932h">Is there a widely accepted explanation for WHY humans enjoy music, and beauty in various forms other than the physical appearance of our fellow human beings?</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
