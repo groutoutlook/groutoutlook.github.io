@@ -1,4 +1,210 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Jellyfin, reverse proxies and web sockets: Why SyncPlay sometimes doesn’t work. · jellyfin · Discussion #10310</title><category>backend</category><category>software</category><category>synchronization</category><pubDate>2026-12-21 04:27:17 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`postgres` PostgreSQL repo. *mirror*</title><category>backend</category><category>database/sql</category><category>wsdk</category><pubDate>2026-12-23 09:16:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/postgres/postgres"><code>postgres</code> PostgreSQL repo. <em>mirror</em></a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> as known as <code>libpq</code></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #cpp <a href="https://github.com/jtv/libpqxx"><code>libpqxx</code> official C++ client API of PostgreSQL.</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> all I ever wanted is a unistd.</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 09:16:17 SEAST 2026] <a href="https://github.com/taocpp/taopq"><code>taopq</code> C++ client library for PostgreSQL</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Marginalia Search</title><category>list</category><category>niche</category><category>search/engine</category><pubDate>2026-12-22 10:18:10 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://marginalia-search.com/">Marginalia Search</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://lite.duckduckgo.com/lite/">Lite DuckDuckGo</a></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://yep.com/">Yep</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50638220">Marginalia Search, Money, C++, Rust, AI, Stuff</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 22 22:18:10 2026] <a href="https://www.marginalia.nu/log/19-website-discoverability-crisis/">The Small Website Discoverability Crisis | marginalia.nu</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`Invoke-WebRequest` | `iwr`</title><category>lang</category><category>powershell/utils</category><pubDate>2026-12-22 09:52:01 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/invoke-webrequest"><code>Invoke-WebRequest</code> | <code>iwr</code></a>
+<ul>
+<li>
+<p><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>-OutFile</code> as <a href="https://unix.stackexchange.com/questions/642479/what-is-curl-o"><code>curl -O</code>/<code>-o</code> or <code>curl -o-</code></a></p>
+</li>
+<li>
+<p><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></p>
+<ul>
+<li>
+<p><a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/invoke-webrequest#example-5-submit-a-multipart-form-data-file">Submit a multipart/form-data file</a></p>
+<pre class="syntax-highlighting"><code class="language-powershell"><span class="text plain">$FilePath = &quot;$pwd/.gitconfig&quot;
+$FieldName = &#39;document&#39;
+$ContentType = &#39;text/plain&#39;
+
+</span></code></pre>
+</li>
+</ul>
+<p>$FileStream = [System.IO.FileStream]::new($filePath, [System.IO.FileMode]::Open)
+$FileHeader = [System.Net.Http.Headers.ContentDispositionHeaderValue]::new('form-data')
+$FileHeader.Name = $FieldName
+$FileHeader.FileName = Split-Path -Leaf $FilePath
+$FileContent = [System.Net.Http.StreamContent]::new($FileStream)
+$FileContent.Headers.ContentDisposition = $FileHeader
+$FileContent.Headers.ContentType = [System.Net.Http.Headers.MediaTypeHeaderValue]::Parse($ContentType)</p>
+<p>$MultipartContent = [System.Net.Http.MultipartFormDataContent]::new()
+$MultipartContent.Add($FileContent)</p>
+<p>$Response = Invoke-WebRequest -Body $MultipartContent -method Post -uri https://127.0.0.1:8000</p>
+<pre class="syntax-highlighting"><code></code></pre>
+</li>
+<li>
+<p><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></p>
+<pre class="syntax-highlighting"><code class="language-PowerShell"><span class="text plain"># convenient way to download files + overwrite from powershell. Wget can also do this but kinda convoluted.
+iwr (gcb) -OutFile .\mousemaster.exe
+</span></code></pre>
+</li>
+<li>
+<p><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></p>
+</li>
+<li>
+<p><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></p>
+</li>
+<li>
+<p><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> sometimes I want to curl/wget but I'm in powershell, do not want to touch wget/curl binaries.</p>
+<ul>
+<li>For examples, manual download some scoop packages which has been abandoned.</li>
+</ul>
+</li>
+<li>
+<p><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></p>
+<ul>
+<li>#doc/official :<a href="https://www.mankier.com/1/curl"><code>curl</code> transfer a URL | curl Commands</a></li>
+<li>#linux/utils : <a href="https://cheat.sh/curl">curl options</a>
+<ul>
+<li><a href="https://cheat.sh/wget">wget option</a>
+<ul>
+<li><code>wget</code> batch download a dir, maybe I need to explore more the terminology.
+<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">wget</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>r</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>np</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>nH</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>cut-dirs</span><span class="keyword operator assignment option shell">=</span>1<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>R</span> <span class="string quoted double shell"><span class="punctuation definition string begin shell">&quot;</span>index.html*<span class="punctuation definition string end shell">&quot;</span></span> https://pcb.mit.edu/lectures/<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>no-check-certificate</span></span>
+</span></code></pre>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 12 14:37:05 2026] <a href="https://daniel.haxx.se/blog/2024/07/03/wcurl-is-here/"><code>wcurl</code> , <code>wget</code>-like <code>libcurl</code> cli.</a></p>
+</li>
+<li>
+<p><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 22 21:52:01 2026] <a href="https://curl.se/dashboard1.html#cmdline-options-over-time">curl - Project status dashboard</a></p>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs">Curl 2026 unwrapped with graphs</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Men eat more food than women = men bad women good.</title><category>ana</category><category>food</category><category>human</category><pubDate>2026-12-22 06:21:18 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.reddit.com/r/MensRights/comments/qzuih5">Men eat more food than women = men bad women good.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted -->  it's self-reported, women notoriously underreport what they eat in food studies.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> some discussion about which <code>đàn</code> eat more.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #ranting <a href="https://www.reddit.com/r/MensRights/comments/1qgsk7r">Speaking as a gay man, why are women taking over all of the <em>very</em> few spaces we have?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #acronym <a href="https://wikipedia.org/wiki/YMCA">YMCA</a></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> well it's in song yeah? <a href="https://wikipedia.org/wiki/Y.M.C.A._(song">Y.M.C.A. (song)</a>)</li>
+<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> typical YMCA tenants were more likely to be homeless people and youth facing life issues, rather than people migrating from rural areas.[</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 22 18:21:18 2026] <a href="https://youtu.be/2J0aXaRwqgA?t=139s">YMCA Complete 2026 Christmas Light Show 🎄 | 100,000+ Lights &amp; Water Cannons | Schatz Lights - YouTube</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Rock With You - Michael Jackson</title><category>misc</category><category>og</category><category>pop</category><category>us</category><pubDate>2026-12-22 03:58:36 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://youtu.be/aCjxP58Ydik&amp;list=RDaCjxP58Ydik?start_radio=1">Rock With You - Michael Jackson</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Rock the night away... in the lyric.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Bodega</title><category>society</category><category>urban</category><category>us</category><pubDate>2026-12-22 03:55:48 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Bodega">Bodega</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Huntsman spider</title><category>anim</category><category>animal</category><category>arachnid</category><pubDate>2026-12-22 03:29:44 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Huntsman_spider">Huntsman spider</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> nhện nhà...basically it can get super big.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Why the Myers-Briggs test (MBTI) is meaningless</title><category>blog</category><category>human</category><category>psychology</category><category>social</category><pubDate>2026-12-22 01:43:33 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=35338984">Why the Myers-Briggs test (MBTI) is meaningless</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Myers-Briggs is astrology as horoscope. If you find that sort of thing fun, then great.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li>#quote: Be skeptical of any personnel categorisation system where everyone is a winner.</li>
+<li>Very root of it is <a href="https://wikipedia.org/wiki/Analytical_psychology">Analytical psychology - Carl Jung</a>
+much of them is proven pseudo-science by now.</li>
+<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> people aren't unique. Their dominant behaviors and dominant social shaping are a
+distribution. Call it 5 buckets, call it 16 buckets or whatever - but people really
+aren't that unique on the whole.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
+<ul>
+<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> Sell a catchy concept/name, license out the name, verification which experts
+every 2 years, or certified training courses, charge more for that.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> ClifftonStrengths 34.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> The so-called 34 talents don't necessarily represent strengths and weaknesses;
+they simply indicate the most and least used aspects of your behavioral patterns.</li>
+<li>#premium <a href="https://www.gallup.com/cliftonstrengths/en/home.aspx">CliftonStrengths Online Talent Assessment | EN - Gallup</a>
+<ul>
+<li><a href="https://www.reddit.com/r/INTP/comments/ty6m69">Anybody done Clifton Strengths?</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>23 is the number of chromosome pairs. one of them is gender identification one.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Big_Five_personality_traits">Big Five personality traits</a>
+<ul>
+<li>other model of pschylogy trait of a person.</li>
+<li>along with four temperament, all kind of theory...</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 22 13:43:33 2026] <a href="https://sh.reddit.com/r/Jung/comments/sbgojv">Explain the appeal of k-pop idols from a Jungian framework</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Jellyfin, reverse proxies and web sockets: Why SyncPlay sometimes doesn’t work. · jellyfin · Discussion #10310</title><category>backend</category><category>software</category><category>synchronization</category><pubDate>2026-12-21 04:27:17 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://github.com/orgs/jellyfin/discussions/10310">Jellyfin, reverse proxies and web sockets: Why SyncPlay sometimes doesn’t work. · jellyfin · Discussion #10310</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted -->.. SyncPlay is something default to Jellyfin so.. It's the group icon which can be initiate in one device.</li>
@@ -246,154 +452,6 @@ and every other high performance AT32 (F435/F437) do IrDa. (红外发射器)</li
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50972208">The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>linkhut</title><category>alternative/website</category><category>bookmark</category><category>browser</category><category>read/blog</category><category>web</category><category>web/uri</category><pubDate>2026-12-20 09:05:02 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://ln.ht/">linkhut</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=34062802">Ask HN: What Happened to Pinboard (Dec '22 edition)?</a></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> Pinboard is not free anymore. $22/year.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> Anyway #meta <a href="https://pinboard.in/recent/">Pinboard recent bookmarks</a>
-<ul>
-<li>that is freely accessible from outside.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> #discussion <a href="https://news.ycombinator.com/item?id=49787726">Attention is all you have</a>
-<ul>
-<li>about why bookmark fall out of fashion fast... no one do bookkeeping/tidying anymore.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 20 21:05:02 2026] <a href="https://news.ycombinator.com/item?id=50945257">We Still Need to Memorise</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> #successor even <a href="https://github.com/CherryHQ/cherry-studio">AI workspace for models, agents</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`curl_cffi` Python binding for curl-impersonate fork via cffi</title><category>browser</category><category>soft</category><category>web</category><pubDate>2026-12-20 09:00:11 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/lexiforest/curl_cffi"><code>curl_cffi</code> Python binding for curl-impersonate fork via cffi</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> impersonating browser with TLS fingerprints.. For Cloudflare to human check.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="support function cd shell">cd</span></span><span class="meta function-call arguments shell"> yt-dlp</span> <span class="keyword operator logical and shell">&amp;&amp;</span> <span class="meta function-call shell"><span class="variable function shell">uv</span></span><span class="meta function-call arguments shell"> tool install .<span class="keyword control regexp set begin shell">[</span>default,curl_cffi<span class="keyword control regexp set end shell">]</span> <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> nightly building like that.</span><span class="comment line number-sign shell">
-</span></span><span class="meta function-call shell"><span class="variable function shell">yt-dlp</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell">  --</span>list-impersonate-targets</span></span>
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50975635">Cloudflare blocks users who try to avoid being fingerprinted</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #service like Yescaptcha to bypass cookies or Hyper Solutions to protect from bots.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 20 21:00:11 2026] <a href="https://developers.cloudflare.com/fundamentals/reference/cloudflare-ray-id/">Cloudflare Ray ID · Cloudflare Fundamentals docs</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Keep getting the 429 error even though I’m not doing anything.</title><category>error</category><category>http</category><category>wprog</category><pubDate>2026-12-20 08:58:45 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.reddit.com/r/internetarchive/comments/1uegi26">Keep getting the 429 error even though I’m not doing anything.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I am repeatedly getting 429. You have to login for viewing old submission in HN.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=48076173">I’ve banned query strings</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 20 20:58:45 2026] <a href="https://github.com/internetarchive/tapestry-project">internetarchive/tapestry-project: A Tapestry is a digital format describing an endless canvas that hosts a variety of interconnected multimedia items.</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Tab Wrangler</title><category>browser</category><category>keybinding</category><category>plugin</category><category>vimium</category><category>web</category><pubDate>2026-12-20 08:55:29 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://chromewebstore.google.com/detail/tab-wrangler/egnjhciaieeiiohknchakcodbpgjnchh">Tab Wrangler</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://github.com/tabwrangler/tabwrangler">source tree</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I'm trying to autoclose tab when there is no history to navigate back.</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>#vimium <code>Alt+s</code> and <code>Alt+down</code>. I even map it to <code>Alt+left</code> although it's a static default mapping in #msedge and #chrome.
-<ul>
-<li>Con: it doesnt work on any tab which dont have any history(have traversed one link on that tab).</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> #macos <a href="https://community.brave.com/t/back-navigation-should-close-tab-if-new-tab-no-sites-to-go-back-to/529365/3">Back navigation should close tab if new tab/no sites to go back to - Brave Feature Requests / iOS Requests - Brave Community</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>#plugin : <a href="https://superuser.com/questions/1680409/firefox-close-tab-on-last-back-action-if-link-was-opened-from-another-tab-sa">Firefox: Close tab on last &quot;back&quot; action if link was opened from another tab (Safari behavior)</a>
-<ul>
-<li>also in #chrome and #msedge <a href="https://chrome.google.com/webstore/detail/close-on-back/pejmaahmbkcgbilcnckdadngeibiekbd">Close on back</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 20 20:55:29 2026] <a href="https://news.ycombinator.com/item?id=50975131">Show HN: A web browser for going down rabbit holes</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`lwow` Lightweight onewire protocol library for embedded systems</title><category>1wire</category><category>libc</category><category>proto</category><category>spi</category><pubDate>2026-12-20 01:57:36 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/MaJerle/lwow"><code>lwow</code> Lightweight onewire protocol library for embedded systems</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> either #uart or pure gpio bitbanging.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://item.taobao.com/item.htm?id=39079253329">DS18B20温度传感器 变送器 串口模块 TTL 高精度 单线多点测温</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/ed3go19tguJqUkd2l6GK_w">LwOW：一款专为嵌入式系统设计的轻量级OneWire协议库，支持UART和GPIO两种通信方式</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.analog.com/en/resources/technical-articles/guide-to-1wire-communication.html">Overview of 1-Wire Technology and Its Use | Analog Devices</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> as found them in 2025-03-27</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 18 10:57:29 2026] <a href="https://www.analog.com/en/resources/evaluation-hardware-and-software/1-wire-sdks/drivers.html">1-Wire Drivers | Analog Devices</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 20 13:57:36 2026] <a href="https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html">Old Vintage Computing Research: bitbanged UART serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Streamline hardware test | ngscopeclient</title><category>probe</category><category>protocol/ethernet</category><category>software</category><pubDate>2026-12-20 12:54:57 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.ngscopeclient.org/">Streamline hardware test | ngscopeclient</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.ngscopeclient.org/protocol-analysis">Protocol Analysis | ngscopeclient</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>SN74HCS126 Quadruple Buffer with 3-State Outputs and Schmitt-Trigger Inputs datasheet (Rev. B) - sn74hcs126.pdf</title><category>digital</category><category>module</category><pubDate>2026-12-20 12:50:46 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.ti.com/lit/ds/symlink/sn74hcs126.pdf">SN74HCS126 Quadruple Buffer with 3-State Outputs and Schmitt-Trigger Inputs datasheet (Rev. B) - sn74hcs126.pdf</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://assets.nexperia.com/documents/data-sheet/74HC_HCT125.pdf">Quad buffer/line driver; 3-state - 74HC125.pdf</a>
-<ul>
-<li>there is 74hct125 for 3.3v logic level as well.</li>
-<li><a href="https://www.ti.com/lit/ds/symlink/sn74hct244.pdf">SNx4HCT244 Octal Buffers and Line Drivers With 3-State Outputs datasheet (Rev. I) - sn74hct244.pdf</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/Fabiancrg/Aeris"><code>Aeris</code> Air quality zigbee sensor</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> typical issue is <a href="https://wikipedia.org/wiki/Ground_bounce">Groundbounce</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 20 12:50:46 2026] #metrology <a href="https://serd.es/2025/09/14/Trigger-crossbar.html">Andrew's Lab</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Protoplaster | Antmicro</title><category>buildsystem</category><category>embedded</category><category>linux</category><category>protocol</category><category>sbc</category><category>test/integration</category><pubDate>2026-12-20 12:44:46 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://antmicro.com/frameworks/protoplaster/">Protoplaster | Antmicro</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #ota #sbc #zephyr <a href="https://antmicro.com/rdfm/">RDFM | Antmicro</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://zephyr-dashboard.renode.io/">Zephyr Dashboard</a></li>
 </ul>
 </li>
 </ul>
