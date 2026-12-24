@@ -1,4 +1,91 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`postgres` PostgreSQL repo. *mirror*</title><category>backend</category><category>database/sql</category><category>wsdk</category><pubDate>2026-12-23 09:16:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Ashet Home Computer</title><category>hard</category><category>mcu/rp2350</category><pubDate>2026-12-24 09:27:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://ashet.computer/about/#vision">Ashet Home Computer</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> andrewk of #zig work on this.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li>#forum <a href="https://www.eevblog.com/forum/microcontrollers/parallax-propeller-2/">Parallax Propeller 2</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> they have Parallax Propeller 2 - custom SoC which is a DSP + MCU.
+<ul>
+<li>pipelined CORDIC solver : polar to cartesian and vice-versa,...
+<ul>
+<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> Cogs can start CORDIC operations every 8 clocks and get results 55 clocks later</li>
+</ul>
+</li>
+<li>Pro: highly parallel. Weirdest MCU/SoC I have seen.</li>
+<li>Con: I cant buy it.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.crowdsupply.com/bitmerse/romu">Romu | Crowd Supply</a>
+<ul>
+<li>super minimal PCB of RP2354 (4Mb Flash 264Kb RAM)</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #sdk #std #library:  <a href="https://github.com/avsa242/p2-spin-standard-library">avsa242/p2-spin-standard-library: A curated collection of essential Spin2 objects</a>
+<ul>
+<li>#doc #doc/ds : <a href="https://cdn.robotshop.com/media/p/plx/rb-plx-379/pdf/parallax-p2-edge-module-datasheet.pdf">Propeller 2 P2X8C4M64P Multicore Microcontroller Datasheet release 2021-05-27</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 24 09:27:17 2026] #pcb <a href="https://mp.weixin.qq.com/s/DJmHYFxTRD_HQTjndbRDxA">RP2350 decoupling capacitor, 0201 is easier to hold</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>owon XDM1041 Digital Multimeter</title><category>probe</category><category>protocol/scpi</category><pubDate>2026-12-23 02:33:35 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.owon.com.hk/products_owon_4_1%7C2_digits_xdm1000_series_bench-type_digital_multimeter">owon XDM1041 Digital Multimeter</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://item.taobao.com/item.htm?id=864559743027">OWON台式数字万用表XDM1041四位半高精度数显防烧自动量程万能表</a></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/gert-lauritsen/OWON_SCPI_PY"><code>OWON_SCPI_PY</code> Python lib for the OWON XDM1141</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #gui <a href="https://github.com/fletto2/zoyi_gui">ZOYI ZT703S and ZT706S GUI scopemeters running OpenOSC firmware, OpenOSC's desktop SCPI extensions</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/bve/OpenOSC"><code>OpenOSC</code> Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 14:33:35 2026] <a href="https://shopee.vn/%C4%90%E1%BB%93ng-h%E1%BB%93-v%E1%BA%A1n-n%C4%83ng-ZOYI-ZT-706S-m%C3%A1y-hi%E1%BB%87n-s%C3%B3ng-c%E1%BA%A7m-tay-d%E1%BB%A5ng-c%E1%BB%A5-ki%E1%BB%83m-tra-chuy%C3%AAn-nghi%E1%BB%87p-3in1-i.493387319.56615349758">Đồng hồ vạn năng ZOYI ZT-706S máy hiện sóng cầm tay dụng cụ kiểm tra chuyên nghiệp 3in1 | Shopee Việt Nam</a>
+<ul>
+<li>Extremely pricey in vnm official store for you.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`bb` agent IDE that builds itself</title><category>ai/harness</category><category>android</category><category>ide</category><category>windows</category><pubDate>2026-12-23 01:41:58 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/get-bb/bb"><code>bb</code> agent IDE that builds itself</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50749139">Rex is now available to everyone</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50825254">HashiCorp has identified unauthorized access to HCP Terraform</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>herdr</code>, <code>t3code</code> and some more.. btw t3 code is seen as super lame. kinda agree.</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 13:41:58 2026] #network <a href="https://www.superlogical.com/rex/docs/linux/remote-access">Remote Access · Rex Docs</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Ka band</title><category>radio</category><category>rfid</category><pubDate>2026-12-23 12:18:08 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Ka_band">Ka band</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> and Ku band, which Starlink saturated it.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=47182339">Next-gen spacecraft are overwhelming communication networks</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.iridium.com/">The Only Truly Global Network | Iridium Satellite Communications</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49875411">SpaceX's Starship launching to orbit for first time ever today</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 12:18:08 2026] <a href="https://news.ycombinator.com/item?id=51012156">Starship Caught Double Booster</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`postgres` PostgreSQL repo. *mirror*</title><category>backend</category><category>database/sql</category><category>wsdk</category><pubDate>2026-12-23 09:16:17 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://github.com/postgres/postgres"><code>postgres</code> PostgreSQL repo. <em>mirror</em></a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> as known as <code>libpq</code></li>
@@ -7,7 +94,7 @@
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #cpp <a href="https://github.com/jtv/libpqxx"><code>libpqxx</code> official C++ client API of PostgreSQL.</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> all I ever wanted is a unistd.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 09:16:17 SEAST 2026] <a href="https://github.com/taocpp/taopq"><code>taopq</code> C++ client library for PostgreSQL</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 09:16:17 2026] <a href="https://github.com/taocpp/taopq"><code>taopq</code> C++ client library for PostgreSQL</a></li>
 </ul>
 </li>
 </ul>
@@ -363,94 +450,6 @@ and every other high performance AT32 (F435/F437) do IrDa. (红外发射器)</li
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50983657">Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Flipper Zero firmware source code</title><category>board</category><category>embed</category><category>stm32</category><pubDate>2026-12-21 09:06:43 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/flipperdevices/flipperzero-firmware">Flipper Zero firmware source code</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mitxela.com/projects/flipflip">FLIP Fluid simulation on Flip Dots</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #mcu STM32H7R3.. the guy recommend breakout the BOOT0 pin as well.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #slop <a href="https://github.com/doskey/PocketRF"><code>RocketRF</code> Sub-GHz, NFC, infrared, iButton, Bad USB, U2F, GPIO and Bluetooth tools to M5Stack Cardputer</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 21 09:06:43 2026] <a href="https://www.youtube.com/watch?v=t78lDbjub_c">Flipping 450 pixels with 9 solenoids and precision timing - open source mechanical display (ESP32) - YouTube</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> some of how they do 12V normal solenoids driving. you HAVE to have flyback diode to guard your PWM pin.</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/griffotron/FlipTrack">FlipTrack</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`meilisearch` search engine API for local/selfhosted server</title><category>backend</category><category>library</category><category>regex</category><category>rust</category><category>search/engine</category><category>service</category><category>web/api</category><pubDate>2026-12-21 08:59:38 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/meilisearch/meilisearch"><code>meilisearch</code> search engine API for local/selfhosted server</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> alternative to <code>elasticsearch</code>. Much more modern I guess.</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://a.l3x.in/blog/use-the-unshittified-alternatives/">Stop complaining about enshittification. Use the alternatives • Alexander Fortin</a></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>#guide : <a href="https://www.meilisearch.com/docs/learn/self_hosted/getting_started_with_self_hosted_meilisearch">Getting started with self-hosted Meilisearch — Meilisearch documentation</a>
-<ul>
-<li>relatively simple.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in scoop.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #alternative : <a href="https://github.com/algolia/algoliasearch-client-javascript">algoliasearch-client-javascript API client to interact with Algolia</a>
-<ul>
-<li>It's not embeddable without paying them the license...</li>
-<li>#meta #comparison: <a href="https://www.meilisearch.com/docs/learn/resources/comparison_to_alternatives">Comparison to alternatives — Meilisearch documentation</a></li>
-<li>#alternative: <a href="https://github.com/Tencent/MMKV">Tencent/MMKV: An efficient, small mobile key-value storage framework developed by WeChat. Works on Android, iOS, macOS, Windows, POSIX, and OHOS.</a>
-<ul>
-<li><a href="https://github.com/mrousavy/react-native-mmkv">mrousavy/react-native-mmkv: ⚡️ The fastest key/value storage for React Native. ~30x faster than AsyncStorage!</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/apache/solr"><code>solr</code> search software</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> or <a href="https://github.com/manticoresoftware/manticoresearch"><code>manticoresearch</code> database for search, alternative Elasticsearch, for E in the ELK stack</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=45950720">Building a Simple Search Engine That Works</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Nov 27 12:52:39 2026] <a href="https://a.l3x.in/blog/use-the-unshittified-alternatives/">Stop complaining about enshittification. Use the alternatives</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://www.tavily.com/">Tavily - Web search API for agents</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49963171">Web Search API</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 21 08:59:38 2026] <a href="https://news.ycombinator.com/item?id=50979538"><code>Luxir</code> Open-source, Full-text, vector and faceted search with analytics engine</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Simultaneous localization and mapping</title><category>acronym</category><category>hard</category><category>sensor</category><category>vision</category><pubDate>2026-12-20 09:28:30 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Simultaneous_localization_and_mapping">Simultaneous localization and mapping</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50939404">Show HN: Tiny Camera with Lidar and SLAM for drones and robots</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Elliptic curve</title><category>basic</category><category>compsci</category><category>infosec</category><category>key</category><category>math</category><category>terminology</category><category>tls</category><pubDate>2026-12-20 09:12:49 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Elliptic_curve">Elliptic curve</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> pop math at this point.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50972208">The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
