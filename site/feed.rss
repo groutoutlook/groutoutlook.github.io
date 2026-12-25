@@ -1,4 +1,107 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Ashet Home Computer</title><category>hard</category><category>mcu/rp2350</category><pubDate>2026-12-24 09:27:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`mousemaster` vim mode</title><category>keyboard</category><category>mouse</category><category>soft</category><pubDate>2026-12-24 11:27:19 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/petoncle/mousemaster/blob/main/docs/vim-mode.md"><code>mousemaster</code> vim mode</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite quick for me.. we have <code>jump-to-text</code>,...</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/petoncle/mousemaster/blob/main/docs/neo-mousekeys-ijkl.md#find-mode-t-in-normal-mode-or-hold-leftalt-then-press-t-from-anywhere"><code>mousemaster</code> find-mode</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`zpm` Safe, stable, reproducible projects 📦</title><category>javascript</category><category>libman</category><category>wsdk</category><pubDate>2026-12-24 09:08:10 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/yarnpkg/zpm"><code>zpm</code> Safe, stable, reproducible projects 📦</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> in <code>scoop</code> with a <code>scoop i yarn</code> away...</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/yarnpkg/berry">Yarn 4.x codebase — active development happens in <code>zpm</code></a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/rszyma/vscode-kanata">vscode-kanata: Language support for kanata configuration files in VS Code</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>The Tragedy of WebRTC</title><category>prog</category><category>web/api</category><category>web/socket</category><category>wprog</category><pubDate>2026-12-24 08:57:05 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=51029680">The Tragedy of WebRTC</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> I wonder WebSocket is still working with QUIC/WebTransport later on, it is.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=24709868">Chrome is deploying HTTP/3 and IETF QUIC</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`ChromaType` Syntax Highlighting Baked into the Font</title><category>css</category><category>file</category><category>font</category><category>prog</category><category>typesetting</category><pubDate>2026-12-24 08:47:21 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=51016384"><code>ChromaType</code> Syntax Highlighting Baked into the Font</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Disassembly: Tesla Model 3 Center Touchscreen Display (2017-19 models)</title><category>hard</category><category>lcd</category><category>pcb</category><category>re</category><pubDate>2026-12-24 08:35:28 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://mp.weixin.qq.com/s/GIpoU8H7QLVcrtTkpnVmDg">Disassembly: Tesla Model 3 Center Touchscreen Display (2017-19 models)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this is a basic guide to how people design a board for LCD monitor. Sophisticated.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.eepw.com.cn/">EEPW 电子产品世界-权威的电子设计应用网站</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->  Infotainment Displays is what TI offer for their FPD-Link product line.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> transmitting high throughput data as image sensor's video stream to main SoC.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/InES-HPMM/FPD-LinkIII_ds90ub95x">FPD-LinkIII_ds90ub95x: FDP Link III driver for ds90ub954/ds90ub953</a>
+<ul>
+<li>#display <a href="https://www.reddit.com/r/AskElectronics/comments/ftlrje">What's this connection called? It's the one used to connect the LCD to the Motherboard on a laptop. Does it use a standard protocol or is it proprietary?</a>
+<ul>
+<li>LVDS or Terminology correctly named as FPD-Link. #til</li>
+</ul>
+</li>
+<li>#voltage/reference #pmic <a href="https://www.renesas.com/en/products/isl24858">ISL24858 - 15-Channel I2C Programmable TFT-LCD Reference Voltage Generator with Integrated EEPROM, and Ultra-low Power Operation</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> interfacing with I2C.</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
+<ul>
+<li>Pro: a true digital reprogrammable voltage reference. Unlike TL431 &quot;programmable&quot; by resistors or at best, potentiometer.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> I wonder if I could just use DAC of MCU for this but nah..</li>
+</ul>
+</li>
+<li>#blog <a href="https://mp.weixin.qq.com/s/y4apS_DzxTyoM7Y4wrHvKw">Tesla ZCU zone controller disassembly</a></li>
+</ul>
+</li>
+<li>EV #charger <a href="https://mp.weixin.qq.com/s/zw3XQAH6ksDBt5zqJrty_g">Structural principle of on-board charger (OBC) (2)</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 24 20:35:28 2026] <a href="https://github.com/mbillow/ha-chargepoint">mbillow/ha-chargepoint: Home Assistant ChargePoint EV Charger Integration</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`sdrangel` SDR Rx/Tx software for Airspy, Airspy HF+, BladeRF, HackRF, LimeSDR, PlutoSDR, RTL-SDR, SDRplay and FunCube</title><category>rfid</category><category>sdr</category><category>software</category><pubDate>2026-12-24 11:54:36 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/f4exb/sdrangel"><code>sdrangel</code> SDR Rx/Tx software for Airspy, Airspy HF+, BladeRF, HackRF, LimeSDR, PlutoSDR, RTL-SDR, SDRplay and FunCube</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Ashet Home Computer</title><category>hard</category><category>mcu/rp2350</category><pubDate>2026-12-24 09:27:17 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://ashet.computer/about/#vision">Ashet Home Computer</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> andrewk of #zig work on this.</li>
@@ -332,125 +435,6 @@ they simply indicate the most and least used aspects of your behavioral patterns
 </li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/DirtyRacer1337/Jellyfin.Plugin.Stash"><code>Jellyfin.Plugin.Stash</code> Pulls data from your Stash using the filename to query on</a></li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 21 15:24:51 2026] #network <a href="https://jellyfin.org/docs/general/post-install/networking/tailscale#using-tailscale-with-a-reverse-proxy">Tailscale + <code>caddy</code> + Jellyfin</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Vulkan Video Decoding: Usage Guide and FAQ · mpv-player/mpv · Discussion #13909</title><category>cli/option</category><category>config</category><category>media</category><category>mpv</category><category>soft</category><pubDate>2026-12-21 03:21:36 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/mpv-player/mpv/discussions/13909">Vulkan Video Decoding: Usage Guide and FAQ · mpv-player/mpv · Discussion #13909</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">mpv</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>vo</span><span class="keyword operator assignment option shell">=</span>gpu-next<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>gpu-api</span><span class="keyword operator assignment option shell">=</span>vulkan<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>hwdec</span><span class="keyword operator assignment option shell">=</span>vulkan<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>gpu-context</span><span class="keyword operator assignment option shell">=</span>winvk</span>
-<span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> or just put that in mpv.conf ...</span><span class="comment line number-sign shell">
-</span><span class="meta function-call shell"><span class="variable function shell">gci</span></span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">sort</span></span><span class="meta function-call arguments shell"> LastWriteTime</span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell">Select-Object</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>last</span> 3</span> <span class="keyword operator logical pipe shell">|</span> <span class="meta function-call shell"><span class="variable function shell"><span class="meta group expansion job shell"><span class="punctuation definition variable job shell">%</span></span></span></span>
-<span class="punctuation definition compound braces begin shell">{</span> <span class="meta function-call shell"><span class="variable function shell">mpv</span></span><span class="meta function-call arguments shell"> <span class="meta group expansion parameter shell"><span class="punctuation definition variable shell">$</span><span class="variable language shell">_</span></span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>video-sync</span><span class="keyword operator assignment option shell">=</span>display-resample-vdrop<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>profile</span><span class="keyword operator assignment option shell">=</span>fast </span><span class="punctuation definition compound braces end shell">}</span> <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> ultimate prioritize 8k. Audio sounds a bit shit.</span><span class="comment line number-sign shell">
-</span><span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> within filesystem you can even do something this absurd.</span><span class="comment line number-sign shell">
-</span><span class="meta function-call shell"><span class="variable function shell">mpv</span></span><span class="meta function-call arguments shell"> (f xg<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>HI</span> </span><span class="meta function-call shell"></span><span class="meta post-cmd shell">)</span>
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted -->Trying to decode AV1 using hardware acceleration part... default is <code>libdav1d</code>.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/mpv-player/mpv/wiki/Display-synchronization#display-sync">Display synchronization · mpv-player/mpv Wiki</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Jul 11 17:03:08 2026] GPU0 works like shit.. I let iGPU on the dell decode 8k av1 again.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 21 15:21:36 2026] <a href="https://github.com/Syncplay/syncplay"><code>syncplay</code> Client/server to synchronize media playback on mpv/VLC/MPC-HC/MPC-BE on many computers</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>&quot;patent&quot;-free single wire communication</title><category>mcu</category><category>proto</category><category>uart</category><pubDate>2026-12-21 02:21:14 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.eevblog.com/forum/microcontrollers/patent-free-single-wire-communication/">&quot;patent&quot;-free single wire communication</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> a definitely free and relatively simple option would be half duplex uart. eg tx and rx on the same pin.
-I know at some micro's support this as a configuration with no additional hardware, eg some (maybe all) stm32's.</li>
-<li><a href="https://electronics.stackexchange.com/questions/484079/stm32-usart-1-wire-communication">STM32 USART 1-wire communication</a>
-<ul>
-<li><a href="https://electronics.stackexchange.com/questions/499232/uart-single-wire-half-duplex-level-conversion">12v - UART single-wire half-duplex level conversion</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #board/evb #stm32 <a href="https://docs.flipper.net/ibutton">iButton - Flipper Zero - 1-Wire</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>#network <a href="https://github.com/gioblu/PJON"><code>PJON</code> (Padded Jittering Operative Network)  experimental, multi-master, multi-media network protocol.</a></li>
-<li>#firmware #esp32 : <a href="https://github.com/sepastian/ESP32_ST3215">ESP32 controlling ST3215, <em>not</em> using the official controller board</a>
-<ul>
-<li>basically it's a servo.</li>
-<li>#taobao : <a href="https://item.taobao.com/item.htm?id=712179366565&amp;sku_properties=31309%3A7773156438">飞特19KG30KG双轴ST3215磁编码360度机器人机械臂TTL串行总线舵机</a></li>
-</ul>
-</li>
-<li>#irda : <a href="https://electronics.stackexchange.com/questions/214140/spi-using-one-wire">SPI using one wire</a>
-<ul>
-<li>esp32 has builtin support for <a href="https://wikipedia.org/wiki/IrDA">IrDA</a></li>
-<li><a href="https://www.arterytek.com/cn/product/AT32F490.jsp">AT32F490 2MB PSRAM LQFP64</a>
-and every other high performance AT32 (F435/F437) do IrDa. (红外发射器)</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> #protocol/usart <a href="https://electronics.stackexchange.com/questions/364257/when-should-i-use-usart-instead-of-uart">USART instead of UART?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> it's ... interexchangable with I2C or SPI. it can be muxed with them.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 21 14:21:14 2026] #paronym <a href="https://wikipedia.org/wiki/United_States_Patent_and_Trademark_Office">USPTO: United States Patent and Trademark Office</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://johnlian.net/posts/wingdex/">John Lian | Is this a pigeon? (×300)</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>SEP-IRA</title><category>finance</category><category>society</category><pubDate>2026-12-21 02:17:33 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/SEP-IRA">SEP-IRA</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50978627">It's already too late</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Move, program and store money anywhere on Earth</title><category>finance</category><category>nft</category><category>technologia</category><pubDate>2026-12-21 02:01:12 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://polygon.technology/">Move, program and store money anywhere on Earth</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Monte Carlo method - simulation</title><category>excel</category><category>stat</category><pubDate>2026-12-21 12:46:37 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Monte_Carlo_method">Monte Carlo method - simulation</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> computational algorithms based on repeated random sampling for obtaining numerical results.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> underlying concept is to use randomness to solve deterministic problems.</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">It took me 13 years to build a successor to Excel VBA</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference · Connor Davis Lab</title><category>ai</category><category>infosec</category><category>technologia</category><pubDate>2026-12-21 12:36:10 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://lab.connorjdavis.com/posts/snarklens/">SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference · Connor Davis Lab</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50983657">Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
