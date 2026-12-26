@@ -1,4 +1,65 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`mousemaster` vim mode</title><category>keyboard</category><category>mouse</category><category>soft</category><pubDate>2026-12-24 11:27:19 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Looking for COG LCD Alternatives to Discontinued LG12864U (ST7565) - White &amp; U8g2-Compatible?</title><category>comp</category><category>display</category><category>lcd</category><pubDate>2026-12-26 08:14:36 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.reddit.com/r/AskElectronics/comments/1m0sy3u">Looking for COG LCD Alternatives to Discontinued LG12864U (ST7565) - White &amp; U8g2-Compatible?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/yjmwxwx/CW32/blob/main/qiang_ti_tan_ce/JLCEDA/SCH_%E5%9F%BA%E4%BA%8ECW32%E5%8D%95%E7%89%87%E6%9C%BA%E7%9A%84%E5%A2%99%E4%BD%93%E6%8E%A2%E6%B5%8B%E4%BB%AA_2024-01-01.pdf">CW32 qiang_ti_tan_ce JLCEDA SCH_基于CW32单片机的墙体探测仪_2024-01</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.thegioiic.com/lcd-cog-12864-1-9inch-giao-tiep-spi-v1-nen-trang-chu-den-128-x-64">LCD COG 12864 1.9inch Giao Tiếp SPI V1 Nền Trắng Chữ Đen 128 x 64</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`jbang` create, edit and run self-contained source-only Java programs with unprecedented ease.</title><category>buildsystem</category><category>java</category><category>repl</category><pubDate>2026-12-25 12:57:01 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/jbangdev/jbang"><code>jbang</code> create, edit and run self-contained source-only Java programs with unprecedented ease.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Videotape</title><category>retro</category><category>storage</category><category>video</category><pubDate>2026-12-25 11:46:47 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Videotape">Videotape</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/harrypm/MISRC-GUI"><code>MISRC-GUI</code> universal FM RF Archival capture gui for the decode projects, orignally just for the MISRC hardware, it has expanded to support a wide range of hardware devices.</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/Stefan-Olt/MISRC"><code>MISRC</code> multi channel RF capture device for FM RF, S-Video, CVBS RAW capture and anything else, but intended and supported for the decode family of projects vhs-decode, ld-decode, hifi-decode.</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>advances in real-time rendering in 3d graphics and games</title><category>graph</category><category>shader</category><category>vulkan</category><pubDate>2026-12-25 09:10:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://advances.realtimerendering.com/">advances in real-time rendering in 3d graphics and games</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.realtimerendering.com/">real-time rendering resources</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->  #pbr : <a href="https://www.pbr-book.org/4ed/introduction/photorealistic_rendering_and_the_ray-tracing_algorithm">ray tracing stuff</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 25 09:10:17 2026] <a href="https://docs.vulkan.org/tutorial/latest/ML_Inference/Desktop_Applications/07_ray_tracing_optimization.html">Ray Tracing Optimization: Denoising and Adaptive Sampling :: Vulkan Documentation Project</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Canopy (botany)</title><category>anim</category><category>plant</category><category>tree</category><pubDate>2026-12-25 08:38:58 AM</pubDate><content:encoded><![CDATA[<ul>
+<li>[Canopy (botany)](https://wikipedia.org/wiki/Canopy_(botany)
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`mousemaster` vim mode</title><category>keyboard</category><category>mouse</category><category>soft</category><pubDate>2026-12-24 11:27:19 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://github.com/petoncle/mousemaster/blob/main/docs/vim-mode.md"><code>mousemaster</code> vim mode</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite quick for me.. we have <code>jump-to-text</code>,...</li>
@@ -320,121 +381,6 @@ iwr (gcb) -OutFile .\mousemaster.exe
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Bodega</title><category>society</category><category>urban</category><category>us</category><pubDate>2026-12-22 03:55:48 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Bodega">Bodega</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Huntsman spider</title><category>anim</category><category>animal</category><category>arachnid</category><pubDate>2026-12-22 03:29:44 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Huntsman_spider">Huntsman spider</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> nhện nhà...basically it can get super big.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Why the Myers-Briggs test (MBTI) is meaningless</title><category>blog</category><category>human</category><category>psychology</category><category>social</category><pubDate>2026-12-22 01:43:33 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=35338984">Why the Myers-Briggs test (MBTI) is meaningless</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Myers-Briggs is astrology as horoscope. If you find that sort of thing fun, then great.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li>#quote: Be skeptical of any personnel categorisation system where everyone is a winner.</li>
-<li>Very root of it is <a href="https://wikipedia.org/wiki/Analytical_psychology">Analytical psychology - Carl Jung</a>
-much of them is proven pseudo-science by now.</li>
-<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> people aren't unique. Their dominant behaviors and dominant social shaping are a
-distribution. Call it 5 buckets, call it 16 buckets or whatever - but people really
-aren't that unique on the whole.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
-<ul>
-<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> Sell a catchy concept/name, license out the name, verification which experts
-every 2 years, or certified training courses, charge more for that.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> ClifftonStrengths 34.
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> The so-called 34 talents don't necessarily represent strengths and weaknesses;
-they simply indicate the most and least used aspects of your behavioral patterns.</li>
-<li>#premium <a href="https://www.gallup.com/cliftonstrengths/en/home.aspx">CliftonStrengths Online Talent Assessment | EN - Gallup</a>
-<ul>
-<li><a href="https://www.reddit.com/r/INTP/comments/ty6m69">Anybody done Clifton Strengths?</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>23 is the number of chromosome pairs. one of them is gender identification one.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Big_Five_personality_traits">Big Five personality traits</a>
-<ul>
-<li>other model of pschylogy trait of a person.</li>
-<li>along with four temperament, all kind of theory...</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 22 13:43:33 2026] <a href="https://sh.reddit.com/r/Jung/comments/sbgojv">Explain the appeal of k-pop idols from a Jungian framework</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Jellyfin, reverse proxies and web sockets: Why SyncPlay sometimes doesn’t work. · jellyfin · Discussion #10310</title><category>backend</category><category>software</category><category>synchronization</category><pubDate>2026-12-21 04:27:17 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/orgs/jellyfin/discussions/10310">Jellyfin, reverse proxies and web sockets: Why SyncPlay sometimes doesn’t work. · jellyfin · Discussion #10310</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted -->.. SyncPlay is something default to Jellyfin so.. It's the group icon which can be initiate in one device.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> the other can join later.</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://jellyfin.org/docs/general/installation/advanced/truenas#user-and-group-settings">TrueNAS | Jellyfin</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`SmartTube` Browse media content with your own rules on Android TV</title><category>android</category><category>app</category><category>soft</category><category>web</category><pubDate>2026-12-21 03:24:51 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/yuliskov/SmartTube"><code>SmartTube</code> Browse media content with your own rules on Android TV</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> wonder if there is any Android client for <code>stash</code>
-<ul>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://github.com/feldorn/Stash-Jellyfin-Proxy">Jellyfin API emulation proxy for Stash media server</a>
-<ul>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://github.com/sureshfizzy/JellyCine"><code>JellyCine</code> Jellyfin + Emby Client App with modern UI</a>
-<ul>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> this is the only modern one which can resolve <code>stash-jellyfin-proxy</code>'s server
-<strong>set</strong> the server to <code>0.0.0.0</code>, not localhost. Bigotry.
-<ul>
-<li><code>::</code> in ipv6 land is like <code>0.0.0.0</code> in ipv4 land.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Friday, April 17, 2026 03:01:48 PM] <code>fladder</code> work fine too. Both <code>JellyCine</code> and <code>Fladder</code> is on Google Play.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/damontecres/StashAppAndroidTV"><code>StashAppAndroidTV</code> Android/Fire TV App for Stash</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/DirtyRacer1337/Jellyfin.Plugin.Stash"><code>Jellyfin.Plugin.Stash</code> Pulls data from your Stash using the filename to query on</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 21 15:24:51 2026] #network <a href="https://jellyfin.org/docs/general/post-install/networking/tailscale#using-tailscale-with-a-reverse-proxy">Tailscale + <code>caddy</code> + Jellyfin</a></li>
 </ul>
 </li>
 </ul>
