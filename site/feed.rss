@@ -1,4 +1,142 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Looking for COG LCD Alternatives to Discontinued LG12864U (ST7565) - White &amp; U8g2-Compatible?</title><category>comp</category><category>display</category><category>lcd</category><pubDate>2026-12-26 08:14:36 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>Free DDNS | Now-DNS - Services</title><category>dns/ddns</category><category>netw</category><pubDate>2026-12-27 09:35:24 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://dtdns.org/?p=services">Free DDNS | Now-DNS - Services</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
+<ul>
+<li>Con: DDNS is simply a way to find your unsecured synology on Internet.
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/synology/comments/x96l2u">DDNS vs Tailscale</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Oct 25 08:51:53 2026] I just use tailscale now.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #url/shortener : <a href="https://www.301.li/">301 - Shorten Links</a>
+<ul>
+<li>#alternative : <a href="https://desec.io/">deSEC – Free Secure DNS</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://freedns.afraid.org/">FreeDNS - Free DNS - Dynamic DNS - Static DNS subdomain and domain hosting</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Oct 25 08:52:08 2026] <a href="https://news.ycombinator.com/item?id=50222133">FreeDNS and many of its alternative</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 09:35:24 2026] <a href="https://www.dynu.com/ControlPanel/AddDDNS">Add Free Dynamic DNS Service | Free DDNS | Dynu</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`frp` A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.</title><category>backend/proxy</category><category>selfhost</category><category>service</category><category>wprog</category><pubDate>2026-12-26 05:27:44 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/fatedier/frp"><code>frp</code> A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #alternative of <code>ngrok</code> and easier to use than <code>nginx</code></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">frp <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> ?    </span><span class="comment line number-sign shell">
+</span></span></span></span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> concept of reverse proxy clicked for me. #server facing #client proxy.
+<ul>
+<li>Server received traffic and route it to somewhere else.</li>
+<li><a href="https://github.com/fatedier/frp/blob/dev/doc/virtual_net.md"> <code>frp</code> Virtual Network - <code>VirtualNet</code></a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
+<ul>
+<li>Con: more steps than using <code>iroh</code>.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> in scoop.
+<ul>
+<li>in #windows you have to whitelist this from Windows Security/Defender...</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #meta: <a href="https://github.com/anderspitman/awesome-tunneling">List of ngrok/Cloudflare Tunnel alternatives and other tunneling software and services. Focus on self-hosting.</a>
+<ul>
+<li>#alternative : <a href="https://github.com/sadoyan/aralez"><code>aralez</code> Reverse proxy and service mesh built on top of Cloudflare's Pingora</a></li>
+<li><a href="https://github.com/plabayo/rama"><code>rama</code> modular service framework to move and transform network packets</a></li>
+<li>#server : <a href="https://github.com/openresty/openresty">High Performance Web Platform Based on Nginx and LuaJIT</a></li>
+<li>#blog <a href="https://lobste.rs/s/wj0k0e/improving_nat_traversal_part_2">Improving NAT traversal, part 2: challenges in cloud environments</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/connet-dev/connet"><code>connet</code> p2p reverse proxy with NAT traversal. Inspired by frp, rathole and ngrok</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 26 17:27:44 2026] <a href="https://github.com/mholt/caddy-l4"><code>caddy-l4</code> Layer 4 (TCP/UDP) app for <code>Caddy</code></a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Tailscale CLI `tailscale status`</title><category>cli</category><category>monitoring</category><category>network</category><category>tailscale</category><pubDate>2026-12-26 01:49:03 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://tailscale.com/docs/reference/tailscale-cli#status">Tailscale CLI <code>tailscale status</code></a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">tailscale status --active
+tailscale ping redmi-note-13-pro
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> instead of visiting web console you can do this.</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Correctly using RE and DE with RS485</title><category>proto</category><category>rs485</category><category>uart</category><pubDate>2026-12-26 12:51:10 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://electronics.stackexchange.com/questions/153500/correctly-using-re-and-de-with-rs485">Correctly using RE and DE with RS485</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Duration/start and end time of last executed command</title><category>powershell</category><category>snippet</category><pubDate>2026-12-26 08:44:35 AM</pubDate><content:encoded><![CDATA[<ul>
+<li>Duration/start and end time of last executed command
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">(History -Count 1 | Select-Object @{Name=&#39;Duration&#39;;Expression={$_.EndExecutionTime - $_.StartExecutionTime}}).Duration.ToString()
+shecb
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Flea market</title><category>business</category><category>economy</category><category>money</category><category>phrase</category><pubDate>2026-12-26 08:22:38 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Flea_market">Flea market</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> the name of Xianyu package binary on my phone is literally <code>FleaMarket_xxxx</code>.</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://www.goofish.com/">闲鱼 - 闲不住？上闲鱼！</a>
+<ul>
+<li>The previous year, during that time xianyu havent even made the web portal yet.
+<ul>
+<li>Only mobile app which required passport registration.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.superbuy.com/en/page/fleamarket/">2nd Hand Market - Superbuy</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/Superbuy/comments/1knvcpv">xianyu every time seller cancel the order, why?</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> there is craigslist and <a href="https://nextdoor.com/">Nextdoor marketplace.</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/ChoosingBeggars/comments/1ta7tpz">CB wants someone to BUY a house and rent it to her</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 26 08:22:38 2026] now I have to log in now.. basically now I have to log in to search on it.</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Looking for COG LCD Alternatives to Discontinued LG12864U (ST7565) - White &amp; U8g2-Compatible?</title><category>comp</category><category>display</category><category>lcd</category><pubDate>2026-12-26 08:14:36 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://www.reddit.com/r/AskElectronics/comments/1m0sy3u">Looking for COG LCD Alternatives to Discontinued LG12864U (ST7565) - White &amp; U8g2-Compatible?</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -229,158 +367,6 @@
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50825254">HashiCorp has identified unauthorized access to HCP Terraform</a></li>
 <li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>herdr</code>, <code>t3code</code> and some more.. btw t3 code is seen as super lame. kinda agree.</li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 13:41:58 2026] #network <a href="https://www.superlogical.com/rex/docs/linux/remote-access">Remote Access · Rex Docs</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Ka band</title><category>radio</category><category>rfid</category><pubDate>2026-12-23 12:18:08 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Ka_band">Ka band</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> and Ku band, which Starlink saturated it.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=47182339">Next-gen spacecraft are overwhelming communication networks</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.iridium.com/">The Only Truly Global Network | Iridium Satellite Communications</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=49875411">SpaceX's Starship launching to orbit for first time ever today</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 12:18:08 2026] <a href="https://news.ycombinator.com/item?id=51012156">Starship Caught Double Booster</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`postgres` PostgreSQL repo. *mirror*</title><category>backend</category><category>database/sql</category><category>wsdk</category><pubDate>2026-12-23 09:16:17 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/postgres/postgres"><code>postgres</code> PostgreSQL repo. <em>mirror</em></a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> as known as <code>libpq</code></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #cpp <a href="https://github.com/jtv/libpqxx"><code>libpqxx</code> official C++ client API of PostgreSQL.</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> all I ever wanted is a unistd.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 09:16:17 2026] <a href="https://github.com/taocpp/taopq"><code>taopq</code> C++ client library for PostgreSQL</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Marginalia Search</title><category>list</category><category>niche</category><category>search/engine</category><pubDate>2026-12-22 10:18:10 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://marginalia-search.com/">Marginalia Search</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://lite.duckduckgo.com/lite/">Lite DuckDuckGo</a></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://yep.com/">Yep</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50638220">Marginalia Search, Money, C++, Rust, AI, Stuff</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 22 22:18:10 2026] <a href="https://www.marginalia.nu/log/19-website-discoverability-crisis/">The Small Website Discoverability Crisis | marginalia.nu</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`Invoke-WebRequest` | `iwr`</title><category>lang</category><category>powershell/utils</category><pubDate>2026-12-22 09:52:01 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/invoke-webrequest"><code>Invoke-WebRequest</code> | <code>iwr</code></a>
-<ul>
-<li>
-<p><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>-OutFile</code> as <a href="https://unix.stackexchange.com/questions/642479/what-is-curl-o"><code>curl -O</code>/<code>-o</code> or <code>curl -o-</code></a></p>
-</li>
-<li>
-<p><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></p>
-<ul>
-<li>
-<p><a href="https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/invoke-webrequest#example-5-submit-a-multipart-form-data-file">Submit a multipart/form-data file</a></p>
-<pre class="syntax-highlighting"><code class="language-powershell"><span class="text plain">$FilePath = &quot;$pwd/.gitconfig&quot;
-$FieldName = &#39;document&#39;
-$ContentType = &#39;text/plain&#39;
-
-</span></code></pre>
-</li>
-</ul>
-<p>$FileStream = [System.IO.FileStream]::new($filePath, [System.IO.FileMode]::Open)
-$FileHeader = [System.Net.Http.Headers.ContentDispositionHeaderValue]::new('form-data')
-$FileHeader.Name = $FieldName
-$FileHeader.FileName = Split-Path -Leaf $FilePath
-$FileContent = [System.Net.Http.StreamContent]::new($FileStream)
-$FileContent.Headers.ContentDisposition = $FileHeader
-$FileContent.Headers.ContentType = [System.Net.Http.Headers.MediaTypeHeaderValue]::Parse($ContentType)</p>
-<p>$MultipartContent = [System.Net.Http.MultipartFormDataContent]::new()
-$MultipartContent.Add($FileContent)</p>
-<p>$Response = Invoke-WebRequest -Body $MultipartContent -method Post -uri https://127.0.0.1:8000</p>
-<pre class="syntax-highlighting"><code></code></pre>
-</li>
-<li>
-<p><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></p>
-<pre class="syntax-highlighting"><code class="language-PowerShell"><span class="text plain"># convenient way to download files + overwrite from powershell. Wget can also do this but kinda convoluted.
-iwr (gcb) -OutFile .\mousemaster.exe
-</span></code></pre>
-</li>
-<li>
-<p><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></p>
-</li>
-<li>
-<p><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></p>
-</li>
-<li>
-<p><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> sometimes I want to curl/wget but I'm in powershell, do not want to touch wget/curl binaries.</p>
-<ul>
-<li>For examples, manual download some scoop packages which has been abandoned.</li>
-</ul>
-</li>
-<li>
-<p><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></p>
-<ul>
-<li>#doc/official :<a href="https://www.mankier.com/1/curl"><code>curl</code> transfer a URL | curl Commands</a></li>
-<li>#linux/utils : <a href="https://cheat.sh/curl">curl options</a>
-<ul>
-<li><a href="https://cheat.sh/wget">wget option</a>
-<ul>
-<li><code>wget</code> batch download a dir, maybe I need to explore more the terminology.
-<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">wget</span></span><span class="meta function-call arguments shell"><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>r</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>np</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>nH</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>cut-dirs</span><span class="keyword operator assignment option shell">=</span>1<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>R</span> <span class="string quoted double shell"><span class="punctuation definition string begin shell">&quot;</span>index.html*<span class="punctuation definition string end shell">&quot;</span></span> https://pcb.mit.edu/lectures/<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>no-check-certificate</span></span>
-</span></code></pre>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Nov 12 14:37:05 2026] <a href="https://daniel.haxx.se/blog/2024/07/03/wcurl-is-here/"><code>wcurl</code> , <code>wget</code>-like <code>libcurl</code> cli.</a></p>
-</li>
-<li>
-<p><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 22 21:52:01 2026] <a href="https://curl.se/dashboard1.html#cmdline-options-over-time">curl - Project status dashboard</a></p>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs">Curl 2026 unwrapped with graphs</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Men eat more food than women = men bad women good.</title><category>ana</category><category>food</category><category>human</category><pubDate>2026-12-22 06:21:18 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.reddit.com/r/MensRights/comments/qzuih5">Men eat more food than women = men bad women good.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted -->  it's self-reported, women notoriously underreport what they eat in food studies.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> some discussion about which <code>đàn</code> eat more.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #ranting <a href="https://www.reddit.com/r/MensRights/comments/1qgsk7r">Speaking as a gay man, why are women taking over all of the <em>very</em> few spaces we have?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #acronym <a href="https://wikipedia.org/wiki/YMCA">YMCA</a></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> well it's in song yeah? <a href="https://wikipedia.org/wiki/Y.M.C.A._(song">Y.M.C.A. (song)</a>)</li>
-<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> typical YMCA tenants were more likely to be homeless people and youth facing life issues, rather than people migrating from rural areas.[</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 22 18:21:18 2026] <a href="https://youtu.be/2J0aXaRwqgA?t=139s">YMCA Complete 2026 Christmas Light Show 🎄 | 100,000+ Lights &amp; Water Cannons | Schatz Lights - YouTube</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Rock With You - Michael Jackson</title><category>misc</category><category>og</category><category>pop</category><category>us</category><pubDate>2026-12-22 03:58:36 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://youtu.be/aCjxP58Ydik&amp;list=RDaCjxP58Ydik?start_radio=1">Rock With You - Michael Jackson</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Rock the night away... in the lyric.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
