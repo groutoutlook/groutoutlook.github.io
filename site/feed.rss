@@ -1,293 +1,137 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>ADUCM360 Low power precision analog microcontroller, ARM cortex M3 with dual 24-bit sigma-delta ADCs</title><category>adc</category><category>mcu</category><pubDate>2026-12-27 11:28:56 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.analog.com/en/products/aducm360.html">ADUCM360 Low power precision analog microcontroller, ARM cortex M3 with dual 24-bit sigma-delta ADCs</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #protocol/hart <a href="https://analog.com/en/products/ad5700.html">AD5700 HART modem</a></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.legendsemi.com/product_2/29.html">HART modem LHE2700_苏州领慧立芯科技有限公司_高精密信号链芯片设计和研发</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/Hy0WSEbA0P0wPjl1Ix7Dhw">LH32M0G314，解决了仪表人的需求</a>
-<ul>
-<li><a href="https://www.legendsemi.com/product_3/12.html">LH32M0G314 High-precision signal chain chip design and R&amp;D - Suzhou Linghui</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> [Sun Dec 27 11:56:32 2026] <a href="https://renesas.com/en/design-resources/reference-designs/hart-modem-ref">HART-MODEM-REF - HART Modem Reference Design</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/TT6_g8Zln-qzeFozjI3DiA?clicktime=1785118230&amp;enterid=1785118230&amp;scene=90&amp;subscene=236&amp;xtrack=1">4~20mA 之 低成本HART通讯实现方式，PWM和有源滤波实现方式</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 11:28:56 2026] <a href="https://mp.weixin.qq.com/s/Cr2P8tBM1e3zdji29IVvjg?clicktime=1798345366&amp;enterid=1798345366&amp;exptype=masonry_feed_brief_content_elite_for_pcfeeds_u2i&amp;ranksessionid=1798345352_1&amp;req_id=1798345352006981&amp;scene=169&amp;subscene=200">2mW is enough to work, loop monitor, truly amazing!</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.ti.com/lit/ta/sszt817/sszt817.pdf">Back to the Basics: HART Protocol, loop sensor transmitter</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.ti.com/lit/an/slaa866a/slaa866a.pdf"> Loop-Powered 4mA to 20mA Transmitter Circuit </a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`rk3326_core_builds` Script for building various cores and emulators for rk3326 devices</title><category>board</category><category>firmware</category><category>linux</category><category>sbc</category><pubDate>2026-12-27 10:40:15 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/christianhaitian/rk3326_core_builds"><code>rk3326_core_builds</code> Script for building various cores and emulators for rk3326 devices</a>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>php - Fastest hash for non-cryptographic uses?</title><category>cryptographic</category><category>hash</category><category>infosec</category><pubDate>2026-12-28 09:17:15 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://stackoverflow.com/questions/3665247/fastest-hash-for-non-cryptographic-uses">php - Fastest hash for non-cryptographic uses?</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/radxa-build/rock-pi-s">ROCK Pi S RK3308</a>
-<ul>
-<li><a href="https://radxa.com/products/rockpi/pis">Radxa ROCK Pi S</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> [Mon Oct 19 17:07:34 2026] <a href="https://item.taobao.com/item.htm?id=1089674174984">Kiwipi 5 RK3588S开发板 Linux安卓主板 支持一站式定制开发</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/pollen-robotics/microduck"><code>microduck</code> Tiny biped duck robot 🦆</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> 299/pc : <a href="https://docs.radxa.com/en/zero/zero3?model=zero-3w">Radxa ZERO 3W | Radxa Docs</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://radxa.com/products/zeros/zero3w">Radxa ZERO 3W and ZERO 3E (PoE hat needed)</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Oct 27 14:53:03 2026] #news <a href="https://news.ycombinator.com/item?id=50253750">ICE wants robot dogs. Boston Dynamics' workers urge company to 'cancel the sale'</a>
-<ul>
-<li><a href="https://github.com/EPFLXplore/XRE_LeggedRobot_HW">XRE_LeggedRobot_HW: PCB designs for Xplore Research's robot dog project</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Oct 15 10:46:18 2026] #cicd #sbc <a href="https://docs.radxa.com/en/zero/zero3/apps-deployment/opencv"><code>OpenCV</code> | Radxa Docs</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Oct 28 10:44:00 2026] <a href="https://news.ycombinator.com/item?id=50265594">Raspberry Pi Zero 3W and Pi 4 Model A spotted in device trees</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 10:40:15 2026] <a href="https://www.infineon.com/part/AS5048A">AS5048A - Angle sensors | Infineon Technologies</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://electronics.stackexchange.com/questions/767019/bldc-driver-board-with-as5048-encoder">BLDC driver board with AS5048 encoder</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/jalMBK0aukxKHaa64JTALA">0.022° resolution, worry-free from oil, dirt, and dust! Disassembling the open-source design of the MA732 14-bit magnetic encoder inside the robot joint</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Center of curvature</title><category>optic</category><category>physic</category><pubDate>2026-12-27 10:21:32 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Center_of_curvature">Center of curvature</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Focus_(optics">Focus (optics)</a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://stackoverflow.com/questions/1761607/what-is-the-fastest-hash-algorithm-to-check-if-two-files-are-equal/11422479#11422479">What is the fastest hash algorithm to check if two files are equal?</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
-]]></content:encoded></item><item><title>Europe&apos;s $24T Breakup with Visa and Mastercard Has Begun</title><category>discussion</category><category>finance</category><category>media</category><pubDate>2026-12-27 10:10:04 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=46958399">Europe's $24T Breakup with Visa and Mastercard Has Begun</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> europe will probably have its own VISA soon.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> #meta
-<ul>
-<li><!-- raw HTML omitted -->Recite:<!-- raw HTML omitted --> East and Southeast Asia: AliPay (CN), Kakao (KR), PayPay (JP), JKO (TW), GrabPay (SG/MY), QRIS (ID), etc.
-with various interop compatibility between them. If you build it they will come.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> China has its own Alipay/weixin pay, India is UPI and Brazil is Pix.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> Kakaotalk in KR , LINE is in JP or Thailand.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 10:10:04 2026] <a href="https://wikipedia.org/wiki/Maestro_(debit_card">Maestro (debit card) - sublabel of Mastercard</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> superseeded by <a href="https://wikipedia.org/wiki/Debit_Mastercard">Debit Mastercard</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>OPA2141 Dual OPAMP, 10-MHz, single supply, low-noise, JFET precision amplifier</title><category>comp</category><category>opamp</category><pubDate>2026-12-27 10:08:11 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.ti.com/product/OPA2141">OPA2141 Dual OPAMP, 10-MHz, single supply, low-noise, JFET precision amplifier</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> 2134 is the legacy one.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://www.reddit.com/r/diyaudio/comments/zyl0n8">Best opamp for audio? Alternatives to OPA2134/2132.</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/MNK_EsFVhG1G0QsRQ2jDqQ">IC Preamplifier OPA2134 to Make a Preamplifier (Part 1)</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/ElectricalEngineering/comments/1dzyp83">coolest application for an op-amp that you know of / have seen?</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 10:08:11 2026] <a href="https://www.ti.com/product/OPA2387">OPA2387 Ultra-high-precision zero-drift low-input-bias-current operational amplifier</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Convection (heat transfer)</title><category>physic</category><category>thermal</category><pubDate>2026-12-27 10:06:46 AM</pubDate><content:encoded><![CDATA[<ul>
-<li>[Convection (heat transfer)](https://wikipedia.org/wiki/Convection_(heat_transfer)
+]]></content:encoded></item><item><title>`kanzo` sharable kanban for humans and agent with MCP</title><category>backend</category><category>management</category><category>productivity</category><category>rust</category><category>server</category><category>tui</category><category>web/ui</category><pubDate>2026-12-27 11:04:34 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/emanuele-em/kanzo"><code>kanzo</code> sharable kanban for humans and agent with MCP</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #pcb <a href="https://mp.weixin.qq.com/s/m462Yl3ybhBFgyQ3jsL99g?clicktime=1798340643&amp;enterid=1798340643&amp;exptype=unsubscribed_card_recommend_article_u2i_mainprocess_coarse_sort_pcfeeds&amp;ranksessionid=1798340280_4&amp;req_id=1798340304967021&amp;scene=169&amp;subscene=200">50mm diameter four-layer board: 24V 20A peak brushless driver strip flat on back of 5010 motor</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #paronym <a href="https://wikipedia.org/wiki/Convex_function">Convex function</a>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #golang <a href="https://github.com/markrai/scrumboy"><code>scrumboy</code> project management • Customizable boards • Cross-project workload and flow analytics • Calendar/Agenda • Sticky-note wall • Imports/Backups • Email notifications • MCP/Agent automation</a>
 <ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> another #paronym of this.. <a href="https://wikipedia.org/wiki/Curved_mirror">concave and convex mirror</a></li>
+<li>Con: it uses <code>docker</code>. which I ultra hate on Windows.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/BloopAI/vibe-kanban"><code>vibe-kanban</code> - <strong>DEAD</strong></a></li>
 </ul>
 </li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Difference of quiescent / standby current</title><category>comp</category><category>pmic/ldo</category><category>power</category><category>voltage</category><pubDate>2026-12-27 10:00:02 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://electronics.stackexchange.com/questions/572402/difference-of-the-quiescent-current-and-standby-current/572406#572406">Difference of quiescent / standby current</a>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/Windshiftapp/core">Self-hosted, open-source work management platform and Jira alternative <code>Windshift</code> core.</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> #typescript <a href="https://github.com/kanbn/kan"><code>kan</code> open source Trello alternative.</a>
 <ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Quiescent current is not necessarily &quot;wasted&quot; but refers to the current drawn by a circuit when it is not actively driving a load.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.eevblog.com/forum/projects/addressable-leds-at-3-3v/">Addressable LEDs at 3.3V</a>
-<ul>
-<li>#pmic/bb : <a href="https://www.ti.com/product/TPS63901">TPS63901 5.5-V buck-boost converter with 75-nA operating IQ in WCSP</a>
-<ul>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://www.ti.com/product/TPS63002">TPS63002 96% Buck-Boost Converter with 1.7A Current Switches, 5V fixed Output voltage in 3x3 QFN </a>
-<ul>
-<li>or <a href="https://www.ti.com/lit/ds/symlink/tps60151.pdf">TPS60151 5-V and 140-mA Charge Pump</a></li>
-<li><a href="https://www.monolithicpower.com/en/mp9218.html">MP9218 | Fixed 5V out Regulated Charge Pump in a TQFN2x2-6 P2P with LTC3204 | MPS</a></li>
+<li><a href="https://github.com/usekaneo/kaneo"><code>kaneo</code> Project management that doesn't become the project, boards, Gantt charts, and GitHub integration</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 23:04:34 2026] <a href="https://github.com/kenn-io/kata"><code>kata</code> Local-first issue tracking for AI-assisted software, CLI, TUI</a></li>
 </ul>
 </li>
 </ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://electronics.stackexchange.com/questions/618694/easiest-way-to-combine-the-current-from-2-3-usb-c-pd-ports">combine current from 2-3 USB-C PD ports&quot;&quot;</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.ti.com/product/TPS65265">TPS65265 4.5-17 VIN, 5A/3A/2A Output Current Triple Buck Converter</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://superuser.com/questions/1606053/does-a-usb-c-power-delivery-splitter-exist">battery - Does a USB-C Power Delivery splitter exist?</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 10:00:02 2026] <a href="https://mp.weixin.qq.com/s/f4rpnvbnQE5PrhU6n3T0Jw?clicktime=1798340294&amp;enterid=1798340294&amp;exptype=unsubscribed_card_recommend_article_u2i_mainprocess_coarse_sort_pcfeeds&amp;ranksessionid=1798340280_1&amp;req_id=1798340280368623&amp;scene=169&amp;subscene=200">DCDC Layout: Can Software Nodes Actually Be Drilled?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> which use <a href="https://www.ti.com/product/TPS62360">TPS62360 4-A synchronous step-down converter with I2C interface in 1.05-mm x 1.78-mm WLCSP package</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Workload mTLS with ACME &amp; Go</title><category>acronym</category><category>golang</category><category>infosec</category><category>proxy</category><category>wprog</category><pubDate>2026-12-27 09:50:47 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://blog.daknob.net/workload-mtls-with-acme/">Workload mTLS with ACME &amp; Go</a>
+]]></content:encoded></item><item><title>`bb` agent IDE that builds itself</title><category>ai/harness</category><category>android</category><category>ide</category><category>windows</category><pubDate>2026-12-27 09:12:47 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/get-bb/bb"><code>bb</code> agent IDE that builds itself</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> operating a PKI (WebPKI) for ACL.</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=45559857">Wireguard FPGA</a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50749139">Rex is now available to everyone</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50825254">HashiCorp has identified unauthorized access to HCP Terraform</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>herdr</code>, <code>t3code</code> and some more.. btw t3 code is seen as super lame. kinda agree.</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 13:41:58 2026] #network <a href="https://www.superlogical.com/rex/docs/linux/remote-access">Remote Access · Rex Docs</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 21:12:47 2026] <a href="https://github.com/kenn-io/ghosthub"><code>ghosthub</code> multiplexer-native power terminal for your local and remote sessions</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Supports tmux, Herdr, and Zellij, with built-in git worktree management.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`kit-ui` svelte-components used by kenn applicaitons</title><category>sdk</category><category>typescript</category><category>uiweb</category><pubDate>2026-12-27 08:59:15 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/kenn-io/kit-ui"><code>kit-ui</code> svelte-components used by kenn applicaitons</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/kenn-io/docbank"><code>docbank</code> Local-first system of record for documents (PDFs, images, text files, etc.) for you and your agents</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>CLI Reference - AgentsView</title><category>agent</category><category>backend</category><category>cli/option</category><category>codex</category><pubDate>2026-12-27 08:40:52 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.agentsview.io/docs/commands/">CLI Reference - AgentsView</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.agentsview.io/docs/session-api/">Session API - AgentsView</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</title><category>infosec</category><category>misc</category><category>trivia</category><pubDate>2026-12-27 08:22:57 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=51072633">New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Meet Skydive | OpenAI</title><category>ai</category><category>gui</category><category>harness</category><category>technologia</category><pubDate>2026-12-27 07:29:25 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://openai.com/index/meet-skydive/">Meet Skydive | OpenAI</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/lymvista/DeskDive"><code>DeskDive</code> OpenAI Skydive for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, any model + MCP.</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>sscom V5.13.1版本串口调试工具:sscom V5.13.1版本串口调试工具---**简介**欢迎使用sscom V5.13.1版本串口调试工具！本工具是一款功能强大的串口通讯辅助软件，专为电子工程师、嵌入式开发者以及所有需要进行串口通信的用户设计 - AtomGit | GitCode</title><category>swgui</category><category>uart</category><pubDate>2026-12-27 06:27:29 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://gitcode.com/open-source-toolkit/57497">sscom V5.13.1版本串口调试工具:sscom V5.13.1版本串口调试工具---<strong>简介</strong>欢迎使用sscom V5.13.1版本串口调试工具！本工具是一款功能强大的串口通讯辅助软件，专为电子工程师、嵌入式开发者以及所有需要进行串口通信的用户设计 - AtomGit | GitCode</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>sscom</code> has been put into PATH.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> this has x/y/zmodem builtin for you to try to send files the primitive way.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>mklink</code></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
 <ul>
-<li>#hardware : <a href="https://www.yubico.com/products/yubikey-5-overview/">Discover YubiKey 5 | Authentication for Secure Login | Yubico</a></li>
-<li><a href="https://github.com/golioth/signy"><code>signy</code> Signed URLs for small devices.</a>
+<li><a href="https://github.com/GerryDush/SSCOM"><code>SSCOM</code> the serial port debug tools</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/wh201906/SerialTest/"><code>SerialTest</code> Data transceiver(monitor)/realtime plotter/shortcut/file transceiver over serial port/Bluetooth/network on Windows/Linux/Android/macOS</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 18:27:29 2026] <a href="https://web.mit.edu/6.033/1996/reports/r05-sclee.html">Zmodem vs. Ymodem-g</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>11AA02E48 2kbit Serial EEPROMs with EUI-48</title><category>eeprom</category><category>i2c</category><category>module</category><pubDate>2026-12-27 06:24:50 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://cdn-reichelt.de/documents/datenblatt/A200/11AA02E48-11AA02E64-2K-UNIO-SERIAL-EEPROMS-DATA-SHEET-20002122E.pdf">11AA02E48 2kbit Serial EEPROMs with EUI-48</a>
 <ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> a guy said MQTT + mTLS for fleet IoT, yeah.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Oct 15 10:13:21 2026] <a href="https://community.cisco.com/t5/network-security/access-control-list-to-block-ip-cameras/td-p/2610346">Access Control List to block IP cameras - Cisco Community</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 09:50:47 2026] <a href="https://cert-manager.io/docs/configuration/acme/">ACME issuer - cert-manager Documentation</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/caddy-dns/dynu">Caddy module <code>dns.providers.dynu</code></a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`nsupdate` dynamic DNS update</title><category>cli</category><category>dns</category><category>linux</category><category>networking</category><category>windows</category><pubDate>2026-12-27 09:45:30 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.mankier.com/1/nsupdate"><code>nsupdate</code> dynamic DNS update</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this is only 1-wire like/i2c like.. single pin.</li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/TSIG">TSIG: Transaction Signature from Dynu DNS </a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT21CS01-AT21CS11-1-Kbit-Serial-EEPROM-Data-Sheet-DS20005857.pdf">1-Wire AT21CS01 self powered SOT-23-3 or 2-pad VSFN/XSFN</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.analog.com/en/resources/technical-articles/using-a-uart-to-implement-a-1wire-bus-master.html">Using a UART to Implement a 1-Wire Bus Master | Analog Devices</a></li>
 </ul>
 </li>
 </ul>
-]]></content:encoded></item><item><title>Free DDNS | Now-DNS - Services</title><category>dns/ddns</category><category>netw</category><pubDate>2026-12-27 09:35:24 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://dtdns.org/?p=services">Free DDNS | Now-DNS - Services</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
-<ul>
-<li>Con: DDNS is simply a way to find your unsecured synology on Internet.
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/synology/comments/x96l2u">DDNS vs Tailscale</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Oct 25 08:51:53 2026] I just use tailscale now.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #url/shortener : <a href="https://www.301.li/">301 - Shorten Links</a>
-<ul>
-<li>#alternative : <a href="https://desec.io/">deSEC – Free Secure DNS</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://freedns.afraid.org/">FreeDNS - Free DNS - Dynamic DNS - Static DNS subdomain and domain hosting</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Oct 25 08:52:08 2026] <a href="https://news.ycombinator.com/item?id=50222133">FreeDNS and many of its alternative</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 09:35:24 2026] <a href="https://www.dynu.com/ControlPanel/AddDDNS">Add Free Dynamic DNS Service | Free DDNS | Dynu</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`frp` A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.</title><category>backend/proxy</category><category>selfhost</category><category>service</category><category>wprog</category><pubDate>2026-12-26 05:27:44 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/fatedier/frp"><code>frp</code> A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #alternative of <code>ngrok</code> and easier to use than <code>nginx</code></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">frp <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> ?    </span><span class="comment line number-sign shell">
-</span></span></span></span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> concept of reverse proxy clicked for me. #server facing #client proxy.
-<ul>
-<li>Server received traffic and route it to somewhere else.</li>
-<li><a href="https://github.com/fatedier/frp/blob/dev/doc/virtual_net.md"> <code>frp</code> Virtual Network - <code>VirtualNet</code></a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted -->
-<ul>
-<li>Con: more steps than using <code>iroh</code>.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> in scoop.
-<ul>
-<li>in #windows you have to whitelist this from Windows Security/Defender...</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #meta: <a href="https://github.com/anderspitman/awesome-tunneling">List of ngrok/Cloudflare Tunnel alternatives and other tunneling software and services. Focus on self-hosting.</a>
-<ul>
-<li>#alternative : <a href="https://github.com/sadoyan/aralez"><code>aralez</code> Reverse proxy and service mesh built on top of Cloudflare's Pingora</a></li>
-<li><a href="https://github.com/plabayo/rama"><code>rama</code> modular service framework to move and transform network packets</a></li>
-<li>#server : <a href="https://github.com/openresty/openresty">High Performance Web Platform Based on Nginx and LuaJIT</a></li>
-<li>#blog <a href="https://lobste.rs/s/wj0k0e/improving_nat_traversal_part_2">Improving NAT traversal, part 2: challenges in cloud environments</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/connet-dev/connet"><code>connet</code> p2p reverse proxy with NAT traversal. Inspired by frp, rathole and ngrok</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 26 17:27:44 2026] <a href="https://github.com/mholt/caddy-l4"><code>caddy-l4</code> Layer 4 (TCP/UDP) app for <code>Caddy</code></a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Tailscale CLI `tailscale status`</title><category>cli</category><category>monitoring</category><category>network</category><category>tailscale</category><pubDate>2026-12-26 01:49:03 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://tailscale.com/docs/reference/tailscale-cli#status">Tailscale CLI <code>tailscale status</code></a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">tailscale status --active
-tailscale ping redmi-note-13-pro
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> instead of visiting web console you can do this.</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Correctly using RE and DE with RS485</title><category>proto</category><category>rs485</category><category>uart</category><pubDate>2026-12-26 12:51:10 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://electronics.stackexchange.com/questions/153500/correctly-using-re-and-de-with-rs485">Correctly using RE and DE with RS485</a>
+]]></content:encoded></item><item><title>Bitchat is now on Radicle</title><category>misc</category><category>network</category><category>social</category><pubDate>2026-12-27 06:15:13 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=49047365">Bitchat is now on Radicle</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
@@ -298,15 +142,42 @@ tailscale ping redmi-note-13-pro
 </ul>
 </li>
 </ul>
-]]></content:encoded></item><item><title>Duration/start and end time of last executed command</title><category>powershell</category><category>snippet</category><pubDate>2026-12-26 08:44:35 AM</pubDate><content:encoded><![CDATA[<ul>
-<li>Duration/start and end time of last executed command
+]]></content:encoded></item><item><title>File transfer over UART</title><category>embed</category><category>filesystem</category><category>network</category><pubDate>2026-12-27 05:06:23 PM</pubDate><content:encoded><![CDATA[<ul>
+<li>
+<p><a href="https://www.reddit.com/r/embedded/comments/1foc6sp">File transfer over UART</a></p>
 <ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">(History -Count 1 | Select-Object @{Name=&#39;Duration&#39;;Expression={$_.EndExecutionTime - $_.StartExecutionTime}}).Duration.ToString()
-shecb
-</span></code></pre>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> x-modem, y-modem, z-modem,.. x-modem is the oldest and simplest.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> at least your MCU has to have a concept of FS in memory first...
+<ul>
+<li>I detest FatFS though. You can try <code>littefs</code>.
+<ul>
+<li>In the mean time ... try using <a href="https://github.com/TuxSH/fatfspp"><code>fatfspp</code> Thin C++14 wrapper around devkitPro's fork of FatFs</a></li>
+</ul>
 </li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/joltwallet/esp_littlefs"><code>LittleFS</code> port for ESP-IDF</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> work for every esp32 variant possible, p4, c6, s3, h4, etc...</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #stm32 #board <a href="https://github.com/LONGZR007/IAP-STM32">IAP-STM32: XMODEM-STM32-IAP和YMODEM传输文件</a>
+<ul>
+<li><!-- raw HTML omitted -->Resolutionl:<!-- raw HTML omitted --> <a href="https://github.com/trionking/stm32h723-ymodem-optimization"><code>Y-MODEM</code> file transfer optimization for STM32H723 with SD card state checking</a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="http://www.openedv.com/posts/list/11494.htm">STM32 Serial Port IAP Experiment (Battleship STM32 Development Board Experiment)</a></li>
+<li><a href="https://github.com/NCPlyn/ProtogenHelmet-ESP32"><code>ProtogenHelmet-ESP32</code> Controller &amp; Remote &amp; Animator for Furry Protogen helmet using ESP32-S3 &amp; MAX7219/WS2812</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 17:06:23 2026] #lora <a href="https://github.com/dac1e/ZModemNonBlocking"><code>ZModemNonBlocking</code> Send and receive files via ZModem protocol while other tasks may still be perfomed, no RTOS required.</a></li>
+</ul>
+<p>[2024-09-26 12:46:25 PM] #blog #protocol #digest</p>
+</li>
+<li>
+<p><a href="https://www.reddit.com/r/embedded/comments/1fowwcu">Designing Reliability into Embedded Electronics</a></p>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> positive reviews?</li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
@@ -314,49 +185,65 @@ shecb
 </ul>
 </li>
 </ul>
-]]></content:encoded></item><item><title>Flea market</title><category>business</category><category>economy</category><category>money</category><category>phrase</category><pubDate>2026-12-26 08:22:38 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Flea_market">Flea market</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> the name of Xianyu package binary on my phone is literally <code>FleaMarket_xxxx</code>.</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://www.goofish.com/">闲鱼 - 闲不住？上闲鱼！</a>
-<ul>
-<li>The previous year, during that time xianyu havent even made the web portal yet.
-<ul>
-<li>Only mobile app which required passport registration.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.superbuy.com/en/page/fleamarket/">2nd Hand Market - Superbuy</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/Superbuy/comments/1knvcpv">xianyu every time seller cancel the order, why?</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> there is craigslist and <a href="https://nextdoor.com/">Nextdoor marketplace.</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/ChoosingBeggars/comments/1ta7tpz">CB wants someone to BUY a house and rent it to her</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Dec 26 08:22:38 2026] now I have to log in now.. basically now I have to log in to search on it.</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Looking for COG LCD Alternatives to Discontinued LG12864U (ST7565) - White &amp; U8g2-Compatible?</title><category>comp</category><category>display</category><category>lcd</category><pubDate>2026-12-26 08:14:36 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.reddit.com/r/AskElectronics/comments/1m0sy3u">Looking for COG LCD Alternatives to Discontinued LG12864U (ST7565) - White &amp; U8g2-Compatible?</a>
+]]></content:encoded></item><item><title>LittleFS File System with MCU Internal FLASH Memory</title><category>embed</category><category>filesystem</category><category>libc</category><pubDate>2026-12-27 04:58:11 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://mcuoneclipse.com/2023/07/04/littlefs-file-system-with-mcu-internal-flash-memory/">LittleFS File System with MCU Internal FLASH Memory</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/yjmwxwx/CW32/blob/main/qiang_ti_tan_ce/JLCEDA/SCH_%E5%9F%BA%E4%BA%8ECW32%E5%8D%95%E7%89%87%E6%9C%BA%E7%9A%84%E5%A2%99%E4%BD%93%E6%8E%A2%E6%B5%8B%E4%BB%AA_2024-01-01.pdf">CW32 qiang_ti_tan_ce JLCEDA SCH_基于CW32单片机的墙体探测仪_2024-01</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.thegioiic.com/lcd-cog-12864-1-9inch-giao-tiep-spi-v1-nen-trang-chu-den-128-x-64">LCD COG 12864 1.9inch Giao Tiếp SPI V1 Nền Trắng Chữ Đen 128 x 64</a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/littlefs-project/littlefs"><code>littlefs</code> fail-safe filesystem designed for microcontrollers</a>
+<ul>
+<li>#blog: <a href="https://uimeter.com/2018-04-12-Try-LittleFS-on-STM32-and-SPI-Flash/">Try LittleFS on STM32 and SPI flash</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> Teensy author use C++ port of <a href="https://github.com/PaulStoffregen/LittleFS"><code>LittleFS</code></a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 16:58:11 2026] <a href="https://github.com/JimMerkle/STM32-F103C8T6_LittleFS">STM32F103 cli, YModem, LittleFS (internal Flash)</a>
+<ul>
+<li><a href="https://github.com/JimMerkle/py32f002b">Puya <code>PY32F002B</code> on Embedfire EBF410428V1R0 Dev Board</a></li>
 </ul>
 </li>
 </ul>
-]]></content:encoded></item><item><title>`jbang` create, edit and run self-contained source-only Java programs with unprecedented ease.</title><category>buildsystem</category><category>java</category><category>repl</category><pubDate>2026-12-25 12:57:01 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/jbangdev/jbang"><code>jbang</code> create, edit and run self-contained source-only Java programs with unprecedented ease.</a>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Designing Analog Chips(BLE beacon) with AI Agents: Harald Pretl &amp; Carsten Wulff</title><category>ai</category><category>asic</category><category>ble</category><category>harness</category><category>rfid</category><pubDate>2026-12-27 04:33:12 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://youtu.be/A3AAiumuSs8?t=3345s">Designing Analog Chips(BLE beacon) with AI Agents: Harald Pretl &amp; Carsten Wulff</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://reddit.com/r/rfelectronics/comments/1yskjq1">I guess analog/RF engineering also cooked</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`yumak` | ptr.pet</title><category>git</category><category>network</category><category>ssg</category><category>wprog</category><pubDate>2026-12-27 03:53:57 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://git.klbr.net/ptr.pet/yumak"><code>yumak</code> | ptr.pet</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site">Publishing Git repos with a static site generator</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Doppler radar</title><category>hard</category><category>metrology</category><pubDate>2026-12-27 02:08:02 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Doppler_radar">Doppler radar</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://sh.reddit.com/r/embedded/comments/1w567z1">Doppler Radar AR-Glasses</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Autodetect slave devices on a bus network (RS485)</title><category>networking</category><category>proto</category><category>rs485</category><pubDate>2026-12-27 01:24:59 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.embeddedrelated.com/showthread/comp.arch.embedded/176155-2.php#tabs1-chronological">Autodetect slave devices on a bus network (RS485)</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
@@ -367,39 +254,78 @@ shecb
 </ul>
 </li>
 </ul>
-]]></content:encoded></item><item><title>Videotape</title><category>retro</category><category>storage</category><category>video</category><pubDate>2026-12-25 11:46:47 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Videotape">Videotape</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/harrypm/MISRC-GUI"><code>MISRC-GUI</code> universal FM RF Archival capture gui for the decode projects, orignally just for the MISRC hardware, it has expanded to support a wide range of hardware devices.</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/Stefan-Olt/MISRC"><code>MISRC</code> multi channel RF capture device for FM RF, S-Video, CVBS RAW capture and anything else, but intended and supported for the decode family of projects vhs-decode, ld-decode, hifi-decode.</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>advances in real-time rendering in 3d graphics and games</title><category>graph</category><category>shader</category><category>vulkan</category><pubDate>2026-12-25 09:10:17 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://advances.realtimerendering.com/">advances in real-time rendering in 3d graphics and games</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.realtimerendering.com/">real-time rendering resources</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->  #pbr : <a href="https://www.pbr-book.org/4ed/introduction/photorealistic_rendering_and_the_ray-tracing_algorithm">ray tracing stuff</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Dec 25 09:10:17 2026] <a href="https://docs.vulkan.org/tutorial/latest/ML_Inference/Desktop_Applications/07_ray_tracing_optimization.html">Ray Tracing Optimization: Denoising and Adaptive Sampling :: Vulkan Documentation Project</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Canopy (botany)</title><category>anim</category><category>plant</category><category>tree</category><pubDate>2026-12-25 08:38:58 AM</pubDate><content:encoded><![CDATA[<ul>
-<li>[Canopy (botany)](https://wikipedia.org/wiki/Canopy_(botany)
+]]></content:encoded></item><item><title>Roughly Here: Finds where you are from network delay alone</title><category>geography</category><category>netw</category><category>networking</category><pubDate>2026-12-27 01:21:55 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://news.ycombinator.com/item?id=51053815">Roughly Here: Finds where you are from network delay alone</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #idea not sure but I kinda have the idea of #uart/#can arbitrage id ARP-ing based on distance in the bus.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> as if Im uart-ing.. I kinda have to use 3-wires anyway? I wish to use ping-echo round trip time measurement
+<ul>
+<li>for CAN it cna be the same.. but we can also kinda use voltage drop to guess.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://copperhilltech.com/blog/sae-j1939-address-claim-procedure-sae-j193981-network-management/">SAE J1939 Address Claim Procedure - SAE J1939/81 Network Management - Copperhill</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/embedded/comments/ur8dab">How to assign IDs in multi master/slave serial communications protocols - ARP-like for CAN?</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>超级法拉电容 5.5V 0.1F 0.22F 0.33F 0.47F 0.68F 1F 1.5F 4F 5F</title><category>capacitor</category><category>comp</category><category>passive</category><pubDate>2026-12-27 12:44:35 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://item.taobao.com/item.htm?id=782661563910">超级法拉电容 5.5V 0.1F 0.22F 0.33F 0.47F 0.68F 1F 1.5F 4F 5F</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> supercapacitor replacing the use of button cell. can only keep up 24-36 hours at RTC workload tho.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Supercapacitor">Supercapacitor</a>
+<ul>
+<li>#acronym normal procedure is EDLC Electrostatic double-layer capacitors.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://electronics.stackexchange.com/questions/713096/why-is-my-super-capacitor-self-discharging-so-fast">discharge - Why is my super-capacitor self-discharging so fast?</a>
+<ul>
+<li><a href="https://www.eevblog.com/forum/projects/super-cap-self-discharge/msg5298199/#msg5298199">Super cap self-discharge for RTC : 1.5F 5v rated for 5hours charging, last 1 week of RTC.</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://item.taobao.com/item.htm?id=930620797040">法拉电容 ETN 5.5V0.1/0.22/0.33/0.47/0.68/1.0/1.5F【C/V/H型】</a></li>
+<li>there is 5F 3.0V as well. Crazy high compact capacitor.</li>
+<li><a href="https://electronics.stackexchange.com/questions/194039/are-too-high-capacitance-capacitors-bad-for-the-circuit/194040#194040">Are too high capacitance capacitors &quot;bad&quot; for the circuit?</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 12:44:35 2026] <a href="https://electronics.stackexchange.com/questions/26855/supercap-powered-rtc/338555#338555">surface mount - supercap-powered RTC?</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>PRP1 power rail probe</title><category>power</category><category>probe</category><category>signal/integrity</category><pubDate>2026-12-27 12:43:02 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://eleshop.eu/prp1-power-rail-probe.html">PRP1 power rail probe</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.keysight.com/us/en/product/N7020A/power-rail-probe-2-ghz.html?__cf_chl_tk=CiTfvFK83STCxlkC2ujfVtCDRjplNXOecYAQhd6YQD7gNKicJKLPA1ZU6wYBZAZhWypwg_fgdIz0XasPN_RcPxfEASCXuwk6eEcPeHZSqXW_rdhV4DcrlhCwbUlgaRiaXkzrh5_OQ4yvIb-vQjBy8c9i2XtNdU9MvMrrr4YVYA">N7020A Power Rail Probe, 2 GHz | Keysight</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>250 kHz Programmable High Speed Current Sensor IC (MLX91208) Hall-based shuntless</title><category>current/sense</category><category>module</category><category>monitoring</category><category>pmic</category><pubDate>2026-12-27 12:30:23 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.melexis.com/en/product/MLX91208/250kHz-Programmable-IMC-Hall-Current-Sensor">250 kHz Programmable High Speed Current Sensor IC (MLX91208) Hall-based shuntless</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.melexis.com/en/product/MLX91220/0-50A-isolated-5V-integrated-hall-current-sensor">0-50 A isolated 5 V integrated Hall current sensor I Melexis</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
