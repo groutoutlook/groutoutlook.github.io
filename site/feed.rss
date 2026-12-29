@@ -1,4 +1,222 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>php - Fastest hash for non-cryptographic uses?</title><category>cryptographic</category><category>hash</category><category>infosec</category><pubDate>2026-12-28 09:17:15 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>PCBNew - Auto-routing</title><category>kicad</category><category>pcbnew</category><pubDate>2026-12-29 08:04:32 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#automatically_completing_tracks">PCBNew - Auto-routing</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#net_and_net_class_controls"> Net and net class controls </a>
+<ul>
+<li>#til about the unconnected netlist display lines... it's called ratsnest.
+<ul>
+<li>I #keybinding them to <code>Ctrl+alt+h</code> to hide and <code>Ctrl+alt+shift+h</code> to show ratsnest.
+<ul>
+<li><a href="https://forum.kicad.info/t/hide-specific-ratsnests-in-pcb/35940/8">Hide specific ratsnests in PCB - Layout</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->  #netlist <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#search_panel">Search Panel</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> you can change appearance of the ratsnest in right side bar.
+transparent caro pattern is the default white color, but you can change it to something like WHITE or RED.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 08:04:32 2026] <a href="https://github.com/drandyhaas/KiCadRoutingTools"><code>KiCadRoutingTools</code> Python/Rust tools to aid routing and placement in KiCad</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Isochronous timing</title><category>chrono</category><category>csci</category><category>timing</category><pubDate>2026-12-28 04:20:17 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Isochronous_timing">Isochronous timing</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://documentation.espressif.com/projects/esp-iot-solution/en/latest/usb/usb_overview/usb_otg.html?title=ESP-IoT-Solution%20Programming%20Guide,%20SDK%20latest">ESP-IoT-Solution Programming Guide, SDK latest | Espressif Documentation</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`icesugar` iCESugar FPGA Board (base on iCE40UP5k)</title><category>embed</category><category>fpga</category><category>interface/pmod</category><pubDate>2026-12-28 03:17:27 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/wuxx/icesugar"><code>icesugar</code> iCESugar FPGA Board (base on iCE40UP5k)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Lots of PMOD things I bought from the guy.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> #doc/official <a href="https://www.latticesemi.com/en/Products/FPGAandCPLD/iCE40.aspx#_21E33C7EC0BD48AA80FE384ED73CC895">iCE40 LP/HX | Low Power, High Performance FPGA</a>
+<ul>
+<li>low pin count and small.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/icebreaker-fpga/icebreaker"><code>icebreaker</code> low cost FPGA educational and development board</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #board/evb/minimal: <a href="https://item.taobao.com/item.htm?id=671007870590">Lattice ICE40UP5K FPGA核心板 LPC11U35下载器 RISC-V移植</a>
+<ul>
+<li>iCE40UP5k but has  but has RPi Pico kind of pinout.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [2025-09-21 19:28:11] <a href="https://item.taobao.com/item.htm?id=614093598737">iCESugar FPGA开发板开源RISC-V iCE40UP5k icebreaker fomu</a>
+<ul>
+<li>168 compare to the minimal 157...</li>
+<li><a href="https://item.taobao.com/item.htm?id=639661395487">iCESugar-Pro FPGA开发板Lattice ECP5开源RISC-V Linux SODIMM</a></li>
+<li><a href="https://www.st.com/resource/en/technical_note/dm00323609-stmod-interface-specification-stmicroelectronics.pdf">STMod+ interface specification - Technical note</a>
+<ul>
+<li>so this is ST's own PMOD like #alternative for daughter board/peripheral connectivity.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> #evb #anlogic <a href="https://item.taobao.com/item.htm?id=695965174323">安路FPGA开发板核心板EG4X20BG256国产芯片ANLOGIC兼容替代Xilinx</a>
+<ul>
+<li><code>gowin</code>, <code>agm</code>. But AGM is quite a pain to develop with.
+<ul>
+<li><a href="https://item.taobao.com/item.htm?id=670809035307">AGM CPLD AG1280Q48 国产FPGA 超小封装FPGA 替换Altera EPM1270</a>
+<ul>
+<li>AG1280KQ32 QFN32 4x4mm, seems like a clone of XO2-1200.</li>
+</ul>
+</li>
+<li><a href="https://item.taobao.com/item.htm?id=798811708696&amp;skuId=5517109729546">AGM AGRV2KQ32 AGRV2KL48 CPLD单片机开发板 AG32VF303KCU6 FPGA</a>
+<ul>
+<li>**F303KQ32 one here has an ARM Cortex-M3 inside.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="https://item.taobao.com/item.htm?id=603155358911">Anlogic安路FPGA下载器-AL-Link</a></li>
+<li>#fpga/altera <a href="https://www.altera.com/products/fpga/max/10">MAX® 10 FPGA</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.eevblog.com/forum/fpga/intel-selling-off-51-of-altera/">Intel selling off 51% of Altera</a>
+<ul>
+<li>#book <a href="https://wikipedia.org/wiki/The_Innovator&#x27;s_Dilemma">The Innovator's Dilemma</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>#fpga/lattice <a href="https://www.latticesemi.com/Products/FPGAandCPLD/MachXO2">MachXO2 | CPLD for Versatile Bridging | Lattice Semiconductor</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 28 15:17:27 2026] #definition <a href="https://wikipedia.org/wiki/Pmod_Interface">Pmod Interface</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> im about to do AT32-27 so.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Parallax</title><category>optic</category><category>physic</category><pubDate>2026-12-28 03:11:17 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Parallax">Parallax</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Do I need to provide a decoupling capacitor network for all the power pins of a microcontroller?</title><category>capacitor</category><category>comp</category><category>power/integrity</category><pubDate>2026-12-28 01:38:01 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://electronics.stackexchange.com/questions/699560/do-i-need-to-provide-a-decoupling-capacitor-network-for-all-the-power-pins-of-a">Do I need to provide a decoupling capacitor network for all the power pins of a microcontroller?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`KiCAD-Prism` Self-Hosted Web Application for displaying and interacting with KiCAD Projects</title><category>comparison</category><category>git</category><category>kicad</category><category>visualization</category><pubDate>2026-12-28 12:05:09 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/krishna-swaroop/KiCAD-Prism"><code>KiCAD-Prism</code> Self-Hosted Web Application for displaying and interacting with KiCAD Projects</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-sh"><span class="source shell bash"><span class="meta function-call shell"><span class="variable function shell">docker</span></span><span class="meta function-call arguments shell"> compose up<span class="variable parameter option shell"><span class="punctuation definition parameter shell"> --</span>build</span><span class="variable parameter option shell"><span class="punctuation definition parameter shell"> -</span>d <span class="comment line number-sign shell"><span class="punctuation definition comment begin shell">#</span></span><span class="comment line number-sign shell"> will complain... It&#39;s one of those thing that badly need .env files.</span><span class="comment line number-sign shell">
+</span></span></span></span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I even Github SSO to <a href="https://app.kihub.dev/workspace/8/projects/12/reviews/12/diff">KiHub</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> tbf KiCad now have a simplify Git interface now, not too far we can see a diff kicad_pcb function so..</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 28 12:05:09 2026] <a href="https://github.com/krishna-swaroop/Prism-Simulation-Studio">Power-integrity and Thermal simulation engines for KiCad Boards</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`StripForge` KiCad stripboard (Veroboard) layout: real footprints, live netlist, copper strips in `.kicad_pcb`</title><category>kicad</category><category>pcb</category><category>prototype</category><pubDate>2026-12-28 10:53:17 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/SomerledDesign/StripForge"><code>StripForge</code> KiCad stripboard (Veroboard) layout: real footprints, live netlist, copper strips in <code>.kicad_pcb</code></a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://forum.kicad.info/t/perfwright-take-a-kicad-project-to-perfboard-or-stripboard/72947/7"><code>Perfwright</code> KiCad project to perfboard or stripboard - Projects</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>penultimate is next to last</title><category>english</category><category>vocab</category><pubDate>2026-12-28 10:49:52 AM</pubDate><content:encoded><![CDATA[<ul>
+<li>penultimate is next to last
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://forum.kicad.info/t/11-0-0-release-candidate-1-is-available/72832/12">11.0.0 release candidate 1 is available</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Route differential pairs of traces for USB and the likes..</title><category>kicad</category><category>pcbnew</category><pubDate>2026-12-28 10:38:03 AM</pubDate><content:encoded><![CDATA[<ul>
+<li>Route differential pairs of traces for USB and the likes..
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> you need to assign netclass properly of course. Often raw dog the trace width making me forget this.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #video <a href="https://youtu.be/ABJs4LKFSbA?t=59s">design 90 ohm differential traces for USB signals in KiCad. - YouTube</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://youtu.be/pXSK9KlNsW4?t=738s">Do Differential Pairs Need Ground? Are you sure? | Explained by Eric Bogatin - YouTube</a>
+<ul>
+<li>and almost every other kinds of differential impedance (diff/common impedance, odd/even mode).</li>
+<li><a href="https://resources.altium.com/p/transmission-line-impedance-measurement-even-vs-odd-mode">Transmission Line Impedance Measurement: Even vs. Odd Mode | Signal Integrity</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.testandmeasurementtips.com/how-physics-relates-signal-integrity-power-integrity-and-emc/">How physics relates signal integrity, power integrity, and EMC</a></li>
+</ul>
+</li>
+<li>#routing <a href="https://electronics.stackexchange.com/questions/352188/differential-trace-impedance-for-usb-90-ohms-on-2-layer-fr4-board">pcb - differential trace impedance for USB (90 Ohms) on 2-layer FR4 board</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #web #calculator <a href="https://www.elektroda.com/calculators/pcb-impedance-calculator-edge-coupled-microstrip">Edge Coupled Microstrip Differential Impedance Calculator</a>;</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 28 10:38:03 2026] <a href="https://forum.kicad.info/t/eeschema-pcbnew-first-class-differential-pair-directives-altium-style-schematic-symbols-and-strict-diff-pair-only-routing-in-pcb-editor/72929">Eeschema/PCBNEW: First-class differential pair directives, Altium-style schematic symbols, and strict diff-pair-only routing in PCB Editor - Community / Feature Request Chat</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Luddites - Luddism</title><category>social</category><category>society</category><pubDate>2026-12-28 09:54:56 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Luddites">Luddites - Luddism</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=51079811">Running neural nets in Super Mario Bros. via arbitrary code execution</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Hot/Foil stamping</title><category>asset</category><category>painting</category><category>pcb</category><pubDate>2026-12-28 09:36:15 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Hot_stamping">Hot/Foil stamping</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://jlcpcb.com/blog/pcb-copper-foil">PCB Copper Foil Guide: Types, Thickness &amp; Selection</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>php - Fastest hash for non-cryptographic uses?</title><category>cryptographic</category><category>hash</category><category>infosec</category><pubDate>2026-12-28 09:17:15 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://stackoverflow.com/questions/3665247/fastest-hash-for-non-cryptographic-uses">php - Fastest hash for non-cryptographic uses?</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -127,206 +345,6 @@
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT21CS01-AT21CS11-1-Kbit-Serial-EEPROM-Data-Sheet-DS20005857.pdf">1-Wire AT21CS01 self powered SOT-23-3 or 2-pad VSFN/XSFN</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.analog.com/en/resources/technical-articles/using-a-uart-to-implement-a-1wire-bus-master.html">Using a UART to Implement a 1-Wire Bus Master | Analog Devices</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Bitchat is now on Radicle</title><category>misc</category><category>network</category><category>social</category><pubDate>2026-12-27 06:15:13 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=49047365">Bitchat is now on Radicle</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>File transfer over UART</title><category>embed</category><category>filesystem</category><category>network</category><pubDate>2026-12-27 05:06:23 PM</pubDate><content:encoded><![CDATA[<ul>
-<li>
-<p><a href="https://www.reddit.com/r/embedded/comments/1foc6sp">File transfer over UART</a></p>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> x-modem, y-modem, z-modem,.. x-modem is the oldest and simplest.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> at least your MCU has to have a concept of FS in memory first...
-<ul>
-<li>I detest FatFS though. You can try <code>littefs</code>.
-<ul>
-<li>In the mean time ... try using <a href="https://github.com/TuxSH/fatfspp"><code>fatfspp</code> Thin C++14 wrapper around devkitPro's fork of FatFs</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/joltwallet/esp_littlefs"><code>LittleFS</code> port for ESP-IDF</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> work for every esp32 variant possible, p4, c6, s3, h4, etc...</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #stm32 #board <a href="https://github.com/LONGZR007/IAP-STM32">IAP-STM32: XMODEM-STM32-IAP和YMODEM传输文件</a>
-<ul>
-<li><!-- raw HTML omitted -->Resolutionl:<!-- raw HTML omitted --> <a href="https://github.com/trionking/stm32h723-ymodem-optimization"><code>Y-MODEM</code> file transfer optimization for STM32H723 with SD card state checking</a></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="http://www.openedv.com/posts/list/11494.htm">STM32 Serial Port IAP Experiment (Battleship STM32 Development Board Experiment)</a></li>
-<li><a href="https://github.com/NCPlyn/ProtogenHelmet-ESP32"><code>ProtogenHelmet-ESP32</code> Controller &amp; Remote &amp; Animator for Furry Protogen helmet using ESP32-S3 &amp; MAX7219/WS2812</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 17:06:23 2026] #lora <a href="https://github.com/dac1e/ZModemNonBlocking"><code>ZModemNonBlocking</code> Send and receive files via ZModem protocol while other tasks may still be perfomed, no RTOS required.</a></li>
-</ul>
-<p>[2024-09-26 12:46:25 PM] #blog #protocol #digest</p>
-</li>
-<li>
-<p><a href="https://www.reddit.com/r/embedded/comments/1fowwcu">Designing Reliability into Embedded Electronics</a></p>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> positive reviews?</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>LittleFS File System with MCU Internal FLASH Memory</title><category>embed</category><category>filesystem</category><category>libc</category><pubDate>2026-12-27 04:58:11 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://mcuoneclipse.com/2023/07/04/littlefs-file-system-with-mcu-internal-flash-memory/">LittleFS File System with MCU Internal FLASH Memory</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/littlefs-project/littlefs"><code>littlefs</code> fail-safe filesystem designed for microcontrollers</a>
-<ul>
-<li>#blog: <a href="https://uimeter.com/2018-04-12-Try-LittleFS-on-STM32-and-SPI-Flash/">Try LittleFS on STM32 and SPI flash</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> Teensy author use C++ port of <a href="https://github.com/PaulStoffregen/LittleFS"><code>LittleFS</code></a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 16:58:11 2026] <a href="https://github.com/JimMerkle/STM32-F103C8T6_LittleFS">STM32F103 cli, YModem, LittleFS (internal Flash)</a>
-<ul>
-<li><a href="https://github.com/JimMerkle/py32f002b">Puya <code>PY32F002B</code> on Embedfire EBF410428V1R0 Dev Board</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Designing Analog Chips(BLE beacon) with AI Agents: Harald Pretl &amp; Carsten Wulff</title><category>ai</category><category>asic</category><category>ble</category><category>harness</category><category>rfid</category><pubDate>2026-12-27 04:33:12 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://youtu.be/A3AAiumuSs8?t=3345s">Designing Analog Chips(BLE beacon) with AI Agents: Harald Pretl &amp; Carsten Wulff</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://reddit.com/r/rfelectronics/comments/1yskjq1">I guess analog/RF engineering also cooked</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`yumak` | ptr.pet</title><category>git</category><category>network</category><category>ssg</category><category>wprog</category><pubDate>2026-12-27 03:53:57 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://git.klbr.net/ptr.pet/yumak"><code>yumak</code> | ptr.pet</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site">Publishing Git repos with a static site generator</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Doppler radar</title><category>hard</category><category>metrology</category><pubDate>2026-12-27 02:08:02 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Doppler_radar">Doppler radar</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://sh.reddit.com/r/embedded/comments/1w567z1">Doppler Radar AR-Glasses</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Autodetect slave devices on a bus network (RS485)</title><category>networking</category><category>proto</category><category>rs485</category><pubDate>2026-12-27 01:24:59 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.embeddedrelated.com/showthread/comp.arch.embedded/176155-2.php#tabs1-chronological">Autodetect slave devices on a bus network (RS485)</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Roughly Here: Finds where you are from network delay alone</title><category>geography</category><category>netw</category><category>networking</category><pubDate>2026-12-27 01:21:55 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=51053815">Roughly Here: Finds where you are from network delay alone</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #idea not sure but I kinda have the idea of #uart/#can arbitrage id ARP-ing based on distance in the bus.
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> as if Im uart-ing.. I kinda have to use 3-wires anyway? I wish to use ping-echo round trip time measurement
-<ul>
-<li>for CAN it cna be the same.. but we can also kinda use voltage drop to guess.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://copperhilltech.com/blog/sae-j1939-address-claim-procedure-sae-j193981-network-management/">SAE J1939 Address Claim Procedure - SAE J1939/81 Network Management - Copperhill</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/embedded/comments/ur8dab">How to assign IDs in multi master/slave serial communications protocols - ARP-like for CAN?</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>超级法拉电容 5.5V 0.1F 0.22F 0.33F 0.47F 0.68F 1F 1.5F 4F 5F</title><category>capacitor</category><category>comp</category><category>passive</category><pubDate>2026-12-27 12:44:35 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://item.taobao.com/item.htm?id=782661563910">超级法拉电容 5.5V 0.1F 0.22F 0.33F 0.47F 0.68F 1F 1.5F 4F 5F</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> supercapacitor replacing the use of button cell. can only keep up 24-36 hours at RTC workload tho.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Supercapacitor">Supercapacitor</a>
-<ul>
-<li>#acronym normal procedure is EDLC Electrostatic double-layer capacitors.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://electronics.stackexchange.com/questions/713096/why-is-my-super-capacitor-self-discharging-so-fast">discharge - Why is my super-capacitor self-discharging so fast?</a>
-<ul>
-<li><a href="https://www.eevblog.com/forum/projects/super-cap-self-discharge/msg5298199/#msg5298199">Super cap self-discharge for RTC : 1.5F 5v rated for 5hours charging, last 1 week of RTC.</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://item.taobao.com/item.htm?id=930620797040">法拉电容 ETN 5.5V0.1/0.22/0.33/0.47/0.68/1.0/1.5F【C/V/H型】</a></li>
-<li>there is 5F 3.0V as well. Crazy high compact capacitor.</li>
-<li><a href="https://electronics.stackexchange.com/questions/194039/are-too-high-capacitance-capacitors-bad-for-the-circuit/194040#194040">Are too high capacitance capacitors &quot;bad&quot; for the circuit?</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 12:44:35 2026] <a href="https://electronics.stackexchange.com/questions/26855/supercap-powered-rtc/338555#338555">surface mount - supercap-powered RTC?</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>PRP1 power rail probe</title><category>power</category><category>probe</category><category>signal/integrity</category><pubDate>2026-12-27 12:43:02 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://eleshop.eu/prp1-power-rail-probe.html">PRP1 power rail probe</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.keysight.com/us/en/product/N7020A/power-rail-probe-2-ghz.html?__cf_chl_tk=CiTfvFK83STCxlkC2ujfVtCDRjplNXOecYAQhd6YQD7gNKicJKLPA1ZU6wYBZAZhWypwg_fgdIz0XasPN_RcPxfEASCXuwk6eEcPeHZSqXW_rdhV4DcrlhCwbUlgaRiaXkzrh5_OQ4yvIb-vQjBy8c9i2XtNdU9MvMrrr4YVYA">N7020A Power Rail Probe, 2 GHz | Keysight</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>250 kHz Programmable High Speed Current Sensor IC (MLX91208) Hall-based shuntless</title><category>current/sense</category><category>module</category><category>monitoring</category><category>pmic</category><pubDate>2026-12-27 12:30:23 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.melexis.com/en/product/MLX91208/250kHz-Programmable-IMC-Hall-Current-Sensor">250 kHz Programmable High Speed Current Sensor IC (MLX91208) Hall-based shuntless</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.melexis.com/en/product/MLX91220/0-50A-isolated-5V-integrated-hall-current-sensor">0-50 A isolated 5 V integrated Hall current sensor I Melexis</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
