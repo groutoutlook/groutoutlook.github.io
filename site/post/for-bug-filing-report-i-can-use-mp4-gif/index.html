@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <title>TIL: For bug filing report I can use MP4 -&gt; GIF</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/blog/syntect.css">
+        <link rel="stylesheet" href="/blog/style.css">
+    </head>
+    <body>
+        <script type="text/javascript" src="/blog/index.js"></script>
+        <nav class="top-links" aria-label="Site navigation">
+            <a class="top-link" href="/blog/">All TILs</a>
+            <a class="top-link" href="/blog/calendar/">Calendar</a>
+            <label class="theme-toggle">
+                <input type="checkbox" role="switch" onchange="setTheme(this.checked ? 'dark' : 'light')">
+                <span>Dark mode</span>
+            </label>
+        </nav>
+
+        <header class="til-header">
+            <h1 class="til-title" title="For bug filing report I can use MP4 -&gt; GIF">For bug filing report I can use MP4 -&gt; GIF</h1>
+        </header>
+
+        <div class="til-subheader">
+            <span class="til-date">2026-12-29 09:06:25 AM</span>
+            <ul class="topic-list">
+                <li class="topic-list-tag"><a class="til-tag parent-tag" href="/blog/category/snippet"><span>#snippet</span></a></li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/ffmpeg">
+                        <span>ffmpeg</span>
+                    </a>
+                </li>
+                <li class="topic-list-tag">
+                    <a class="til-tag" href="/blog/category/sharing">
+                        <span>sharing</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div class="til-content">
+            <ul>
+<li>For bug filing report I can use MP4 -&gt; GIF
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -i &quot;$env:AppData\ScreenCapture\temp.mp4&quot; -filter_complex &quot;fps=15,scale=480:-1:flags=lanczos,split[v1][v2];[v1]palettegen=stats_mode=diff[p];[v2][p]paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle&quot; output.gif
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+
+        <hr>
+    </body>
+</html>

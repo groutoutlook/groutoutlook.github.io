@@ -1,4 +1,297 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>PCBNew - Auto-routing</title><category>kicad</category><category>pcbnew</category><pubDate>2026-12-29 08:04:32 AM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`Railway`</title><category>cloud</category><category>web/app</category><category>wprog</category><pubDate>2026-12-30 08:25:03 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://railway.app/"><code>Railway</code></a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/openshiporg/openship"><code>openship</code> order router connecting sales channels to fulfillment, built on Next.js and Keystone.js</a>
+<ul>
+<li>#blog <a href="https://marketplace.openship.org/ethos">Market Without Masters / marketplace</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/openshiporg/openfront"><code>openfront</code> Shopify alternative built on Next.js and Keystone.js</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #linux/nixos <a href="https://github.com/railwayapp/nixpacks"><code>nixpacks</code> App source + Nix packages + Docker = Image</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 30 08:25:03 2026] <a href="https://github.com/railwayapp/railpack"><code>railpack</code> Zero-config application builder that automatically analyzes and turns your code into an image</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>&quot;History is a pack of lies mutually agreed upon&quot; - Napoleon Bonaparte</title><category>history</category><category>quote</category><pubDate>2026-12-29 08:16:40 PM</pubDate><content:encoded><![CDATA[<ul>
+<li>&quot;History is a pack of lies mutually agreed upon&quot; - Napoleon Bonaparte
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=51101836">Those times the US military tried to shoot down the planet Venus</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>7th of January Gregory Calendar : Christmas in Russia</title><category>christianity</category><category>event</category><category>place</category><pubDate>2026-12-29 08:12:27 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Christmas_in_Russia">7th of January Gregory Calendar : Christmas in Russia</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> for Orthodox Christmas, this is the way.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> why I care about calendar in general.. because #rtc nonetheless.</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/October_Revolution_Day">October Revolution Day</a>
+<ul>
+<li>7th of November. Yeah coincidentally all seventh.
+<ul>
+<li>I just somehow forgot Revolution - Cách Mạng</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #politic #chinese 蔣介石 - <a href="https://wikipedia.org/wiki/Chiang_Kai-shek">Chiang Kai-shek</a>
+<ul>
+<li>Tưởng Giới Thạch is the transliterated in Vietnamese.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 20:12:27 2026] #acronym <a href="https://wikipedia.org/wiki/Discordian_calendar">YOLD: year of our lady discord - Discordian calendar</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`NO_COLOR` disabling ANSI color output by default</title><category>ansi</category><category>cli</category><category>string</category><pubDate>2026-12-29 08:07:13 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://no-color.org/"><code>NO_COLOR</code> disabling ANSI color output by default</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> just set the env var honestly.</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> Oklab color palette, cielab and things like that.</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> pwsh has an env var of disabling ANSI color.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #discussion <a href="https://lobste.rs/s/g0te8h/how_choose_colors_for_your_cli">How to Choose Colors for Your CLI Applications (2023)</a>
+<ul>
+<li>#typesetting #color/theory <a href="https://huetone.ardov.me/">Huetone</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> the important of palette to the intelligible of text.</li>
+</ul>
+</li>
+<li><a href="https://wikipedia.org/wiki/DCI-P3">DCI-P3</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Oct 30 17:43:13 2026] #web #css <a href="https://wikipedia.org/wiki/Oklab_color_space">oklch() - Oklab color space</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 20:07:13 2026] #golang #library <a href="https://github.com/lucasb-eyer/go-colorful">lucasb-eyer/go-colorful: A library for playing with colors in go (golang).</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`amfora` terminal browser for Gemini protocol</title><category>browser</category><category>swt</category><category>terminal</category><pubDate>2026-12-29 08:04:28 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/makew0rld/amfora"><code>amfora</code> terminal browser for Gemini protocol</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>gemini</code> as #successor to <code>gopher</code>, which has weird URI on the start.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #browser #cli <a href="https://offpunk.net/index.html"><code>Offpunk</code> offline-first command-line browser</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line">Lobsters</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <code>gopher</code> is also a fairly old kind of service with its old 70/tcp port number.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Gopher_(protocol">Gopher (protocol)</a>)</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #blog #discussion <a href="https://lobste.rs/s/eoj99q/gemini_protocol_2026">The Gemini Protocol in 2026</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>gemini</code> here really is <code>gopher</code> + TLS.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/yhl0jk/what_if_netscape_did_ssl_http_way">What If Netscape Did SSL the HTTP Way?</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/skyjake/lagrange"><code>lagrange</code> Beautiful Gemini Client</a>
+<ul>
+<li>a bit more active although latest commit is 1 month ago.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 20:04:28 2026] <a href="https://github.com/makew0rld/go-gemini"><code>go-gemini</code> Client and server library for Gemini protocol</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`infrastructure.org` NixOS configuration for my infrastructure</title><category>foss</category><category>iaac</category><category>nix</category><category>slopless</category><category>windows</category><pubDate>2026-12-29 07:57:34 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://git.madhouse-project.org/algernon/infrastructure.org"><code>infrastructure.org</code> NixOS configuration for my infrastructure</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there">30 years on Linux, and where I'm going from there</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/eqtylab/deployment">Helm charts, deployment guides, and the govctl CLI for self-hosting the EQTY Lab Guardian Platform on Kubernetes</a>
+<ul>
+<li>this kind of terraform/k8s work is like that.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Schematic Editor | Update Schematic from PCB (back annotation)</title><category>eeschema</category><category>gui/option</category><category>keybinding</category><category>kicad</category><category>pcbnew</category><pubDate>2026-12-29 07:47:42 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://docs.kicad.org/master/en/eeschema/eeschema.html#backannotation">Schematic Editor | Update Schematic from PCB (back annotation)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> it's reversed from the default keybinding <code>eeschema</code> -&gt; <code>pcbnew</code> by <code>F8</code></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> Tools -&gt; Update Schematic from PCB...  I map it to <code>shift+f8</code>
+<ul>
+<li>very useful if you want to assign net using <code>pcbnew</code> first due to pin issues, backport to <code>eeschema</code>.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> can mark &quot;Do not populate&quot; in component settings so you can <code>d</code> on 3d viewer to not see it in renderer.
+It will cross out and grayed the component in eeschema.
+<ul>
+<li>If you want it to not be updated into <code>pcbnew</code>, <strong>mark all</strong> &quot;Exclude from board&quot;, &quot;Exclude from BOM&quot;, &quot;Exclude from position files&quot;.</li>
+<li>In component's footprint properties in <code>pcbnew</code>, it's also possible to toggle &quot;Do not populate&quot;.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://forum.kicad.info/t/impressions-of-reverse-engineering-in-kicad/71412">Impressions of reverse engineering in KiCad - back annotation on <code>pcbnew</code></a>
+<ul>
+<li><a href="https://wikipedia.org/wiki/Image_scanner">Image scanner / flatbed scanner</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>about footprint designator, you can manually delete them or hide/show them on Footprint Properties.
+<ul>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> I want to show the silkscreen of a MCU to PCB after accidentally deleted it..</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#geographical-re-annotation">PCB Editor | Geographical re-annotation</a>
+<ul>
+<li>set the reference designators of footprints based on their physical location on the board.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> <code>Tools</code> -&gt;  <code>Geographical Reannotate…</code></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 19:47:42 2026] <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#re_linking_by_reference_designator"><code>pcbnew</code> Re-linking by reference designator</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.kicad.org/master/en/eeschema/eeschema.html#schematic-to-pcb"><code>eeschema</code> Update PCB from Schematic (forward annotation) </a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>when you are in subsheet `alt+left`/`alt+right` traverse or swap back? between subsheet and main sheet now.</title><category>eeschema</category><category>kicad</category><category>navigation</category><pubDate>2026-12-29 07:47:20 PM</pubDate><content:encoded><![CDATA[<ul>
+<li>when you are in subsheet <code>alt+left</code>/<code>alt+right</code> traverse or swap back? between subsheet and main sheet now.
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Sneakernet</title><category>infosec</category><category>lan</category><category>message</category><category>netw</category><pubDate>2026-12-29 07:41:32 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://sneakernet.eu/">Sneakernet</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> sending message wthout using internet.. but through LAN still. Could be combined with #lora.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/pdecff/sneakernet">Lobsters discussion</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #filesystem #sharing <a href="http://www.nncpgo.org/">NNCP (NNCP)</a>
+<ul>
+<li>#http #p2p still but <a href="https://sneakerweb.org/">sneakerweb</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/vwni9c/sneakerweb">sneakerweb</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>iroh</code> and pal.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 19:41:32 2026] #networking <a href="https://chronicles.mad-scientist.club/tales/chatting-on-the-wire/">Chatting on the wire - Chronicae Novis Rebus</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Litestar is worth a look</title><category>backend</category><category>http</category><category>python</category><category>web/server</category><category>wsdk</category><pubDate>2026-12-29 05:52:37 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://lobste.rs/s/xoyolt/litestar_is_worth_look">Litestar is worth a look</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #alternative to Django, Flask(FastAPI)</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #alternative : <a href="https://github.com/pmdevita/django-shinobi"><code>django-shinobi</code> fork of Django Ninja, async-ready, OpenAPI supporting, type hints-based framework for building APIs</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 17:52:37 2026] <a href="https://news.ycombinator.com/item?id=51086720"><code>FastAPI</code> now supports MCP (powered by FastMCP)</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> and some explaination about what mcp truly is for.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>INA700 40V, 16-bit integrated-shunt E3-driver-capable current, voltage, power and energy monitor</title><category>current/driver</category><category>module</category><category>pmic</category><pubDate>2026-12-29 03:37:38 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.ti.com/product/INA700">INA700 40V, 16-bit integrated-shunt E3-driver-capable current, voltage, power and energy monitor</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> shunt driver now is 1 mm2 in area..</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/vyH2whRvPvlrym1BN3s-Aw">把电感集成到芯片里，是什么先进封装？一起开开眼</a>
+<ul>
+<li>integrated inductor ... in IC package.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.ti.com/lit/ds/symlink/ina180.pdf">INAx180 Low- and High-Side Voltage Output, Current-Sense Amplifiers datasheet (Rev. H) - ina180.pdf</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> those are more traditional.</li>
+<li>#pcb #example <a href="https://github.com/WeActStudio/WeActStudio.PowerMonitorV1">PowerMonitorMiniV1 base INA226, 36V/10A(5mΩ±1%)</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 15:37:38 2026] <a href="https://www.ti.com/product/INA219">INA219 26-V 12-bit I2C/SMBus output digital power monitor</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Introduction to BCD format in RTC</title><category>mcu</category><category>proto</category><category>rtc</category><pubDate>2026-12-29 02:06:25 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://embedded.fm/blog/2018/6/5/an-introduction-to-bcd">Introduction to BCD format in RTC</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> BCD is for time and calendar(year/month/day) displaying purpose.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://electronics.stackexchange.com/questions/12606/why-do-real-time-clock-chips-use-bcd">rtc - Why do real-time clock chips use BCD</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> IT's inside every FT32 chips.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://electronics.stackexchange.com/questions/177844/why-do-we-use-32-768-khz-crystals-in-most-circuits">32768 Hz/32.768 kHz crystals in most circuits?</a>
+<ul>
+<li><a href="https://www.eevblog.com/forum/projects/32-768-khz-clock-requirement-for-mcu-and-gnss-optimal-approach/">32.768 kHz Clock Requirement for MCU and GNSS – Optimal Approach?</a></li>
+<li>#at32 use eRTC and Battery Powered Registers(BPR).</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 14:06:25 2026] <a href="https://item.taobao.com/item.htm?id=601074855066">SF-2012 贴片无源晶体 32.768K 32.768KHZ 32768 工业级 FC-12M</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Schematic Editor group / ungroup objects</title><category>eeschema</category><category>kicad</category><category>navigation</category><category>transpose</category><pubDate>2026-12-29 11:55:24 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://docs.kicad.org/master/en/eeschema/eeschema.html#groups">Schematic Editor group / ungroup objects</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> greatly help when you want to align things.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#groups">PCB Editor group / ungroup footprints</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>For bug filing report I can use MP4 -&gt; GIF</title><category>ffmpeg</category><category>sharing</category><category>snippet</category><pubDate>2026-12-29 09:06:25 AM</pubDate><content:encoded><![CDATA[<ul>
+<li>For bug filing report I can use MP4 -&gt; GIF
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -i &quot;$env:AppData\ScreenCapture\temp.mp4&quot; -filter_complex &quot;fps=15,scale=480:-1:flags=lanczos,split[v1][v2];[v1]palettegen=stats_mode=diff[p];[v2][p]paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle&quot; output.gif
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>PCBNew - Auto-routing</title><category>kicad</category><category>pcbnew</category><pubDate>2026-12-29 08:04:32 AM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#automatically_completing_tracks">PCBNew - Auto-routing</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -142,209 +435,6 @@ transparent caro pattern is the default white color, but you can change it to so
 <li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I even Github SSO to <a href="https://app.kihub.dev/workspace/8/projects/12/reviews/12/diff">KiHub</a></li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> tbf KiCad now have a simplify Git interface now, not too far we can see a diff kicad_pcb function so..</li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 28 12:05:09 2026] <a href="https://github.com/krishna-swaroop/Prism-Simulation-Studio">Power-integrity and Thermal simulation engines for KiCad Boards</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`StripForge` KiCad stripboard (Veroboard) layout: real footprints, live netlist, copper strips in `.kicad_pcb`</title><category>kicad</category><category>pcb</category><category>prototype</category><pubDate>2026-12-28 10:53:17 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/SomerledDesign/StripForge"><code>StripForge</code> KiCad stripboard (Veroboard) layout: real footprints, live netlist, copper strips in <code>.kicad_pcb</code></a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://forum.kicad.info/t/perfwright-take-a-kicad-project-to-perfboard-or-stripboard/72947/7"><code>Perfwright</code> KiCad project to perfboard or stripboard - Projects</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>penultimate is next to last</title><category>english</category><category>vocab</category><pubDate>2026-12-28 10:49:52 AM</pubDate><content:encoded><![CDATA[<ul>
-<li>penultimate is next to last
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://forum.kicad.info/t/11-0-0-release-candidate-1-is-available/72832/12">11.0.0 release candidate 1 is available</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Route differential pairs of traces for USB and the likes..</title><category>kicad</category><category>pcbnew</category><pubDate>2026-12-28 10:38:03 AM</pubDate><content:encoded><![CDATA[<ul>
-<li>Route differential pairs of traces for USB and the likes..
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> you need to assign netclass properly of course. Often raw dog the trace width making me forget this.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #video <a href="https://youtu.be/ABJs4LKFSbA?t=59s">design 90 ohm differential traces for USB signals in KiCad. - YouTube</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://youtu.be/pXSK9KlNsW4?t=738s">Do Differential Pairs Need Ground? Are you sure? | Explained by Eric Bogatin - YouTube</a>
-<ul>
-<li>and almost every other kinds of differential impedance (diff/common impedance, odd/even mode).</li>
-<li><a href="https://resources.altium.com/p/transmission-line-impedance-measurement-even-vs-odd-mode">Transmission Line Impedance Measurement: Even vs. Odd Mode | Signal Integrity</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.testandmeasurementtips.com/how-physics-relates-signal-integrity-power-integrity-and-emc/">How physics relates signal integrity, power integrity, and EMC</a></li>
-</ul>
-</li>
-<li>#routing <a href="https://electronics.stackexchange.com/questions/352188/differential-trace-impedance-for-usb-90-ohms-on-2-layer-fr4-board">pcb - differential trace impedance for USB (90 Ohms) on 2-layer FR4 board</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> #web #calculator <a href="https://www.elektroda.com/calculators/pcb-impedance-calculator-edge-coupled-microstrip">Edge Coupled Microstrip Differential Impedance Calculator</a>;</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Mon Dec 28 10:38:03 2026] <a href="https://forum.kicad.info/t/eeschema-pcbnew-first-class-differential-pair-directives-altium-style-schematic-symbols-and-strict-diff-pair-only-routing-in-pcb-editor/72929">Eeschema/PCBNEW: First-class differential pair directives, Altium-style schematic symbols, and strict diff-pair-only routing in PCB Editor - Community / Feature Request Chat</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Luddites - Luddism</title><category>social</category><category>society</category><pubDate>2026-12-28 09:54:56 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Luddites">Luddites - Luddism</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=51079811">Running neural nets in Super Mario Bros. via arbitrary code execution</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Hot/Foil stamping</title><category>asset</category><category>painting</category><category>pcb</category><pubDate>2026-12-28 09:36:15 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Hot_stamping">Hot/Foil stamping</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://jlcpcb.com/blog/pcb-copper-foil">PCB Copper Foil Guide: Types, Thickness &amp; Selection</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>php - Fastest hash for non-cryptographic uses?</title><category>cryptographic</category><category>hash</category><category>infosec</category><pubDate>2026-12-28 09:17:15 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://stackoverflow.com/questions/3665247/fastest-hash-for-non-cryptographic-uses">php - Fastest hash for non-cryptographic uses?</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://stackoverflow.com/questions/1761607/what-is-the-fastest-hash-algorithm-to-check-if-two-files-are-equal/11422479#11422479">What is the fastest hash algorithm to check if two files are equal?</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`kanzo` sharable kanban for humans and agent with MCP</title><category>backend</category><category>management</category><category>productivity</category><category>rust</category><category>server</category><category>tui</category><category>web/ui</category><pubDate>2026-12-27 11:04:34 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/emanuele-em/kanzo"><code>kanzo</code> sharable kanban for humans and agent with MCP</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #golang <a href="https://github.com/markrai/scrumboy"><code>scrumboy</code> project management • Customizable boards • Cross-project workload and flow analytics • Calendar/Agenda • Sticky-note wall • Imports/Backups • Email notifications • MCP/Agent automation</a>
-<ul>
-<li>Con: it uses <code>docker</code>. which I ultra hate on Windows.</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/BloopAI/vibe-kanban"><code>vibe-kanban</code> - <strong>DEAD</strong></a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/Windshiftapp/core">Self-hosted, open-source work management platform and Jira alternative <code>Windshift</code> core.</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> #typescript <a href="https://github.com/kanbn/kan"><code>kan</code> open source Trello alternative.</a>
-<ul>
-<li><a href="https://github.com/usekaneo/kaneo"><code>kaneo</code> Project management that doesn't become the project, boards, Gantt charts, and GitHub integration</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 23:04:34 2026] <a href="https://github.com/kenn-io/kata"><code>kata</code> Local-first issue tracking for AI-assisted software, CLI, TUI</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`bb` agent IDE that builds itself</title><category>ai/harness</category><category>android</category><category>ide</category><category>windows</category><pubDate>2026-12-27 09:12:47 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/get-bb/bb"><code>bb</code> agent IDE that builds itself</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50749139">Rex is now available to everyone</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50825254">HashiCorp has identified unauthorized access to HCP Terraform</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>herdr</code>, <code>t3code</code> and some more.. btw t3 code is seen as super lame. kinda agree.</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 13:41:58 2026] #network <a href="https://www.superlogical.com/rex/docs/linux/remote-access">Remote Access · Rex Docs</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 21:12:47 2026] <a href="https://github.com/kenn-io/ghosthub"><code>ghosthub</code> multiplexer-native power terminal for your local and remote sessions</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Supports tmux, Herdr, and Zellij, with built-in git worktree management.</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`kit-ui` svelte-components used by kenn applicaitons</title><category>sdk</category><category>typescript</category><category>uiweb</category><pubDate>2026-12-27 08:59:15 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/kenn-io/kit-ui"><code>kit-ui</code> svelte-components used by kenn applicaitons</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/kenn-io/docbank"><code>docbank</code> Local-first system of record for documents (PDFs, images, text files, etc.) for you and your agents</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>CLI Reference - AgentsView</title><category>agent</category><category>backend</category><category>cli/option</category><category>codex</category><pubDate>2026-12-27 08:40:52 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.agentsview.io/docs/commands/">CLI Reference - AgentsView</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.agentsview.io/docs/session-api/">Session API - AgentsView</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</title><category>infosec</category><category>misc</category><category>trivia</category><pubDate>2026-12-27 08:22:57 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://news.ycombinator.com/item?id=51072633">New Collision Attacks on SHA-512 (37- and 38-step practical collisions)</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Meet Skydive | OpenAI</title><category>ai</category><category>gui</category><category>harness</category><category>technologia</category><pubDate>2026-12-27 07:29:25 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://openai.com/index/meet-skydive/">Meet Skydive | OpenAI</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://github.com/lymvista/DeskDive"><code>DeskDive</code> OpenAI Skydive for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, any model + MCP.</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>sscom V5.13.1版本串口调试工具:sscom V5.13.1版本串口调试工具---**简介**欢迎使用sscom V5.13.1版本串口调试工具！本工具是一款功能强大的串口通讯辅助软件，专为电子工程师、嵌入式开发者以及所有需要进行串口通信的用户设计 - AtomGit | GitCode</title><category>swgui</category><category>uart</category><pubDate>2026-12-27 06:27:29 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://gitcode.com/open-source-toolkit/57497">sscom V5.13.1版本串口调试工具:sscom V5.13.1版本串口调试工具---<strong>简介</strong>欢迎使用sscom V5.13.1版本串口调试工具！本工具是一款功能强大的串口通讯辅助软件，专为电子工程师、嵌入式开发者以及所有需要进行串口通信的用户设计 - AtomGit | GitCode</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>sscom</code> has been put into PATH.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> this has x/y/zmodem builtin for you to try to send files the primitive way.</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>mklink</code></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://github.com/GerryDush/SSCOM"><code>SSCOM</code> the serial port debug tools</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/wh201906/SerialTest/"><code>SerialTest</code> Data transceiver(monitor)/realtime plotter/shortcut/file transceiver over serial port/Bluetooth/network on Windows/Linux/Android/macOS</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 18:27:29 2026] <a href="https://web.mit.edu/6.033/1996/reports/r05-sclee.html">Zmodem vs. Ymodem-g</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>11AA02E48 2kbit Serial EEPROMs with EUI-48</title><category>eeprom</category><category>i2c</category><category>module</category><pubDate>2026-12-27 06:24:50 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://cdn-reichelt.de/documents/datenblatt/A200/11AA02E48-11AA02E64-2K-UNIO-SERIAL-EEPROMS-DATA-SHEET-20002122E.pdf">11AA02E48 2kbit Serial EEPROMs with EUI-48</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> this is only 1-wire like/i2c like.. single pin.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT21CS01-AT21CS11-1-Kbit-Serial-EEPROM-Data-Sheet-DS20005857.pdf">1-Wire AT21CS01 self powered SOT-23-3 or 2-pad VSFN/XSFN</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.analog.com/en/resources/technical-articles/using-a-uart-to-implement-a-1wire-bus-master.html">Using a UART to Implement a 1-Wire Bus Master | Analog Devices</a></li>
 </ul>
 </li>
 </ul>
