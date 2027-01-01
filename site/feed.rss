@@ -1,11 +1,246 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>forebode - Wiktionary, the free dictionary</title><category>english</category><category>verb</category><category>vocab</category><pubDate>2026-12-31 12:51:47 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>SHARC DSP : Super Harvard Architecture Single-Chip Computer</title><category>acronym</category><category>audio</category><category>cpld</category><category>dsp</category><category>midi</category><category>vlsi</category><pubDate>2027-01-01 12:29:24 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Super_Harvard_Architecture_Single-Chip_Computer">SHARC DSP : Super Harvard Architecture Single-Chip Computer</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.youtube.com/watch?v=l-9g6KZ2bh8">SHARC DSP Hardware Design Basics - Phil's Lab #180 - YouTube</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`moduli` Diffie-Hellman moduli | Man Page | File Formats | openssh-server | ManKier</title><category>config</category><category>cryptography</category><category>infosec</category><category>legacy</category><category>ssh/sshd</category><pubDate>2026-12-31 07:30:56 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://www.mankier.com/5/moduli"><code>moduli</code> Diffie-Hellman moduli | Man Page | File Formats | openssh-server | ManKier</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>/etc/moduli</code> prime numbers and generators for use by <code>sshd</code>.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://security.stackexchange.com/questions/79043/is-it-considered-worth-it-to-replace-opensshs-moduli-file">cryptography - Is it considered worth it to replace OpenSSH's moduli file?</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://asecuritysite.com/blog/2024-10-16_After-48-Years--It-s-A-Long-Goodbye-to-the-Diffie-Hellman-Method-a6976a562bfe.html">After 48 Years, It’s A Long Goodbye to the Diffie-Hellman Method</a>
+<ul>
+<li><a href="https://wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange">DH Diffie–Hellman key exchange</a></li>
+<li><a href="https://wikipedia.org/wiki/Post-Quantum_Extended_Diffie%E2%80%93Hellman">PQXDH Post-Quantum Extended Diffie–Hellman</a></li>
+<li>#successor <a href="https://wikipedia.org/wiki/ML-KEM">ML-KEM: Module-Lattice-Based Key-Encapsulation Mechanism</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Nov  8 08:07:46 2026] #cpp #cli <a href="https://github.com/kimwalisch/primesieve"><code>primesieve</code> prime number generator</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<pre class="syntax-highlighting"><code class="language-Powershell"><span class="text plain">primesieve 1000000 --print=2
+</span></code></pre>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> stress #test/load both the CPU and memory.
+<ul>
+<li>Pro: checking system stability under maximum load and verifying your cooling solution (fans, heatsinks, thermal paste, etc.)
+<code>primesieve</code> stress test supports two modes: CPU (highest CPU load) and RAM (high memory usage).</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <code>scoop</code></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/kimwalisch/primecount"><code>primecount</code> prime counting function library</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 31 19:30:56 2026] <a href="https://wikipedia.org/wiki/Super-prime">Super-prime</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Platitude</title><category>psychology</category><category>vocab</category><pubDate>2026-12-31 07:28:40 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Platitude">Platitude</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Snorkeling</title><category>outdoor</category><category>vocab</category><pubDate>2026-12-31 07:06:54 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Snorkeling">Snorkeling</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Curriculum">Curriculum</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/PrintedCircuitBoard/comments/1ytbvo1">First PCB Review Request: Three Phase Interleaved Synchronous Buck Converter 0-140v 0-15a Output</a>
+<ul>
+<li>it's crazy how AI can help churning PCB from those stupid fuck nonstop like that.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>War Is a Racket</title><category>media</category><category>news</category><pubDate>2026-12-31 06:35:56 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/War_Is_a_Racket">War Is a Racket</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://www.reddit.com/r/wallstreetbets/comments/1yvg39t">The US just bombed Cuba</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>`eknan` C++ NaN handling</title><category>api</category><category>cpp</category><category>numeral</category><pubDate>2026-12-31 05:58:49 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/eliaskosunen/eknan"><code>eknan</code> C++ NaN handling</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> from <code>scnlib</code> author.</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Vocal range</title><category>choir</category><category>misc</category><category>music</category><pubDate>2026-12-31 03:26:54 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/Vocal_range#Operatic_six_basic_voice_types">Vocal range</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
+<ul>
+<li>Soprano: the highest female voice typically between C4 and G6</li>
+<li>Mezzo-soprano: the middle female voice typically between A3 and G5</li>
+<li>Contralto: the lowest female voice typically between F3 and C5</li>
+<li>Tenor: the highest male voice typically between D3 and A4</li>
+<li>Baritone: the middle male voice typically between B2 and F4</li>
+<li>Bass: the lowest male voice typically between G2 and C4</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>IJBOL - Wiktionary, the free dictionary</title><category>acronym</category><category>phrase</category><pubDate>2026-12-31 02:36:18 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://en.wiktionary.org/wiki/IJBOL">IJBOL - Wiktionary, the free dictionary</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>How to install specific version? Discussion #25622</title><category>cmake</category><category>cpp</category><category>ide</category><category>libman/vcpkg</category><pubDate>2026-12-31 12:57:44 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/microsoft/vcpkg/discussions/25622">How to install specific version? Discussion #25622</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> <a href="https://learn.microsoft.com/en-us/vcpkg/users/versioning">Versioning reference</a></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> I try <code>vcpkg upgrade --no-dry-run</code> to upgrade all vcpkg dependecies.
+<ul>
+<li><a href="https://github.com/sfackler/rust-openssl/issues/1542">OpenSSL not found on Windows · Issue #1542 · sfackler/rust-openssl</a>
+<ul>
+<li>I tried to build <a href="https://github.com/clearloop/leetcode-cli">leetcode-cli</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam">Banning ZeroVer and verifying SemVer | Gleam v1.20.0</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 31 12:57:44 2026] <a href="https://pridever.org/">Pride Versioning 🏳️‍🌈 0.3.0</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>Add support for tabbing to embedded hyperlinks by carlos-zamora · Pull Request #18347 · microsoft/terminal</title><category>cli</category><category>cli/utils</category><category>keybinding</category><category>terminal</category><category>windows</category><pubDate>2026-12-31 12:54:33 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/microsoft/terminal/pull/18347">Add support for tabbing to embedded hyperlinks by carlos-zamora · Pull Request #18347 · microsoft/terminal</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted -->
+<ul>
+<li><a href="https://github.com/microsoft/terminal/issues/15194">Move to OSC 8 hyperlinks with keyboard in mark mode · Issue #15194 · microsoft/terminal</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> many cli utils as fd, rg, yazi and eza use this.</li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> so you can  write anything with OSC 8 to embed a link in text.
+<ul>
+<li>#keybinding : using <code>Shift+tab</code> and <code>tab</code> in mark mode to navigate the existed links in tbe console.
+<ul>
+<li>As today it hasnt come into the releases yet.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> Update 2025-04
+<ul>
+<li>I want to open links on windows terminal with  keyboard.
+<ul>
+<li>Quite easy when this update came, I  <code>Ctrl+shift+m</code> <code>Shift+tab</code> or <code>tab</code>.
+<ul>
+<li>and now I'm in the last link,  <code>Ctrl+enter</code>.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
+<ul>
+<li>#powershell : I use #AI to write me a simple OSC 8 formatter. It helped a lot for quick navigation within terminals.
+<ul>
+<li>#idea: Use it inside <code>Set-LocationWhere</code>, enter mark mode and quick navigate/<code>Ctrl+click</code>.
+<ul>
+<li>#nushell: For quick prototype <code>echo $&quot;\e]8;;https://example.com\e\\Click here\e]8;;\e\\&quot; | tspin</code></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>#meta : <a href="https://github.com/Alhadis/OSC8-Adoption">Alhadis/OSC8-Adoption: List of terminal emulators that support hyperlinks (OSC 8 escape sequences).</a>
+<ul>
+<li>Along with discussions and other links.</li>
+</ul>
+</li>
+<li>#keybinding: <a href="https://github.com/microsoft/terminal/blob/35bd60782fec6486e6f7fd10ffa4d9c5de70790d/doc/specs/%234993%20-%20Keyboard%20Selection/Keyboard-Selection.md#uiux-design">Mark mode Keybinding</a>
+<ul>
+<li>#config: set <code>switchSelectionEndpoint</code> to <code>Ctrl+m</code> for easier typing.
+<ul>
+<li><code>toggleBlockSelection</code> to <code>Ctrl+alt+shift+b</code> -&gt; map to <code>Ctrl+b</code>.</li>
+<li>Default when enter mark mode is always line mode first.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [2025-08-29 10:47:41] <a href="https://learn.microsoft.com/en-us/windows/terminal/json-fragment-extensions#distributing-media-resources-with-your-fragment-extension">Windows Terminal JSON Fragment Extensions</a>
+<ul>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> which bundles shaders and icons into some kinds of path. There are extensions as JSON files as well.</li>
+<li>#ansi/escape <a href="https://github.com/microsoft/terminal/pull/18826">Implement DECSET 2026 - Synchronized Output by lhecker · Pull Request #18826 · microsoft/terminal</a></li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Thu Dec 31 12:54:33 2026] <a href="https://news.ycombinator.com/item?id=51118740">fingerprinting terminal.</a></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>forebode - Wiktionary, the free dictionary</title><category>english</category><category>verb</category><category>vocab</category><pubDate>2026-12-31 12:51:47 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://en.wiktionary.org/wiki/forebode">forebode - Wiktionary, the free dictionary</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
 <li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=51125212">BBB(3, 3) &gt; 10 ↑↑↑ 3</a></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=51125212">BBB(3, 3) &gt; 10 ↑↑↑ 3</a>
+<ul>
+<li><a href="https://wikipedia.org/wiki/Knuth%27s_up-arrow_notation">Knuth's up-arrow notation</a></li>
+</ul>
+</li>
 <li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
@@ -223,215 +458,6 @@
 <li>this kind of terraform/k8s work is like that.</li>
 </ul>
 </li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Schematic Editor | Update Schematic from PCB (back annotation)</title><category>eeschema</category><category>gui/option</category><category>keybinding</category><category>kicad</category><category>pcbnew</category><pubDate>2026-12-29 07:47:42 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://docs.kicad.org/master/en/eeschema/eeschema.html#backannotation">Schematic Editor | Update Schematic from PCB (back annotation)</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> it's reversed from the default keybinding <code>eeschema</code> -&gt; <code>pcbnew</code> by <code>F8</code></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> Tools -&gt; Update Schematic from PCB...  I map it to <code>shift+f8</code>
-<ul>
-<li>very useful if you want to assign net using <code>pcbnew</code> first due to pin issues, backport to <code>eeschema</code>.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --> can mark &quot;Do not populate&quot; in component settings so you can <code>d</code> on 3d viewer to not see it in renderer.
-It will cross out and grayed the component in eeschema.
-<ul>
-<li>If you want it to not be updated into <code>pcbnew</code>, <strong>mark all</strong> &quot;Exclude from board&quot;, &quot;Exclude from BOM&quot;, &quot;Exclude from position files&quot;.</li>
-<li>In component's footprint properties in <code>pcbnew</code>, it's also possible to toggle &quot;Do not populate&quot;.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://forum.kicad.info/t/impressions-of-reverse-engineering-in-kicad/71412">Impressions of reverse engineering in KiCad - back annotation on <code>pcbnew</code></a>
-<ul>
-<li><a href="https://wikipedia.org/wiki/Image_scanner">Image scanner / flatbed scanner</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->
-<ul>
-<li>about footprint designator, you can manually delete them or hide/show them on Footprint Properties.
-<ul>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --> I want to show the silkscreen of a MCU to PCB after accidentally deleted it..</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#geographical-re-annotation">PCB Editor | Geographical re-annotation</a>
-<ul>
-<li>set the reference designators of footprints based on their physical location on the board.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --> <code>Tools</code> -&gt;  <code>Geographical Reannotate…</code></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 19:47:42 2026] <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#re_linking_by_reference_designator"><code>pcbnew</code> Re-linking by reference designator</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.kicad.org/master/en/eeschema/eeschema.html#schematic-to-pcb"><code>eeschema</code> Update PCB from Schematic (forward annotation) </a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>when you are in subsheet `alt+left`/`alt+right` traverse or swap back? between subsheet and main sheet now.</title><category>eeschema</category><category>kicad</category><category>navigation</category><pubDate>2026-12-29 07:47:20 PM</pubDate><content:encoded><![CDATA[<ul>
-<li>when you are in subsheet <code>alt+left</code>/<code>alt+right</code> traverse or swap back? between subsheet and main sheet now.
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Sneakernet</title><category>infosec</category><category>lan</category><category>message</category><category>netw</category><pubDate>2026-12-29 07:41:32 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://sneakernet.eu/">Sneakernet</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> sending message wthout using internet.. but through LAN still. Could be combined with #lora.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/pdecff/sneakernet">Lobsters discussion</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #filesystem #sharing <a href="http://www.nncpgo.org/">NNCP (NNCP)</a>
-<ul>
-<li>#http #p2p still but <a href="https://sneakerweb.org/">sneakerweb</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/vwni9c/sneakerweb">sneakerweb</a></li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>iroh</code> and pal.</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 19:41:32 2026] #networking <a href="https://chronicles.mad-scientist.club/tales/chatting-on-the-wire/">Chatting on the wire - Chronicae Novis Rebus</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Litestar is worth a look</title><category>backend</category><category>http</category><category>python</category><category>web/server</category><category>wsdk</category><pubDate>2026-12-29 05:52:37 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://lobste.rs/s/xoyolt/litestar_is_worth_look">Litestar is worth a look</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #alternative to Django, Flask(FastAPI)</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> #alternative : <a href="https://github.com/pmdevita/django-shinobi"><code>django-shinobi</code> fork of Django Ninja, async-ready, OpenAPI supporting, type hints-based framework for building APIs</a></li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 17:52:37 2026] <a href="https://news.ycombinator.com/item?id=51086720"><code>FastAPI</code> now supports MCP (powered by FastMCP)</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> and some explaination about what mcp truly is for.</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>INA700 40V, 16-bit integrated-shunt E3-driver-capable current, voltage, power and energy monitor</title><category>current/driver</category><category>module</category><category>pmic</category><pubDate>2026-12-29 03:37:38 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://www.ti.com/product/INA700">INA700 40V, 16-bit integrated-shunt E3-driver-capable current, voltage, power and energy monitor</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> shunt driver now is 1 mm2 in area..</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://mp.weixin.qq.com/s/vyH2whRvPvlrym1BN3s-Aw">把电感集成到芯片里，是什么先进封装？一起开开眼</a>
-<ul>
-<li>integrated inductor ... in IC package.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://www.ti.com/lit/ds/symlink/ina180.pdf">INAx180 Low- and High-Side Voltage Output, Current-Sense Amplifiers datasheet (Rev. H) - ina180.pdf</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> those are more traditional.</li>
-<li>#pcb #example <a href="https://github.com/WeActStudio/WeActStudio.PowerMonitorV1">PowerMonitorMiniV1 base INA226, 36V/10A(5mΩ±1%)</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 15:37:38 2026] <a href="https://www.ti.com/product/INA219">INA219 26-V 12-bit I2C/SMBus output digital power monitor</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Introduction to BCD format in RTC</title><category>mcu</category><category>proto</category><category>rtc</category><pubDate>2026-12-29 02:06:25 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://embedded.fm/blog/2018/6/5/an-introduction-to-bcd">Introduction to BCD format in RTC</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> BCD is for time and calendar(year/month/day) displaying purpose.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted -->
-<ul>
-<li><a href="https://electronics.stackexchange.com/questions/12606/why-do-real-time-clock-chips-use-bcd">rtc - Why do real-time clock chips use BCD</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> IT's inside every FT32 chips.</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://electronics.stackexchange.com/questions/177844/why-do-we-use-32-768-khz-crystals-in-most-circuits">32768 Hz/32.768 kHz crystals in most circuits?</a>
-<ul>
-<li><a href="https://www.eevblog.com/forum/projects/32-768-khz-clock-requirement-for-mcu-and-gnss-optimal-approach/">32.768 kHz Clock Requirement for MCU and GNSS – Optimal Approach?</a></li>
-<li>#at32 use eRTC and Battery Powered Registers(BPR).</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 14:06:25 2026] <a href="https://item.taobao.com/item.htm?id=601074855066">SF-2012 贴片无源晶体 32.768K 32.768KHZ 32768 工业级 FC-12M</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Schematic Editor group / ungroup objects</title><category>eeschema</category><category>kicad</category><category>navigation</category><category>transpose</category><pubDate>2026-12-29 11:55:24 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://docs.kicad.org/master/en/eeschema/eeschema.html#groups">Schematic Editor group / ungroup objects</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> greatly help when you want to align things.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#groups">PCB Editor group / ungroup footprints</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>For bug filing report I can use MP4 -&gt; GIF</title><category>ffmpeg</category><category>sharing</category><category>snippet</category><pubDate>2026-12-29 09:06:25 AM</pubDate><content:encoded><![CDATA[<ul>
-<li>For bug filing report I can use MP4 -&gt; GIF
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted -->
-<pre class="syntax-highlighting"><code class="language-pwsh"><span class="text plain">ffmpeg -i &quot;$env:AppData\ScreenCapture\temp.mp4&quot; -filter_complex &quot;fps=15,scale=480:-1:flags=lanczos,split[v1][v2];[v1]palettegen=stats_mode=diff[p];[v2][p]paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle&quot; output.gif
-</span></code></pre>
-</li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>PCBNew - Auto-routing</title><category>kicad</category><category>pcbnew</category><pubDate>2026-12-29 08:04:32 AM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#automatically_completing_tracks">PCBNew - Auto-routing</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#net_and_net_class_controls"> Net and net class controls </a>
-<ul>
-<li>#til about the unconnected netlist display lines... it's called ratsnest.
-<ul>
-<li>I #keybinding them to <code>Ctrl+alt+h</code> to hide and <code>Ctrl+alt+shift+h</code> to show ratsnest.
-<ul>
-<li><a href="https://forum.kicad.info/t/hide-specific-ratsnests-in-pcb/35940/8">Hide specific ratsnests in PCB - Layout</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted -->  #netlist <a href="https://docs.kicad.org/master/en/pcbnew/pcbnew.html#search_panel">Search Panel</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> you can change appearance of the ratsnest in right side bar.
-transparent caro pattern is the default white color, but you can change it to something like WHITE or RED.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 08:04:32 2026] <a href="https://github.com/drandyhaas/KiCadRoutingTools"><code>KiCadRoutingTools</code> Python/Rust tools to aid routing and placement in KiCad</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>Isochronous timing</title><category>chrono</category><category>csci</category><category>timing</category><pubDate>2026-12-28 04:20:17 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://wikipedia.org/wiki/Isochronous_timing">Isochronous timing</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://documentation.espressif.com/projects/esp-iot-solution/en/latest/usb/usb_overview/usb_otg.html?title=ESP-IoT-Solution%20Programming%20Guide,%20SDK%20latest">ESP-IoT-Solution Programming Guide, SDK latest | Espressif Documentation</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
 </ul>
 </li>
 </ul>
