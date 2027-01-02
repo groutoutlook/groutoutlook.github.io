@@ -1,4 +1,40 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>SHARC DSP : Super Harvard Architecture Single-Chip Computer</title><category>acronym</category><category>audio</category><category>cpld</category><category>dsp</category><category>midi</category><category>vlsi</category><pubDate>2027-01-01 12:29:24 PM</pubDate><content:encoded><![CDATA[<ul>
+<?xml version="1.0" encoding="utf-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>TILs</title><link>/blog/</link><description></description><item><title>`bb` agent IDE that builds itself</title><category>ai/harness</category><category>android</category><category>ide</category><category>windows</category><pubDate>2027-01-02 09:04:01 AM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://github.com/get-bb/bb"><code>bb</code> agent IDE that builds itself</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50749139">Rex is now available to everyone</a></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://news.ycombinator.com/item?id=50825254">HashiCorp has identified unauthorized access to HCP Terraform</a></li>
+<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <code>herdr</code>, <code>t3code</code> and some more.. btw t3 code is seen as super lame. kinda agree.</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Wed Dec 23 13:41:58 2026] #network <a href="https://www.superlogical.com/rex/docs/linux/remote-access">Remote Access · Rex Docs</a></li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sun Dec 27 21:12:47 2026] <a href="https://github.com/kenn-io/ghosthub"><code>ghosthub</code> multiplexer-native power terminal for your local and remote sessions</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> Supports tmux, Herdr, and Zellij, with built-in git worktree management.</li>
+</ul>
+</li>
+<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Sat Jan  2 09:04:01 2027] <a href="https://news.ycombinator.com/item?id=51147014">Ask HN: What tools are you using to avoid AI lock in?</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>bb</code> and <code>tailscale</code> and <code>nixos</code>.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>London Eye - Golden Carousel</title><category>place</category><category>uk</category><pubDate>2027-01-01 01:13:16 PM</pubDate><content:encoded><![CDATA[<ul>
+<li><a href="https://wikipedia.org/wiki/London_Eye">London Eye - Golden Carousel</a>
+<ul>
+<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> quite a big ferris wheel.</li>
+<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --></li>
+<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --></li>
+</ul>
+</li>
+</ul>
+]]></content:encoded></item><item><title>SHARC DSP : Super Harvard Architecture Single-Chip Computer</title><category>acronym</category><category>audio</category><category>cpld</category><category>dsp</category><category>midi</category><category>vlsi</category><pubDate>2027-01-01 12:29:24 PM</pubDate><content:encoded><![CDATA[<ul>
 <li><a href="https://wikipedia.org/wiki/Super_Harvard_Architecture_Single-Chip_Computer">SHARC DSP : Super Harvard Architecture Single-Chip Computer</a>
 <ul>
 <li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
@@ -410,54 +446,6 @@
 </li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Fri Oct 30 17:43:13 2026] #web #css <a href="https://wikipedia.org/wiki/Oklab_color_space">oklch() - Oklab color space</a></li>
 <li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 20:07:13 2026] #golang #library <a href="https://github.com/lucasb-eyer/go-colorful">lucasb-eyer/go-colorful: A library for playing with colors in go (golang).</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`amfora` terminal browser for Gemini protocol</title><category>browser</category><category>swt</category><category>terminal</category><pubDate>2026-12-29 08:04:28 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://github.com/makew0rld/amfora"><code>amfora</code> terminal browser for Gemini protocol</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>gemini</code> as #successor to <code>gopher</code>, which has weird URI on the start.</li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #browser #cli <a href="https://offpunk.net/index.html"><code>Offpunk</code> offline-first command-line browser</a>
-<ul>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line">Lobsters</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <code>gopher</code> is also a fairly old kind of service with its old 70/tcp port number.
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <a href="https://wikipedia.org/wiki/Gopher_(protocol">Gopher (protocol)</a>)</li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> #blog #discussion <a href="https://lobste.rs/s/eoj99q/gemini_protocol_2026">The Gemini Protocol in 2026</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --> <code>gemini</code> here really is <code>gopher</code> + TLS.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/yhl0jk/what_if_netscape_did_ssl_http_way">What If Netscape Did SSL the HTTP Way?</a></li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Rival:<!-- raw HTML omitted --> <a href="https://github.com/skyjake/lagrange"><code>lagrange</code> Beautiful Gemini Client</a>
-<ul>
-<li>a bit more active although latest commit is 1 month ago.</li>
-</ul>
-</li>
-<li><!-- raw HTML omitted -->Revisit:<!-- raw HTML omitted --> [Tue Dec 29 20:04:28 2026] <a href="https://github.com/makew0rld/go-gemini"><code>go-gemini</code> Client and server library for Gemini protocol</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded></item><item><title>`infrastructure.org` NixOS configuration for my infrastructure</title><category>foss</category><category>iaac</category><category>nix</category><category>slopless</category><category>windows</category><pubDate>2026-12-29 07:57:34 PM</pubDate><content:encoded><![CDATA[<ul>
-<li><a href="https://git.madhouse-project.org/algernon/infrastructure.org"><code>infrastructure.org</code> NixOS configuration for my infrastructure</a>
-<ul>
-<li><!-- raw HTML omitted -->Recap:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Run:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Resolution:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Reason:<!-- raw HTML omitted --></li>
-<li><!-- raw HTML omitted -->Root:<!-- raw HTML omitted --> <a href="https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there">30 years on Linux, and where I'm going from there</a></li>
-<li><!-- raw HTML omitted -->Related:<!-- raw HTML omitted --> <a href="https://github.com/eqtylab/deployment">Helm charts, deployment guides, and the govctl CLI for self-hosting the EQTY Lab Guardian Platform on Kubernetes</a>
-<ul>
-<li>this kind of terraform/k8s work is like that.</li>
-</ul>
-</li>
 </ul>
 </li>
 </ul>
